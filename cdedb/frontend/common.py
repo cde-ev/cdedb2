@@ -163,6 +163,7 @@ from cdedb.filter import (
     safe_filter,
     sanitize_None,
 )
+from cdedb.frontend.i18n import MyI18n
 from cdedb.models.common import CdEDataclass
 from cdedb.models.core import EmailAddressReport
 from cdedb.models.event import CustomQueryFilter
@@ -446,7 +447,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
             undefined.__bool__ = jinja2.Undefined.__bool__  # type: ignore[method-assign]
         self.jinja_env = jinja2.Environment(
             loader=jinja2.FileSystemLoader(str(self.template_dir)),
-            extensions=['jinja2.ext.i18n', 'jinja2.ext.do', 'jinja2.ext.loopcontrols'],
+            extensions=[MyI18n, 'jinja2.ext.do', 'jinja2.ext.loopcontrols'],
             finalize=sanitize_None,
             autoescape=True,
             auto_reload=self.conf["CDEDB_DEV"],
