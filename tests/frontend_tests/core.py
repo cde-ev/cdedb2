@@ -4154,3 +4154,14 @@ LG Emilia
         with self.assertRaises(IndexError):
             # no email for Berta
             self.fetch_mail_content()
+
+    @as_users("anton")
+    def test_persona_admin_notes(self) -> None:
+        # Regression test for #4823.
+        self.admin_view_profile("berta")
+        self.assertNonPresence("Admin-Notizen Test!")
+        self.traverse("Bearbeiten")
+        f = self.response.forms["changedataform"]
+        f["notes"] = "Test!"
+        self.submit(f)
+        self.assertPresence("Admin-Notizen Test!")

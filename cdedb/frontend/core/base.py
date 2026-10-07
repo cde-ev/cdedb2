@@ -1735,13 +1735,14 @@ class CoreBaseFrontend(AbstractFrontend):
         )
 
     @access(*Roles.all_user_admin_roles(), modi={"POST"})
-    @REQUESTdata("generation", "change_note")
+    @REQUESTdata("generation", "change_note", "notes")
     def admin_change_user(
         self,
         rs: RequestState,
         persona_id: vtypes.PersonaID,
         generation: int,
         change_note: str | None,
+        notes: str | None,
     ) -> Response:
         """Privileged edit of data set."""
         if not self.coreproxy.is_relative_admin(rs, persona_id):
@@ -1761,6 +1762,7 @@ class CoreBaseFrontend(AbstractFrontend):
         }
         data = request_dict_extractor(rs, fields)
         data['id'] = persona_id
+        data['notes'] = notes
         data = check(rs, vtypes.Persona, data)
         # take special care for annual donations in combination with lastschrift
         if (
