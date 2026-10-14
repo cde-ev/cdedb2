@@ -2952,7 +2952,7 @@ class TestEventBackend(BackendTest):
             store(query, name)
         self.assertEqual(
             "Invalid input for the enumeration 'QueryScope'. (scope)",
-            cm.exception.args[0] % cm.exception.args[1],
+            cm.exception.args[0].format(**cm.exception.args[1]),
         )
 
         query.scope = QueryScope.persona

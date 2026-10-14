@@ -794,11 +794,11 @@ class MutuallyExclusiveParticipationCV(RegistrationPartGroupConstraintViolation)
         reg_parts = self.registration['parts']
         if self.severity >= ViolationSeverity.ERROR:
             if entity_page:
-                msg = n_("Participant in mutually exclusive parts (%(part_list)s).")
+                msg = n_("Participant in mutually exclusive parts ({part_list}).")
             else:
                 msg = n_(
-                    "%(registration)s is participant in mutually exclusive"
-                    " parts (%(part_list)s).",
+                    "{registration} is participant in mutually exclusive"
+                    " parts ({part_list}).",
                 )
             part_filter = lambda part: (
                 reg_parts[part.id]['status'] == const.RegistrationPartStati.participant
@@ -806,11 +806,11 @@ class MutuallyExclusiveParticipationCV(RegistrationPartGroupConstraintViolation)
         else:
             if entity_page:
                 msg = n_(
-                    "Present at mutually exclusive parts (%(part_list)s).",
+                    "Present at mutually exclusive parts ({part_list}).",
                 )
             else:
                 msg = n_(
-                    "%(registration)s is present at mutually exclusive parts (%(part_list)s).",
+                    "{registration} is present at mutually exclusive parts ({part_list}).",
                 )
             part_filter = lambda part: reg_parts[part.id]['status'].is_present()
         params = {
@@ -862,12 +862,12 @@ class CourseChoiceSyncCV(RegistrationTrackGroupConstraintViolation):
     ) -> tuple[list[str], CdEDBObject]:  # pragma: no cover
         if entity_page:
             msg = n_(
-                "Unsynchronized course choices in synchronized tracks (%(track_list)s).",
+                "Unsynchronized course choices in synchronized tracks ({track_list}).",
             )
         else:
             msg = n_(
-                "%(registration)s has unsynchrozied course choices in synchronized"
-                " tracks (%(track_list)s).",
+                "{registration} has unsynchrozied course choices in synchronized"
+                " tracks ({track_list}).",
             )
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -913,9 +913,9 @@ class NoCourseAssignedCV(RegistrationTrackConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Not assigned to a course in %(track)s.")
+            msg = n_("Not assigned to a course in {track}.")
         else:
-            msg = n_("%(registration)s is not assigned to a course in %(track)s.")
+            msg = n_("{registration} is not assigned to a course in {track}.")
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
             "track": self.track.shortname,
@@ -984,29 +984,27 @@ class IncorrectCourseAssignedCV(RegistrationTrackConstraintViolation):
         if self.instructed_course:
             if entity_page == "registration":
                 msg = n_(
-                    "Does not instruct their course (%(instructed_course)s)"
-                    " in %(track)s.",
+                    "Does not instruct their course ({instructed_course}) in {track}.",
                 )
             elif entity_page == "course":
                 msg = n_(
-                    "%(registration)s (Instructor) is not assigned to this course.",
+                    "{registration} (Instructor) is not assigned to this course.",
                 )
             else:
                 msg = n_(
-                    "%(registration)s does not instruct their course"
-                    " (%(instructed_course)s) in %(track)s.",
+                    "{registration} does not instruct their course"
+                    " ({instructed_course}) in {track}.",
                 )
         elif entity_page == "registration":
             msg = n_(
-                "Did not choose their assigned course"
-                " (%(assigned_course)s) in %(track)s.",
+                "Did not choose their assigned course ({assigned_course}) in {track}.",
             )
         elif entity_page == "course":
-            msg = n_("%(registration)s did not choose this course.")
+            msg = n_("{registration} did not choose this course.")
         else:
             msg = n_(
-                "%(registration)s did not choose their assigned course"
-                " (%(assigned_course)s) in %(track)s.",
+                "{registration} did not choose their assigned course"
+                " ({assigned_course}) in {track}.",
             )
 
         params = {
@@ -1072,15 +1070,15 @@ class InconsistentPaymentCV(RegistrationConstraintViolation):
     ) -> tuple[list[str], CdEDBObject]:
         if self.registration['amount_paid'] < 0:
             if entity_page:
-                msgs = [n_("Has paid a negative amount (%(amount_paid)s).")]
+                msgs = [n_("Has paid a negative amount ({amount_paid}).")]
             else:
                 msgs = [
-                    n_("%(registration)s has paid a negative amount (%(amount_paid)s).")
+                    n_("{registration} has paid a negative amount ({amount_paid}).")
                 ]
         elif entity_page:
             msgs = [n_("Has paid without a payment date.")]
         else:
-            msgs = [n_("%(registration)s has paid without a payment date.")]
+            msgs = [n_("{registration} has paid without a payment date.")]
 
         msgs.append(n_("This likely means someone entered invalid payment data."))
 
@@ -1123,9 +1121,9 @@ class NotPaidCV(RegistrationConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msgs = [n_("Has not paid their fee (%(amount_owed)s).")]
+            msgs = [n_("Has not paid their fee ({amount_owed}).")]
         else:
-            msgs = [n_("%(registration)s has not paid their fee (%(amount_owed)s).")]
+            msgs = [n_("{registration} has not paid their fee ({amount_owed}).")]
 
         if self.persona['id'] in self.event.orgas:
             msgs.append(n_("(They are orga)."))
@@ -1179,7 +1177,7 @@ class ZeroAmountOwedCV(RegistrationConstraintViolation):
         if entity_page:
             msg = n_("Is involved but owes no fee.")
         else:
-            msg = n_("%(registration)s is involved but owes no fee.")
+            msg = n_("{registration} is involved but owes no fee.")
 
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1210,9 +1208,9 @@ class NegativeAmountOwedCV(RegistrationConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Owes a negative amount (%(amount_owed)s).")
+            msg = n_("Owes a negative amount ({amount_owed}).")
         else:
-            msg = n_("%(registration)s owes a negative amount (%(amount_owed)s).")
+            msg = n_("{registration} owes a negative amount ({amount_owed}).")
 
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1251,9 +1249,9 @@ class NegativeRemainingOwedCV(RegistrationConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Needs to be reimbursed (%(remaining_owed)s).")
+            msg = n_("Needs to be reimbursed ({remaining_owed}).")
         else:
-            msg = n_("%(registration)s needs to be reimbursed (%(remaining_owed)s).")
+            msg = n_("{registration} needs to be reimbursed ({remaining_owed}).")
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
             "remaining_owed": money_filter(-self.registration['remaining_owed']),
@@ -1301,10 +1299,10 @@ class RemainingOwedCV(RegistrationConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Has not fully paid their fee (remaining: %(remaining_owed)s).")
+            msg = n_("Has not fully paid their fee (remaining: {remaining_owed}).")
         else:
             msg = n_(
-                "%(registration)s has not fully paid their fee (remaining: %(remaining_owed)s).",
+                "{registration} has not fully paid their fee (remaining: {remaining_owed}).",
             )
 
         parms = {
@@ -1396,12 +1394,12 @@ class AbsentCheckedinCV(RegistrationConstraintViolation):
                 msg = n_("Is checked in, but should not be at these times.")
             else:
                 msg = n_(
-                    "%(registration)s is checked in, but should not be at these times."
+                    "{registration} is checked in, but should not be at these times."
                 )
         elif entity_page:
             msg = n_("Is checked in, but was never present.")
         else:
-            msg = n_("%(registration)s is checked in, but was never present.")
+            msg = n_("{registration} is checked in, but was never present.")
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
         }
@@ -1458,16 +1456,14 @@ class PresentNeverCheckedinCV(RegistrationPartConstraintViolation):
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if now().date() > self.part.part_end:
             if entity_page:
-                msg = n_("Was present in %(part)s , but never checked in.")
+                msg = n_("Was present in {part} , but never checked in.")
             else:
-                msg = n_(
-                    "%(registration)s was present in %(part)s, but never checked in."
-                )
+                msg = n_("{registration} was present in {part}, but never checked in.")
         elif entity_page:
-            msg = n_("Will be present in %(part)s, but has not checked in yet.")
+            msg = n_("Will be present in {part}, but has not checked in yet.")
         else:
             msg = n_(
-                "%(registration)s will be present in %(part)s, but has not checked in yet."
+                "{registration} will be present in {part}, but has not checked in yet."
             )
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1523,7 +1519,7 @@ class MissingMinorFormCV(RegistrationConstraintViolation):
         if entity_page:
             msg = n_("Is present, but parental consent is missing.")
         else:
-            msg = n_("%(registration)s is present, but parental consent is missing.")
+            msg = n_("{registration} is present, but parental consent is missing.")
 
         msgs = [msg]
         if self.participant_begin - now().date() < td(days=30):
@@ -1573,7 +1569,7 @@ class IllegalMixedLodgingCV(RegistrationConstraintViolation):
         if entity_page:
             msg = n_("Too young for mixed lodging.")
         else:
-            msg = n_("%(registration)s is too young for mixed lodging.")
+            msg = n_("{registration} is too young for mixed lodging.")
 
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1617,25 +1613,25 @@ class IncorrectCampingMatAssignmentCV(RegistrationPartConstraintViolation):
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page == "registration":
             msgs = [
-                n_("Assigned to, but may not sleep on a camping mat in %(part)s."),
+                n_("Assigned to, but may not sleep on a camping mat in {part}."),
             ]
             if self.lodgement:
-                msgs.append(n_("(Lodgement: %(lodgement)s)"))
+                msgs.append(n_("(Lodgement: {lodgement})"))
         elif entity_page == "lodgement":
             msgs = [
                 n_(
-                    "%(registration)s is assigned to, but may not sleep on a camping mat."
+                    "{registration} is assigned to, but may not sleep on a camping mat."
                 ),
             ]
         else:
             msgs = [
                 n_(
-                    "%(registration)s is assigned to, but may not sleep on a camping mat"
-                    " in %(part)s."
+                    "{registration} is assigned to, but may not sleep on a camping mat"
+                    " in {part}."
                 ),
             ]
             if self.lodgement:
-                msgs.append(n_("(Lodgement: %(lodgement)s)"))
+                msgs.append(n_("(Lodgement: {lodgement})"))
 
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1702,9 +1698,9 @@ class NoLodgementCV(RegistrationPartConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Has no lodgement in %(part)s.")
+            msg = n_("Has no lodgement in {part}.")
         else:
-            msg = n_("%(registration)s has no lodgement in %(part)s.")
+            msg = n_("{registration} has no lodgement in {part}.")
 
         params = {
             "registration": make_persona_name(self.persona, include_nickname=True),
@@ -1764,7 +1760,7 @@ class HiddenCourseCV(CourseConstraintViolation):
         if entity_page:
             msg = n_("Is hidden and registration is open or about to start.")
         else:
-            msg = n_("%(course)s is hidden and registration is open or about to start.")
+            msg = n_("{course} is hidden and registration is open or about to start.")
         params = {"course": self.course.shortlabel}
         return [msg], params
 
@@ -1802,10 +1798,10 @@ class MutuallyExclusiveCoursesCV(CourseTrackGroupConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if entity_page:
-            msg = n_("Taking place in mutually exclusive tracks (%(track_list)s).")
+            msg = n_("Taking place in mutually exclusive tracks ({track_list}).")
         else:
             msg = n_(
-                "%(course)s is taking place in mutually exclusive tracks (%(track_list)s).",
+                "{course} is taking place in mutually exclusive tracks ({track_list}).",
             )
         track_ids = set(self.course.active_segments) & set(self.track_group.tracks)
         params = {
@@ -1865,18 +1861,18 @@ class CancelledWithAttendeesCV(CourseTrackConstraintViolation):
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if self.track.id not in self.course.segments:
             if entity_page:
-                msg = n_("Not offered in %(track)s but has %(num)s attendees.")
+                msg = n_("Not offered in {track} but has {num} attendees.")
             else:
                 msg = n_(
-                    "%(course)s is not offered in %(track)s but has %(num)s attendees.",
+                    "{course} is not offered in {track} but has {num} attendees.",
                 )
         elif entity_page:
             if self.num:
-                msg = n_("Cancelled but has %(num)s attendees.")
+                msg = n_("Cancelled but has {num} attendees.")
             else:
                 msg = n_("Course cancelled")
         else:
-            msg = n_("%(course)s is cancelled in %(track)s but has %(num)s attendees.")
+            msg = n_("{course} is cancelled in {track} but has {num} attendees.")
         params = {
             "course": self.course.shortlabel,
             "track": self.track.shortname,
@@ -1954,27 +1950,23 @@ class IncorrectNumAttendeesCV(CourseTrackConstraintViolation):
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if self.course.min_size is not None and self.num < self.course.min_size:
             if entity_page:
-                msg = n_("Too few attendees (%(num)s < %(min_size)s).")
+                msg = n_("Too few attendees ({num} < {min_size}).")
             else:
                 msg = n_(
-                    "%(course)s has too few attendees (%(num)s < %(min_size)s)"
-                    " in %(track)s.",
+                    "{course} has too few attendees ({num} < {min_size}) in {track}.",
                 )
         elif self.course.max_size is not None and self.num > self.course.max_size:
             if entity_page:
-                msg = n_("Too many attendees (%(num)s > %(max_size)s).")
+                msg = n_("Too many attendees ({num} > {max_size}).")
             else:
                 msg = n_(
-                    "%(course)s has too many attendees (%(num)s > %(max_size)s)"
-                    " in %(track)s."
+                    "{course} has too many attendees ({num} > {max_size}) in {track}."
                 )
         else:  # ruff: ignore[collapsible-else-if]
             if entity_page:
-                msg = n_("Exactly full (%(num)s = %(max_size)s).")
+                msg = n_("Exactly full ({num} = {max_size}).")
             else:
-                msg = n_(
-                    "%(course)s is exactly full (%(num)s = %(max_size)s) in %(track)s."
-                )
+                msg = n_("{course} is exactly full ({num} = {max_size}) in {track}.")
         params = {
             "course": self.course.shortlabel,
             "num": self.num,
@@ -2034,17 +2026,13 @@ class LonelyAttendeesCV(CourseTrackConstraintViolation):
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if self.num_learners:
             if entity_page:
-                msg = n_("%(num)s attendees but no instructors.")
+                msg = n_("{num} attendees but no instructors.")
             else:
-                msg = n_(
-                    "%(course)s has %(num)s attendees but no instructors in %(track)s."
-                )
+                msg = n_("{course} has {num} attendees but no instructors in {track}.")
         elif entity_page:
-            msg = n_("%(num)s instructors but no attendees.")
+            msg = n_("{num} instructors but no attendees.")
         else:
-            msg = n_(
-                "%(course)s has %(num)s instructors but no attendees in %(track)s."
-            )
+            msg = n_("{course} has {num} instructors but no attendees in {track}.")
         params = {
             "course": self.course.shortlabel,
             "track": self.track.shortname,
@@ -2141,11 +2129,11 @@ class IncorrectNumInhabitantsCV(LodgementPartConstraintViolation):
             if entity_page:
                 msg = n_("Overfull lodgement.")
             else:
-                msg = n_("%(lodgement)s is overfull in %(part)s.")
+                msg = n_("{lodgement} is overfull in {part}.")
         elif entity_page:
             msg = n_("Underfull lodgement.")
         else:
-            msg = n_("%(lodgement)s is underfull in %(part)s.")
+            msg = n_("{lodgement} is underfull in {part}.")
 
         params = {
             "lodgement": self.lodgement.title,
@@ -2239,7 +2227,7 @@ class IllegalMixedLodgementCV(LodgementPartConstraintViolation):
         if entity_page:
             msg = n_("Mixed with non-mixing inhabitants.")
         else:
-            msg = n_("%(lodgement)s is mixed with non-mixing inhabitants in %(part)s.")
+            msg = n_("{lodgement} is mixed with non-mixing inhabitants in {part}.")
 
         params = {
             "lodgement": self.lodgement.title,
@@ -2327,9 +2315,9 @@ class InvalidExternalFeeCV(EventFeeConstraintViolation):
 
     def get_translation(self, *, entity_page: str) -> tuple[list[str], CdEDBObject]:
         if self.fee.kind == const.EventFeeType.external:
-            msg = n_("External fee %(fee)s does not check 'is_member'.")
+            msg = n_("External fee {fee} does not check 'is_member'.")
         else:
-            msg = n_("Non-external fee %(fee)s depends on 'is_member'.")
+            msg = n_("Non-external fee {fee} depends on 'is_member'.")
 
         params = {
             "fee": self.fee.title,

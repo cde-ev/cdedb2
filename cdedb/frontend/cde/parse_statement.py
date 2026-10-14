@@ -269,7 +269,7 @@ class Transaction:
             errors.append((
                 StatementCSVKeys.cde_iban,
                 ValueError(
-                    "Unknown Account %(acc)s in Transaction %(t_id)s",
+                    "Unknown Account {acc} in Transaction {t_id}",
                     {"acc": raw[StatementCSVKeys.cde_iban], "t_id": data["t_id"]},
                 ),
             ))
@@ -284,7 +284,7 @@ class Transaction:
             errors.append((
                 STATEMENT_DATE_FIELD,
                 ValueError(
-                    "Incorrect Date Format in Transaction %(t_id)s", {"t_id": t_id}
+                    "Incorrect Date Format in Transaction {t_id}", {"t_id": t_id}
                 ),
             ))
 
@@ -294,8 +294,7 @@ class Transaction:
             errors.append((
                 StatementCSVKeys.amount,
                 ValueError(
-                    "Could not parse Transaction Amount (%(amt)s)"
-                    "for Transaction %(t_id)s",
+                    "Could not parse Transaction Amount ({amt})for Transaction {t_id}",
                     {"amt": raw[StatementCSVKeys.amount], "t_id": t_id},
                 ),
             ))
@@ -305,7 +304,9 @@ class Transaction:
             raw_amount = raw[StatementCSVKeys.amount]
             reconstructed_amount = number_to_german(data["amount"])
             if raw_amount != reconstructed_amount:
-                msg = "Problem in line %(t_id)s: raw value %(amt_r)s != parsed value %(amt_p)s."
+                msg = (
+                    "Problem in line {t_id}: raw value {amt_r} != parsed value {amt_p}."
+                )
                 params = {
                     "t_id": t_id,
                     "amt_r": raw_amount,
@@ -397,7 +398,7 @@ class Transaction:
             self.warnings.append((
                 'persona',
                 ValueError(
-                    n_("Found more than one persona ID: (%(ids)s)."),
+                    n_("Found more than one persona ID: ({ids})."),
                     {'ids': ", ".join(ids)},
                 ),
             ))
@@ -455,7 +456,7 @@ class Transaction:
                 self.errors.append((
                     'persona',
                     KeyError(
-                        n_("No Persona with ID %(persona_id)s found."),
+                        n_("No Persona with ID {persona_id} found."),
                         {'persona_id': persona_id},
                     ),
                 ))
@@ -477,7 +478,7 @@ class Transaction:
                     self.warnings.append((
                         'given_names',
                         KeyError(
-                            n_("%(text)s not found in reference."),
+                            n_("{text} not found in reference."),
                             {'text': persona.given_names},
                         ),
                     ))
@@ -486,7 +487,7 @@ class Transaction:
                 self.warnings.append((
                     'given_names',
                     TypeError(
-                        n_("(%(p)s) is not a valid regEx (%(e)s)."),
+                        n_("({p}) is not a valid regEx ({e})."),
                         {'p': d_p(re.escape(persona.given_names)), 'e': e},
                     ),
                 ))
@@ -505,7 +506,7 @@ class Transaction:
                     self.warnings.append((
                         'family_name',
                         KeyError(
-                            n_("%(text)s not found in reference."),
+                            n_("{text} not found in reference."),
                             {'text': persona.family_name},
                         ),
                     ))
@@ -514,7 +515,7 @@ class Transaction:
                 self.warnings.append((
                     'family_name',
                     TypeError(
-                        n_("(%(p)s) is not a valid regEx (%(e)s)."),
+                        n_("({p}) is not a valid regEx ({e})."),
                         {'p': d_p(re.escape(persona.given_names)), 'e': e},
                     ),
                 ))
@@ -591,7 +592,7 @@ class Transaction:
         elif self.compile_pattern(event.title, strict=False).search(self.reference):
             ret = EventMatch(event, ConfidenceLevel.High)
         elif amount_owed is not None and self.amount == amount_owed:
-            msg = n_("Matched event %(title)s via amount owed only.")
+            msg = n_("Matched event {title} via amount owed only.")
             ret = EventMatch(
                 event=event,
                 confidence=ConfidenceLevel.High,

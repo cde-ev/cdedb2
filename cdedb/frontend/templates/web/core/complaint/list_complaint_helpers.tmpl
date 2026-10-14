@@ -63,7 +63,7 @@
                                     {{ util.anti_csrf_token('core/remove_enforcer') }}
                                     {{ util.input_hidden(name="persona_id", value=enforcer.id) }}
                                     {{ util.input_submit(label="", icon="minus", aclass="btn btn-xs btn-danger list-button-float",
-                                            title=gettext("Remove %(name)s as enforcer")|format(name=enforcer|persona_name)|s) }}
+                                            title=gettext("Remove {name} as enforcer")|format(name=enforcer|persona_name)|s) }}
                                 </form>
                             {% endif %}
                         </li>

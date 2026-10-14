@@ -29,7 +29,7 @@
         {{ util.form_input_text(name="fee", label=gettext("Fee"), type="number", addon='€') }}
         {{ util.form_input_select(name="waitlist_field_id", entries=fields['waitlist_field_id']|entries('id', 'title'),
                                   label=gettext("Field for Waitlist"), nulloption=nbsp,
-                                  info=gettext("Field to store the %(link)s ranking of this part."
+                                  info=gettext("Field to store the {link} ranking of this part."
                                                " Fieldtype: Integer")|format(
                                                link=util.href(docurl("Handbuch_Orga_Warteliste"),
                                                               gettext("Waitlist")))|s

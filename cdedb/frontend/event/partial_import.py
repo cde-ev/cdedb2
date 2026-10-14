@@ -487,9 +487,8 @@ class EventImportMixin(EventBaseFrontend):
             if fee.is_personalized():
                 reg_titles[f"personalized_fees.{fee.id}"] = safe_filter(
                     rs.gettext(
-                        "Amount for %(personalized_fee_title)s",
-                    )
-                    % {'personalized_fee_title': f"<i>{fee.title}</i>"},
+                        "Amount for {personalized_fee_title}",
+                    ).format(personalized_fee_title=f"<i>{fee.title}</i>"),
                 )
 
         return (

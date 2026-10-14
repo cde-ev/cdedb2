@@ -25,7 +25,7 @@
     {{ super() }}
     {{ util.breadcrumb_link(cdedblink("core/complaint_index"), gettext("Cases")) }}
     {% if "case" in ambience %}
-        {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case %s")|format(ambience['case']['id']),
+        {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case {}")|format(ambience['case']['id']),
                                 icon="gavel") }}
         {{ util.breadcrumb_link(cdedblink(action_target), gettext("Change"), active=True) }}
     {% else %}

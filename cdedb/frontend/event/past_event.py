@@ -266,7 +266,7 @@ class PastEventMixin(EventBaseFrontend):
                     thecourses.append(pcourse)
                 else:
                     rs.notify(
-                        "warning", n_("Line %(lineno)s is faulty."), {'lineno': lineno}
+                        "warning", n_("Line {lineno} is faulty."), {'lineno': lineno}
                     )
         if rs.has_validation_errors():
             return self.create_past_event_form(rs)

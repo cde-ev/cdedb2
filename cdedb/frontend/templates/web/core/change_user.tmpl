@@ -13,7 +13,7 @@
     {% if is_admin_variant %}
         {% trans name=committed_persona.get_name() %}Edit {{ name }}{% endtrans %}
     {% else %}
-        {% trans %}Edit Your Data{%endtrans%}
+        {% trans %}Edit Your Data{% endtrans %}
     {% endif %}
 {% endblock %}
 
@@ -44,7 +44,7 @@
         {{ util.form_input_text(name="given_names", label=gettext("Given Names"),
             info=gettext("For salutation, mailing, nametags and event notices. First name usually used.")) }}
         {{ util.form_input_text(name="legal_given_names", label=gettext("Legal Given Names"),
-            info=gettext("(If different from given names) For direct debits and donation receipts. Only visible to %(orgas_and_admins)s.")|format(
+            info=gettext("(If different from given names) For direct debits and donation receipts. Only visible to {orgas_and_admins}.")|format(
                     orgas_and_admins=util.href(docurl("Realm_Core_Privacy"), gettext("Orgas and Admins")))|s) }}
         {% if pending_persona.hasattr('show_legal_given_names') %}
             {{ util.form_input_checkbox(name="show_legal_given_names", label=gettext("Show legal given names for member search")) }}
@@ -61,7 +61,7 @@
         {% if pending_persona.hasattr('gender') %}
             {{ util.form_input_select(
                 name="gender", entries=enums['Genders']|enum_entries(processing=gettext), label=gettext("Gender"),
-                info=gettext("For lodgement assignment at events. Only visible to %(orgas_and_admins)s.")|format(
+                info=gettext("For lodgement assignment at events. Only visible to {orgas_and_admins}.")|format(
                     orgas_and_admins=util.href(docurl("Realm_Core_Privacy"), gettext("Orgas and Admins")))|s) }}
         {% endif %}
         {% if pending_persona.hasattr("pronouns") %}
@@ -89,11 +89,11 @@
                                                         " via direct debit authorization, in addition to the annual membership fee.")
                                                 + " " +
                                                 gettext("Your donation is outside of the minimal and maximal boundary values."
-                                                        " Please contact %(mail)s if you want to change it.")|format(mail=MANAGEMENT_ADDRESS)) }}
+                                                        " Please contact {mail} if you want to change it.")|format(mail=MANAGEMENT_ADDRESS)) }}
                     {{ util.input_hidden(name="donation", value=values["donation"]) }}
                 {% else %}
                     {{ util.form_input_text(name="donation", label=gettext("Annual Donation"), type="number",
-                                            attributes='min="%(min)s" max="%(max)s" step="0.01"'|s|format(min=min_donation, max=max_donation), addon="€",
+                                            attributes='min="{min}" max="{max}" step="0.01"'|s|format(min=min_donation, max=max_donation), addon="€",
                                             info=gettext("You allow the CdE to withdraw this amount annually"
                                                         " via direct debit authorization, in addition to the annual membership fee.")) }}
                 {% endif %}
@@ -105,7 +105,7 @@
         {% if pending_persona.hasattr("paper_expuls") %}
             {{ util.form_input_checkbox(name="paper_expuls", label=gettext("Printed exPuls"),
                                         info=gettext("The exPuls is published semi-anually printed and online. "
-                                                     "You can find further information about the online version at %(link)s.")|format(
+                                                     "You can find further information about the online version at {link}.")|format(
                                                      link=util.href(cdedblink('cde/view_misc'),
                                                                     (gettext("Members") + " / " +
                                                                      gettext("Miscellaneous"))))|s) }}

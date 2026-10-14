@@ -51,7 +51,7 @@
             <li>
                 {{ util.href(cdedblink("assembly/show_assembly", {'assembly_id': assembly.id}), assembly['title']) }}
                 <br />
-                {{ gettext("%(count)s participants")|format(count=attendees_count[assembly.id]) }}
+                {{ gettext("{count} participants")|format(count=attendees_count[assembly.id]) }}
                 <br />
                 <span class="small">
                     {{ util.href(cdedblink('assembly/list_ballots', {'assembly_id': assembly.id}),

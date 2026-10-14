@@ -856,7 +856,7 @@ class EventQueryBackend(EventBaseBackend, abc.ABC):
             if not new_id:
                 rs.notify(
                     "error",
-                    n_("Query with name '%(query)s' already exists for this event."),
+                    n_("Query with name '{query}' already exists for this event."),
                     {"query": stored_query.query_name},
                 )
                 return 0

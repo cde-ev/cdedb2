@@ -11,19 +11,19 @@
 {% set jshint = 'weak' %}
 
 {% block title %}
-    {% trans title=gettext("Case %s")|format(ambience['case'].id) %}
+    {% trans title=gettext("Case {}")|format(ambience['case'].id) %}
         Entry history ({{ title }})
     {% endtrans %}
 {% endblock %}
 {% block heading %}
-    {{ util.context_heading(gettext("Entry History"), gettext("Case %s")|format(ambience['case'].id),
+    {{ util.context_heading(gettext("Entry History"), gettext("Case {}")|format(ambience['case'].id),
                             'gavel', "") }}
 {% endblock %}
 
 {% block breadcrumb %}
     {{ super() }}
     {{ util.breadcrumb_link(cdedblink("core/complaint_index"), gettext("Cases")) }}
-    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case %s")|format(ambience['case']['id']),
+    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case {}")|format(ambience['case']['id']),
                             icon="gavel") }}
     {{ util.breadcrumb_link(cdedblink("core/case_history"), gettext("History"), active=True) }}
 {% endblock %}
@@ -98,7 +98,7 @@
                                 {% endif %}
                             </div>
                             <strong {% if version.is_purged %}class="text-danger" style="text-decoration: line-through;"{% endif %}>
-                                {{- gettext("Version %s")|format(loop.index) -}}
+                                {{- gettext("Version {}")|format(loop.index) -}}
                             </strong>
                             {% if version.is_purged %}({% trans %}purged{% endtrans %}){% endif %}
                             {% if version.authors %}

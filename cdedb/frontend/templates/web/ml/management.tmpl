@@ -27,7 +27,7 @@
         {% call util.notification('info') %}
             {% trans link = util.href(docurl("Handbuch_Moderator", anchor="eingeschränkte-moderatoren"),
                                       gettext("restricted moderator access"))|s %}
-                You only have %(link)s and may not change subscriptions.
+                You only have {link} and may not change subscriptions.
             {% endtrans %}
         {% endcall %}
     {% endif %}
@@ -83,7 +83,7 @@
                                 {{ util.anti_csrf_token('ml/remove_moderator') }}
                                 {{ util.input_hidden(name="moderator_id", value=moderator) }}
                                 {{ util.input_submit(label='', aclass="btn btn-xs btn-danger list-button-float", icon="minus",
-                                        title=gettext("Remove %(name)s as moderator")|format(
+                                        title=gettext("Remove {name} as moderator")|format(
                                             name=persona|persona_name)|s) }}
                             </form>
                         {% else %}
@@ -192,7 +192,7 @@
                                     {{ util.anti_csrf_token('ml/remove_subscriber') }}
                                     {{ util.input_hidden(name="subscriber_id", value=subscriber) }}
                                     {{ util.input_submit(label="", icon="minus", aclass="btn btn-xs btn-danger list-button-float",
-                                            title=gettext("Remove %(name)s as subscriber")|format(
+                                            title=gettext("Remove {name} as subscriber")|format(
                                                 name=subscribers[subscriber]|persona_name)|s) }}
                                 </form>
                             {% endif %}

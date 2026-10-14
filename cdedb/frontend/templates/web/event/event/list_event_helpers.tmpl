@@ -62,7 +62,7 @@
                                     {{ util.anti_csrf_token('event/remove_event_helper') }}
                                     {{ util.input_hidden(name="persona_id", value=persona.id) }}
                                     {{ util.input_submit(label="", icon="minus", aclass="btn btn-xs btn-danger list-button-float",
-                                            title=gettext("Remove %(name)s as event helper")|format(
+                                            title=gettext("Remove {name} as event helper")|format(
                                                 name=persona|persona_name)|s) }}
                                 </form>
                             {% endif %}

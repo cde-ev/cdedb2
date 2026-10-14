@@ -188,7 +188,7 @@ class CoreGenesisBackend(CoreBaseBackend):
             )
         if "status" in blockers.keys():
             raise ValueError(
-                n_("Unable to remove genesis case with status '%(status)s'."),
+                n_("Unable to remove genesis case with status '{status}'."),
                 {"status": blockers["status"]},
             )
         if not cascade:
@@ -196,7 +196,7 @@ class CoreGenesisBackend(CoreBaseBackend):
         cascade = affirm(set[str], cascade) & blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "genesis case",
                     "block": blockers.keys() - cascade,
@@ -209,11 +209,11 @@ class CoreGenesisBackend(CoreBaseBackend):
             if cascade:
                 if "unconfirmed" in cascade:
                     raise ValueError(
-                        n_("Unable to cascade %(blocker)s."), {"blocker": "unconfirmed"}
+                        n_("Unable to cascade {blocker}."), {"blocker": "unconfirmed"}
                     )
                 if "status" in cascade:
                     raise ValueError(
-                        n_("Unable to cascade %(blocker)s."), {"blocker": "status"}
+                        n_("Unable to cascade {blocker}."), {"blocker": "status"}
                     )
 
             if not blockers:
@@ -226,8 +226,8 @@ class CoreGenesisBackend(CoreBaseBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
-                    {"type": "assembly", "block": blockers.keys()},
+                    n_("Deletion of {type} blocked by {block}."),
+                    {"type": "genesis case", "block": blockers.keys()},
                 )
 
         return ret

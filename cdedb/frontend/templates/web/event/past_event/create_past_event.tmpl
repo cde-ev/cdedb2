@@ -23,7 +23,7 @@
                                     info=gettext("Link to photo gallery (e.g. <https://user:pwd@example.cde>) with http"
                                                  " authentification information encoded")|escape) }}
         {{ util.form_input_textarea(name="courses", label=gettext("Courses"),
-                               info=gettext('Enter one Course per line in the format: “%(number)s”;“%(title)s”;“%(desc)s”.')|
+                               info=gettext('Enter one Course per line in the format: “{number}”;“{title}”;“{desc}”.')|
                                     format(number=gettext("Number"), title=gettext("Title_[[name of an entity]]"), desc=gettext("Description"))) }}
 
         {{ util.form_input_static(aclass='text-info', icon='info-circle',

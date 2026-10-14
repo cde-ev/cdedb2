@@ -23,7 +23,7 @@
     <h2>{% trans %}CdE-Semester{% endtrans %}</h2>
 
     <p id="current-semester">
-        {% trans number="<span class='label label-default'>%s</span>"|s|format(period['id']) %}
+        {% trans number="<span class='label label-default'>{}</span>"|s|format(period['id']) %}
             We are currently in Semester {{ number }}.
         {% endtrans %}
     </p>
@@ -368,7 +368,7 @@
     <h2>{% trans %}exPuls-Semester{% endtrans %}</h2>
 
     <p id="expuls-number">
-        {% trans number="<span class='label label-default'>%s</span>"|s|format(expuls['id']) %}
+        {% trans number="<span class='label label-default'>{}</span>"|s|format(expuls['id']) %}
             The next exPuls will be number {{ number }}.
         {% endtrans %}
     </p>

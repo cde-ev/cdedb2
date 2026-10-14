@@ -269,14 +269,14 @@ class CdELastschriftBackend(CdEBaseBackend):
             cascade &= blockers.keys()
             if blockers.keys() - cascade:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {
                         "type": "lastschrift",
                         "block": blockers.keys() - cascade,
                     },
                 )
             if cascade:
-                msg = n_("Unable to cascade %(blocker)s.")
+                msg = n_("Unable to cascade {blocker}.")
                 if "revoked_at" in blockers:
                     raise ValueError(msg, {"blocker": "revoked_at"})
                 if "active_transactions" in blockers:
@@ -299,7 +299,7 @@ class CdELastschriftBackend(CdEBaseBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "lastschrift", "block": blockers.keys()},
                 )
         return ret

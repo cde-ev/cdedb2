@@ -730,7 +730,7 @@ class EventEventMixin(EventBaseFrontend):
         else:
             rs.notify(
                 "info",
-                n_("Mailinglist %(address)s already exists."),
+                n_("Mailinglist {address} already exists."),
                 {'address': ml_data.address},
             )
         if part_group_id:
@@ -1717,7 +1717,7 @@ class EventEventMixin(EventBaseFrontend):
                 if self.mlproxy.verify_existence(rs, orga_ml_data.address):
                     rs.notify(
                         "info",
-                        n_("Mailinglist %(address)s already exists."),
+                        n_("Mailinglist {address} already exists."),
                         {'address': orga_ml_data.address},
                     )
                 else:
@@ -1740,7 +1740,7 @@ class EventEventMixin(EventBaseFrontend):
                 else:
                     rs.notify(
                         "info",
-                        n_("Mailinglist %(address)s already exists."),
+                        n_("Mailinglist {address} already exists."),
                         {'address': participant_ml_data.address},
                     )
         rs.notify_return_code(new_id, success=n_("Event created."))

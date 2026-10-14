@@ -145,8 +145,8 @@ def detect_lodgement_wishes(
                 if (match.start() < other_span[1] and other_span[0] < match.end())
             ]
             msg = n_(
-                "Wish \"%(wish_text)s\" of %(from_name)s is ambiguous: It may refer "
-                "to %(other_name)s as well as %(more_names)s."
+                "Wish \"{wish_text}\" of {from_name} is ambiguous: It may refer "
+                "to {other_name} as well as {more_names}."
             )
             params = {
                 'wish_text': match.group(),
@@ -172,8 +172,7 @@ def detect_lodgement_wishes(
                 # if not, create the new wish object
                 # but first check, if the wish is allowed (considering genders) and
                 msg = n_(
-                    "Suppressing unpermitted wish edge from %(from_name)s to "
-                    "%(to_name)s."
+                    "Suppressing unpermitted wish edge from {from_name} to {to_name}."
                 )
                 params = {
                     'from_name': personas[registration['persona_id']].get_name(),
@@ -189,7 +188,7 @@ def detect_lodgement_wishes(
                     registration, ACTIVE_STATI
                 ) & _parts_with_status(other_registration, ACTIVE_STATI)
                 msg = n_(
-                    "Suppressing wish edge from %(from_name)s to %(to_name)s since"
+                    "Suppressing wish edge from {from_name} to {to_name} since"
                     " they will not be present together (even when considering the"
                     " waitlist)."
                 )

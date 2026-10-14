@@ -420,7 +420,7 @@ class AssemblyBaseFrontend(AbstractUserFrontend):
         else:
             rs.notify(
                 "info",
-                n_("Mailinglist %(address)s already exists."),
+                n_("Mailinglist {address} already exists."),
                 {'address': ml_data.address},
             )
         return self.redirect(rs, "assembly/show_assembly")
@@ -488,7 +488,7 @@ class AssemblyBaseFrontend(AbstractUserFrontend):
             if self.mlproxy.verify_existence(rs, presider_ml_data.address):
                 rs.notify(
                     "info",
-                    n_("Mailinglist %(address)s already exists."),
+                    n_("Mailinglist {address} already exists."),
                     {'address': presider_ml_data.address},
                 )
             else:
@@ -508,7 +508,7 @@ class AssemblyBaseFrontend(AbstractUserFrontend):
             else:
                 rs.notify(
                     "info",
-                    n_("Mailinglist %(address)s already exists."),
+                    n_("Mailinglist {address} already exists."),
                     {'address': attendee_ml_data.address},
                 )
         rs.notify_return_code(new_id, success=n_("Assembly created."))

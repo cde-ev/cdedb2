@@ -145,7 +145,7 @@ class CoreGenesisMixin(CoreBaseFrontend):
             rs.append_validation_error((
                 "gender",
                 ValueError(
-                    n_("Must specify gender for %(realm)s realm."),
+                    n_("Must specify gender for {realm} realm."),
                     {"realm": data["realm"]},
                 ),
             ))
@@ -658,7 +658,7 @@ class CoreGenesisMixin(CoreBaseFrontend):
                     return self.redirect(rs, "core/genesis_show_case")
             elif not self.coreproxy.verify_persona(rs, persona_id, case.realm.role):
                 msg = n_(
-                    "Invalid persona for update. Add additional realm first: %(realm)s."
+                    "Invalid persona for update. Add additional realm first: {realm}."
                 )
                 rs.notify("error", msg, {'realm': rs.gettext(str(case.realm))})
                 return self.redirect(rs, "core/genesis_show_case")

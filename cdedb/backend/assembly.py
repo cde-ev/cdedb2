@@ -1966,8 +1966,8 @@ class AssemblyBackend(AbstractBackend):
         cascade = affirm(set[str], cascade or set()) & blockers.keys()
         if blockers.keys() - cascade:  # TODO: coverage
             raise ValueError(
-                n_("Conclusion of assembly blocked by %(block)s."),
-                {"block": blockers.keys() - cascade},
+                n_("Conclusion of {type} blocked by {block}."),
+                {"type": "assembly", "block": blockers.keys() - cascade},
             )
 
         ret = 1
@@ -2002,8 +2002,8 @@ class AssemblyBackend(AbstractBackend):
                 )
             else:
                 raise ValueError(  # pragma: no cover
-                    n_("Conclusion of assembly blocked by %(block)s."),
-                    {"block": blockers.keys()},
+                    n_("Conclusion of {type} blocked by {block}."),
+                    {"type": "assembly", "block": blockers.keys()},
                 )
         return ret
 

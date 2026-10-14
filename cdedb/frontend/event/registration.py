@@ -184,7 +184,7 @@ class EventRegistrationMixin(EventBaseFrontend):
                     ValueError(
                         n_(
                             "More than one transfer for this account"
-                            " (lines %(first)s and %(second)s)."
+                            " (lines {first} and {second})."
                         ),
                         {'first': ds1['lineno'] + 1, 'second': ds2['lineno'] + 1},
                     ),
@@ -241,7 +241,7 @@ class EventRegistrationMixin(EventBaseFrontend):
             else:
                 rs.notify(
                     "error",
-                    n_("Unexpected error on line %(num)s."),
+                    n_("Unexpected error on line {num}."),
                     {'num': result.index + 1},
                 )
             return self.batch_fees_form(
@@ -786,13 +786,13 @@ class EventRegistrationMixin(EventBaseFrontend):
                             choice_key(rank),
                             ValueError(
                                 n_(
-                                    "Cannot have the same course as %(i)s."
-                                    " and %(j)s. choice."
+                                    "Cannot have the same course as {i}."
+                                    " and {j}. choice."
                                 )
                                 if orga_input
                                 else n_(
-                                    "You cannot have the same course as %(i)s."
-                                    " and %(j)s. choice."
+                                    "You cannot have the same course as {i}."
+                                    " and {j}. choice."
                                 ),
                                 {'i': x + 1, 'j': rank + 1},
                             ),
@@ -816,7 +816,7 @@ class EventRegistrationMixin(EventBaseFrontend):
                     (
                         choice_key(x),
                         ValueError(
-                            n_("You must choose at least %(min_choices)s courses."),
+                            n_("You must choose at least {min_choices} courses."),
                             {'min_choices': track.min_choices},
                         ),
                     )
@@ -1596,7 +1596,7 @@ class EventRegistrationMixin(EventBaseFrontend):
 
         if count:
             rs.notify(
-                "success", n_("Updated %(count)s personalized fees."), {'count': count}
+                "success", n_("Updated {count} personalized fees."), {'count': count}
             )
         else:
             rs.notify("info", n_("Nothing changed."))

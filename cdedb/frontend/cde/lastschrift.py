@@ -268,7 +268,7 @@ class CdELastschriftMixin(CdEBaseFrontend):
             rs.append_validation_error((
                 "donation",
                 ValidationWarning(
-                    n_("User already set a different donation of %(donation)s."),
+                    n_("User already set a different donation of {donation}."),
                     {"donation": money_filter(persona.donation)},
                 ),
             ))
@@ -277,7 +277,7 @@ class CdELastschriftMixin(CdEBaseFrontend):
             rs.append_validation_error((
                 "donation",
                 ValueError(
-                    n_("Lastschrift donation must be at least %(min)s."),
+                    n_("Lastschrift donation must be at least {min}."),
                     {"min": money_filter(min_donation)},
                 ),
             ))
@@ -568,7 +568,7 @@ class CdELastschriftMixin(CdEBaseFrontend):
             )
         rs.notify(
             "success",
-            n_("%(num)s Direct Debits issued. Notification mails sent."),
+            n_("{num} Direct Debits issued. Notification mails sent."),
             {'num': len(transaction_ids)},
         )
         return self.redirect(rs, "cde/lastschrift_index")

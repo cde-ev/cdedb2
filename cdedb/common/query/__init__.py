@@ -386,7 +386,7 @@ class QueryScope(CdEIntEnum):
         }
         if self in event_spec_map:
             if not event:
-                raise ValueError(n_("Constructing the query spec for %(scope)s"
+                raise ValueError(n_("Constructing the query spec for {scope}"
                                     " requires additional event information."),
                                  {"scope": self})
             return event_spec_map[self](event, courses, lodgements, lodgement_groups)

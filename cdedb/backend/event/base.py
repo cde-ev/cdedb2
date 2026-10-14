@@ -744,7 +744,7 @@ class EventBaseBackend(EventLowLevelBackend):
 
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     'type': "orga token",
                     'block': blockers.keys() - cascade,
@@ -785,7 +785,7 @@ class EventBaseBackend(EventLowLevelBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {'type': "orga token", 'block': blockers.keys()},
                 )
 

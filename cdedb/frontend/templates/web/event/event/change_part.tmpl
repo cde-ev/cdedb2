@@ -15,7 +15,7 @@
 {% endblock %}
 
 {% block heading %}
-    {{ util.context_heading(gettext("Edit part %(part_title)s")|format(part_title=ambience['event']['parts'][part_id]['title']),
+    {{ util.context_heading(gettext("Edit part {part_title}")|format(part_title=ambience['event']['parts'][part_id]['title']),
                             ambience['event']['title'], 'chalkboard-teacher', gettext("Event")) }}
 {% endblock %}
 
@@ -45,7 +45,7 @@
         {{ util.form_input_text(name="part_end", label=gettext("End"), type='date') }}
         {{ util.form_input_select(name="waitlist_field_id", entries=fields['waitlist_field_id']|entries('id', 'title'),
                                   label=gettext("Field for Waitlist"), nulloption=nbsp,
-                                  info=gettext("Field to store the %(link)s ranking of this part."
+                                  info=gettext("Field to store the {link} ranking of this part."
                                                " Fieldtype: Integer")|format(
                                                link=util.href(docurl("Handbuch_Orga_Warteliste"),
                                                               gettext("Waitlist")))|s

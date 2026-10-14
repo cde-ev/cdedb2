@@ -229,10 +229,10 @@
     <h2>{% trans %}All active Authorizations{% endtrans %} [{{ active_lastschrifts|length }}]</h2>
     <p>
         {% trans money=active_lastschrift_donations|money %}
-            The total amount of donations is %(money)s.
+            The total amount of donations is {money}.
         {% endtrans %}
         {% trans money=(active_lastschrift_donations + annual_fee*active_lastschrifts|length)|money %}
-            Including the annual membership fees, this sums up to %(money)s.
+            Including the annual membership fees, this sums up to {money}.
         {% endtrans %}
     </p>
     <div class="row" id="active-authorizations">

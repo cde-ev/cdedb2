@@ -394,7 +394,7 @@ class CoreBaseFrontend(AbstractFrontend):
         if rs.has_validation_errors():  # pragma: no cover
             return self.index(rs)
         count = self.coreproxy.logout(rs, other_sessions=True)
-        rs.notify("success", n_("%(count)s session(s) terminated."), {'count': count})
+        rs.notify("success", n_("{count} session(s) terminated."), {'count': count})
         # Unset persona_id so the notification is encoded correctly.
         rs.user.persona_id = None
         ret = self.redirect(rs, "core/index")
@@ -1604,7 +1604,7 @@ class CoreBaseFrontend(AbstractFrontend):
                 rs.append_validation_error((
                     "donation",
                     ValueError(
-                        n_("Lastschrift donation must be between %(min)s and %(max)s."),
+                        n_("Lastschrift donation must be between {min} and {max}."),
                         {
                             "min": money_filter(min_donation),
                             "max": money_filter(max_donation),
@@ -1784,7 +1784,7 @@ class CoreBaseFrontend(AbstractFrontend):
                     "donation",
                     ValidationWarning(
                         n_(
-                            "Lastschrift donation is outside of %(min)s and %(max)s."
+                            "Lastschrift donation is outside of {min} and {max}."
                             " The user will not be able to change this amount by himself."
                         ),
                         {
@@ -2240,7 +2240,7 @@ class CoreBaseFrontend(AbstractFrontend):
                     rs.append_validation_error((
                         admin_role.marker,
                         ValueError(
-                            n_("Cannot grant this privilege to %(reason)s."),
+                            n_("Cannot grant this privilege to {reason}."),
                             {
                                 "reason": reason_map.get(
                                     admin_role.required_roles, n_("this user")
@@ -2867,9 +2867,7 @@ class CoreBaseFrontend(AbstractFrontend):
             return self.change_password_form(rs)
         else:
             count = self.coreproxy.logout(rs, other_sessions=True, this_session=False)
-            rs.notify(
-                "success", n_("%(count)s session(s) terminated."), {'count': count}
-            )
+            rs.notify("success", n_("{count} session(s) terminated."), {'count': count})
             return self.redirect_show_user(rs, rs.user.persona_id)
 
     @access(Roles.anonymous)
@@ -3398,7 +3396,7 @@ class CoreBaseFrontend(AbstractFrontend):
         if query_name not in queries_by_name:
             rs.notify(
                 "error",
-                n_("Unknown query name: '%(query_name)s'"),
+                n_("Unknown query name: '{query_name}'"),
                 {"query_name": query_name},
             )
             return self.redirect(rs, scope.get_target())

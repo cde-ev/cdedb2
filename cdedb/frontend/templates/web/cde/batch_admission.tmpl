@@ -62,10 +62,10 @@
             {{ util.make_icon('info-circle') }} {% trans %}Enter one dataset per line.{% endtrans %}
             {% trans %}Use the following format:{% endtrans %}
         </p>
-        <pre>{{   "&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;<!--
-                -->&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;<!--
-                -->&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;<!--
-                -->&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;;&quot;%s&quot;"|
+        <pre>{{   "&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;<!--
+                -->&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;<!--
+                -->&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;<!--
+                -->&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;;&quot;{}&quot;"|
                 format(_("Academy"), _("Course"), _("Family Name"), _("Legal Given Names"), _("Given Names"), _("Title_[[of a persona]]"), _("Name Affix"),
                        _("Birth Name"), _("Gender"), _("Address Supplement"), _("Street and House Number"), _("Zipcode"), _("City"),
                        _("Country"), _("Phone number"), _("Mobilephone number"), _("E-Mail"), _("Birthday"))|s }}
@@ -158,7 +158,7 @@
                                 {%- endfor %}
                                 {{ util.input_select("resolution{}".format(dataset['lineno']), myentries,
                                         nulloption=nbsp, aclass="form-control select-action",
-                                        arialabel=gettext("Operation for line %s")|format(dataset['lineno'])) }}
+                                        arialabel=gettext("Operation for line {}")|format(dataset['lineno'])) }}
                             </div>
                             {% if dataset['pevent_id'] %}
                                 {{ util.input_checkbox("is_orga{}".format(dataset['lineno']), label=gettext("Orga")) }}

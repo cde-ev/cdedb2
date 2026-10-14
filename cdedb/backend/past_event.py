@@ -262,7 +262,7 @@ class PastEventBackend(AbstractBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "past_event",
                     "block": blockers.keys() - cascade,
@@ -318,7 +318,7 @@ class PastEventBackend(AbstractBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "past_event", "block": blockers.keys()},
                 )
         return ret
@@ -464,7 +464,7 @@ class PastEventBackend(AbstractBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "past_course",
                     "block": blockers.keys() - cascade,

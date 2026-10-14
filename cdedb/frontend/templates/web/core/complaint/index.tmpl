@@ -52,7 +52,7 @@
                             <div class="col-md-2">
                                 {{- util.href(
                                     cdedblink("core/show_case", {'case_id': case.id}),
-                                    gettext("Case %s")|s|format(case.id)
+                                    gettext("Case {}")|s|format(case.id)
                                 ) }}
                                 {{ generic_complaint.case_status_flags(case) }}
                             </div>

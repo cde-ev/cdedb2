@@ -194,7 +194,7 @@ class CdEParseMixin(CdEBaseFrontend):
                 p = (
                     "statement_file",
                     ValueError(
-                        n_("Line %(lineno)s does not have the correct columns."),
+                        n_("Line {lineno} does not have the correct columns."),
                         {'lineno': i + 1},
                     ),
                 )
@@ -384,7 +384,7 @@ class CdEParseMixin(CdEBaseFrontend):
                         ValueError(
                             n_(
                                 "More than one transfer for this account"
-                                " (lines %(first)s and %(second)s)."
+                                " (lines {first} and {second})."
                             ),
                             {'first': ds1['lineno'] + 1, 'second': ds2['lineno'] + 1},
                         ),
@@ -460,7 +460,7 @@ class CdEParseMixin(CdEBaseFrontend):
             else:
                 rs.notify(
                     "error",
-                    n_("Unexpected error on line %(num)s."),
+                    n_("Unexpected error on line {num}."),
                     {'num': result.index + 1},
                 )
             return self.money_transfers_form(

@@ -35,7 +35,7 @@
 {% block heading %}
     {{ util.doclink_("Handbuch_Orga_Teilnahmebeitraege") }}
     {% if 'fee' in ambience %}
-        {{ util.context_heading(gettext("Set Personalized Fees for %(fee_title)s")|format(fee_title=ambience['fee'].title),
+        {{ util.context_heading(gettext("Set Personalized Fees for {fee_title}")|format(fee_title=ambience['fee'].title),
                                 ambience['event'].title, 'chalkboard-teacher') }}
     {% else %}
         {{ util.context_heading(gettext("Select Personalized Fee"), ambience['event'].title,

@@ -296,7 +296,7 @@ class RequestState(ConnectionContainer):
     ) -> None:
         """Store a notification for later delivery to the user."""
         if ntype not in NOTIFICATION_TYPES:
-            raise ValueError(n_("Invalid notification type %(t)s found."), {'t': ntype})
+            raise ValueError(n_("Invalid notification type {t} found."), {'t': ntype})
         params = params or {}
         self.notifications.append((ntype, message, params))
 
@@ -468,9 +468,7 @@ def make_proxy[B: AbstractBackend](backend: B, internal: bool = False) -> B:
                 getattr(attr, "internal", False) and not internal,
                 not callable(attr),
             ]):
-                raise PrivilegeError(
-                    n_("Attribute %(name)s not public"), {"name": name}
-                )
+                raise PrivilegeError(n_("Attribute {name} not public"), {"name": name})
 
             return wrapit(attr)
 
@@ -824,15 +822,15 @@ def unwrap[T](data: None | Mapping[Any, T] | Collection[T]) -> T | None:
         return None
     if isinstance(data, (str, bytes)):
         raise TypeError(
-            n_("Cannot unwrap str or bytes. Got %(data)s."), {'data': type(data)}
+            n_("Cannot unwrap str or bytes. Got {data}."), {'data': type(data)}
         )
     if not isinstance(data, collections.abc.Collection):
         raise TypeError(
-            n_("Can only unwrap collections. Got %(data)s."), {'data': type(data)}
+            n_("Can only unwrap collections. Got {data}."), {'data': type(data)}
         )
     if not len(data) == 1:
         raise ValueError(
-            n_("Can only unwrap collections with one element. Got %(len)s elements."),
+            n_("Can only unwrap collections with one element. Got {len} elements."),
             {'len': len(data)},
         )
     if isinstance(data, collections.abc.Mapping):
@@ -1526,7 +1524,7 @@ def cast_field_entries(
     }
     if len(ret) != len(entries):
         _LOGGER.warning(
-            "Casting of field entries produced duplicated: %s vs %s", ret, entries
+            "Casting of field entries produced duplicates: %s vs %s", ret, entries
         )
     return ret
 

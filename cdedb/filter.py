@@ -403,6 +403,22 @@ def tex_escape_filter(val: Any | None) -> str | None:
         return val
 
 
+def format_filter(val: str, *args: Any, **kwargs: Any) -> str:
+    """Override jinjas default format filter."""
+    val = jinja2.filters.soft_str(val)
+
+    # Catch old-style-formatting during testing.
+    try:
+        val_ = val % (args or kwargs)
+    except TypeError:
+        pass
+    else:
+        if val_ != val:
+            raise RuntimeError(val)
+
+    return val.format(*args, **kwargs)
+
+
 @overload
 def enum_filter(val: None, enum_: type[enum.Enum]) -> None: ...
 
@@ -897,4 +913,5 @@ JINJA_FILTERS = {
     'multiselect_selectize': multiselect_selectize_filter,
     'dict_entries': dict_entries_filter,
     'entries': entries_filter,
+    'format': format_filter,
 }

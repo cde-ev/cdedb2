@@ -46,7 +46,7 @@
             {% call util.notification('info') %}
                 {% trans link = util.href(docurl("Handbuch_Moderator", anchor="eingeschränkte-moderatoren"),
                                           gettext("restricted moderator access"))|s %}
-                    You only have %(link)s and may not change subscriptions.
+                    You only have {link} and may not change subscriptions.
                 {% endtrans %}
                 {% trans %}
                     Some fields may only be changed by admins.
@@ -133,7 +133,7 @@
                 name="roster_visibility", label=gettext("Roster Visibility"),
                 entries=enums["MailinglistRosterVisibility"]|enum_entries(processing=gettext),
                 actualreadonly=readonly, info=gettext(
-                    "'%(subscribable)s' means everyone who can freely subscribe to this list."
+                    "'{subscribable}' means everyone who can freely subscribe to this list."
                     " For lists with moderated opt-in this means only the current subscribers."
                 )|format(
                     subscribable=gettext(enums["MailinglistRosterVisibility"].subscribable|string)
@@ -164,7 +164,7 @@
                 {% else %}
                     {{ util.form_input_static(
                             name="event_part_group_id", label=gettext("Part Group"),
-                            value='<div class="text-muted">%s%s%s</div>'|format(
+                            value='<div class="text-muted">{}{}{}</div>'|format(
                                 util.make_icon('info-circle'), nbsp, gettext("Available after creation."))|s,
                             outerclass="event-specific") }}
                 {% endif %}
@@ -232,7 +232,7 @@
         <script nonce="{{ csp_nonce }}">
             $('#configuremailinglistform')
                 .cdedbConfigureMailinglist(
-                    '{{ gettext("Preview: %(preview)sMail Subject Here")|format(
+                    '{{ gettext("Preview: {preview}Mail Subject Here")|format(
                             preview='<span id="subject-prefix-preview"></span>')|s }}'
                 );
         </script>

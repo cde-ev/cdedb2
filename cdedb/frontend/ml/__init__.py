@@ -106,17 +106,17 @@ class MlFrontend(MlMailmanMixin, MlBaseFrontend):
                         error += 1
             if success:
                 rs.notify(
-                    "success", n_("%(count)s messages moderated."), {"count": success}
+                    "success", n_("{count} messages moderated."), {"count": success}
                 )
             if warning:
                 rs.notify(
                     "warning",
-                    n_("%(count)s messages not moderated."),
+                    n_("{count} messages not moderated."),
                     {"count": warning},
                 )
             if error:
                 rs.notify(
-                    "error", n_("%(count)s messages not moderated."), {"count": error}
+                    "error", n_("{count} messages not moderated."), {"count": error}
                 )
 
         return self.redirect(rs, "ml/message_moderation")

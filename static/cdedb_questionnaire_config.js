@@ -152,7 +152,7 @@ var inputTypes = {
                     form_group.find(".tmp").remove();
 
                     let field_name = $(this).find("option:selected").text();
-                    let error = duplicate_field_error.replace("%(field_name)s", field_name);
+                    let error = duplicate_field_error.replace("{field_name}", field_name);
                     form_group.find(":contains(" + $(error).text() + ")").remove();
 
                     if (val === "" || (x[val] ?? 0) <= 1) {

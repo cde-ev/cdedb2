@@ -37,7 +37,7 @@
             {{ util.form_input_select(name=choice_name.format(i), nulloption=nbsp, actualreadonly=is_locked,
                                       aclass="choice_group_select" if cco.is_complex() else "",
                                       attributes="data-track_group_id={}".format(cco['id']) if cco.is_complex() else "",
-                                      label=gettext("%s. Choice")|format(i + 1), entries=course_entries,
+                                      label=gettext("{}. Choice")|format(i + 1), entries=course_entries,
                                       info=(gettext("Optional choice") if i >= min_choices else "")) }}
         {% endfor %}
 
@@ -718,7 +718,7 @@
             <tr id="eventfee_{{ fee.id }}" data-fee_id="{{ fee.id }}" class="eventfee">
                 <td class="nowrap">
                     {{- util.make_icon(fee.kind.get_icon(), title=gettext(
-                            "%(fee_kind)s (Category: %(category)s, Budget: %(budget)s)")|format(
+                            "{fee_kind} (Category: {category}, Budget: {budget})")|format(
                                 fee_kind=gettext(fee.kind|string), category=gettext(fee.kind.category|string), budget=gettext(fee.kind.budget|string))) -}}
                 </td>
                 <td id="eventfee-title-{{ fee.id }}" {% if fee.notes %}title="{{ fee.notes }}"{% endif %}
@@ -871,7 +871,7 @@
                                     title=(
                                         gettext("Event is balanced. May not change fee configuration.")
                                         if ambience['event'].is_balanced else
-                                        gettext("Change fee %(fee_title)s")|format(fee_title=fee['title'])
+                                        gettext("Change fee {fee_title}")|format(fee_title=fee['title'])
                                     )) }}
                             <form action="{{ cdedblink("event/delete_fee", {'fee_id': fee.id}) }}"
                                   method="POST" id="deleteeventfeeform{{ fee.id }}" class="display-inline">
@@ -883,7 +883,7 @@
                                         title=(
                                             gettext("Event is balanced. May not change fee configuration.")
                                             if ambience['event'].is_balanced else
-                                            gettext("Delete fee %(fee_title)s")|format(fee_title=fee['title'])
+                                            gettext("Delete fee {fee_title}")|format(fee_title=fee['title'])
                                         )) }}
                             </form>
                         {% endif %}
