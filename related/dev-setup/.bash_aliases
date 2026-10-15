@@ -14,7 +14,7 @@ alias cdb="sudo -u cdb psql -U cdb -d cdb"
 alias reload="make -C /cdedb2 reload"
 alias sample-data="make -C /cdedb2 sample-data"
 
-alias lint="uv run --directory=/cdedb2 ruff format --check; uv run --directory=/cdedb2 ruff check"
+alias lint="uv run --directory=/cdedb2 ruff format --check; uv run --directory=/cdedb2 ruff check; uv run --directory=/cdedb2 cdedb dev check-i18n"
 alias format="uv run --directory=/cdedb2 ruff format"
 alias ruff-cdedb="uv run --directory=/cdedb2 ruff check"
 alias mypy-cdedb="uv run --directory=/cdedb2 mypy"
