@@ -4162,6 +4162,8 @@ LG Emilia
         self.assertNonPresence("Admin-Notizen Test!")
         self.traverse("Bearbeiten")
         f = self.response.forms["changedataform"]
+        # check that existing notes are prefilled...
+        self.assertEqual(f["notes"].value, "Beispielhaft, Besser, Baum.")
         f["notes"] = "Test!"
         self.submit(f)
         self.assertPresence("Admin-Notizen Test!")
