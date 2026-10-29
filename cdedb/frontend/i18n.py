@@ -1,3 +1,4 @@
+# These are some errors in the original jinja code, that we lint against.
 # ruff: disable[non-pep585-annotation]
 # ruff: disable[non-pep604-annotation-optional]
 # mypy: disable-error-code="ignore-without-code"
@@ -17,7 +18,12 @@ class MyI18n(jinja2.ext.i18n):
     These methods are taken almost verbatim from the jinja qs of 3.1.6, which is current
     as of 2026-10-14.
 
-    The only adjustments in these methods are marked by comments.
+    The only adjustments in these methods are marked by ###-block comments, followed
+    by the original code commented out.
+    All other comments are from the original source.
+
+    source permalink: https://github.com/pallets/jinja/blob/5ef70112a1ff19c05324ff889dd30405b1002044/src/jinja2/ext.py
+    source non-permalink: https://github.com/pallets/jinja/blob/main/src/jinja2/ext.py
     """
 
     def _parse_block(
