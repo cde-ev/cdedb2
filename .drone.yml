@@ -123,6 +123,8 @@ steps:
     - success
   commands:
     - make --keep-going lint
+  environment:
+    I18N_CHECK_OPTIONS: --fail-on-error
 - name: testsuite-setup
   image: cdedb
   pull: never # do not try to pull image from docker hub
@@ -471,6 +473,8 @@ steps:
     - success
   commands:
     - make --keep-going lint
+  environment:
+    I18N_CHECK_OPTIONS: --fail-on-error
 - name: testsuite-setup
   image: cdedb
   pull: never # do not try to pull image from docker hub

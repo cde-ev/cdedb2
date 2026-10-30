@@ -3,9 +3,13 @@
 # ruff: disable[non-pep604-annotation-optional]
 # mypy: disable-error-code="ignore-without-code"
 
+import pathlib
+import string
 import typing as t
 
 import jinja2.ext
+from babel.messages.catalog import Catalog, Message, TranslationError
+from babel.messages.pofile import read_po
 from jinja2 import nodes
 from jinja2.parser import Parser
 from jinja2.utils import concat
@@ -166,3 +170,101 @@ class MyI18n(jinja2.ext.i18n):
                     None,  # '**dyn_kwargs'
                 )
         return nodes.Output([node])
+
+
+def check_brace_format(catalog: Catalog | None, message: Message) -> None:
+    """
+    Custom pybabel validator for python-brace-format.
+
+    Similar to 'babel.messages.checkers.python-format'.
+
+    Checks keyword, positional and explicit positional placeholders, but is less strict
+    for singulars of pluralized messages, similar to 'msgfmt'.
+    """
+    # Only run the check if the source message actually uses brace formatting
+    if not message.python_brace_format:
+        return
+
+    msgids = message.id
+    if not isinstance(msgids, (list, tuple)):
+        msgids = (msgids,)
+    msgstrs = message.string
+    if not isinstance(msgstrs, (list, tuple)):
+        msgstrs = (msgstrs,)
+
+    _validate_placeholders(msgids[0], msgstrs[0], strict=not message.pluralizable)
+    if message.pluralizable and len(msgids) > 1:
+        for msgstr in msgstrs[1:]:
+            _validate_placeholders(msgids[1], msgstr, strict=True)
+
+
+def _analyze_placeholders(text: str) -> tuple[set[str], int]:
+    """Extract keywords and number of positional placeholders for a format string."""
+    keywords = set()
+    max_explicit_idx = -1
+    implicit_count = 0
+
+    try:
+        for _, name, _, _ in string.Formatter().parse(text):
+            if name is None:
+                continue
+
+            if name.isdigit():  # Explicit positional: {0}, {1}
+                max_explicit_idx = max(max_explicit_idx, int(name))
+            elif not name:  # Implicit sequential positional: {}
+                implicit_count += 1
+            else:  # Named parameter: {variable_name}
+                keywords.add(name)
+    except ValueError as e:
+        raise TranslationError(f"Malformed brace syntax: {e}")
+
+    return keywords, max(max_explicit_idx + 1, implicit_count)
+
+
+def _validate_placeholders(source: str, trans: str | None, strict: bool) -> None:
+    """
+    Check that the placeholders in 'source' and 'trans' are compatible.
+
+    If 'strict' is False (for singulars of pluralized messages), placeholders from the
+    source may be omitted. Otherwise, require named placeholders to match exactly.
+
+    'pybabel' always allows named placeholders to be omitted, but 'msgfmt' only allows
+    this for the singular of pluralized messages.
+    'msgfmt' does not support brace-format, but we emulate it's stricter validation.
+    """
+    if not trans:
+        return
+
+    source_keywords, source_positionals = _analyze_placeholders(source)
+    trans_keywords, trans_positionals = _analyze_placeholders(trans)
+
+    # 1. Validate named placeholders.
+    missing_kw = source_keywords - trans_keywords
+    if missing_kw and strict:
+        raise TranslationError(
+            f"Missing named placeholders: {", ".join(map(repr, sorted(missing_kw)))}"
+        )
+
+    extra_kw = trans_keywords - source_keywords
+    if extra_kw:
+        raise TranslationError(
+            f"Unexpected named placeholders: {", ".join(map(repr, sorted(extra_kw)))}"
+        )
+
+    # 2. Validate number of positionals.
+    if source_positionals != trans_positionals:
+        raise TranslationError(
+            f"Positional placeholder mismatch."
+            f" msgid needs {source_positionals} parameter(s),"
+            f" but msgstr consumes {trans_positionals}."
+        )
+
+
+def check_catalog(path: pathlib.Path, root: pathlib.Path) -> list[str]:
+    with path.open("r", encoding="utf8") as f:
+        cat = read_po(f)
+    rel_path_str = path.relative_to(root).as_posix()
+    return [
+        f"{rel_path_str}:{m.lineno}: Error in {m.id!r}: {", ".join(map(str, errs))}"
+        for m, errs in cat.check()
+    ]

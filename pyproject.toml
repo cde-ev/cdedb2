@@ -70,6 +70,9 @@ ldap = [
     "psycopg[binary,pool]==3.2.12",
 ]
 
+[project.entry-points]
+"babel.checkers" = { python_brace_format = "cdedb.frontend.i18n:check_brace_format" }
+
 [build-system]
 requires = ["uv_build"]
 build-backend = "uv_build"
