@@ -1,6 +1,11 @@
 
 -- Get all rejected sender addresses of last 28 days from ml log
 
+-- This is configured in the cdb crontab in production as:
+-- SHELL=/bin/bash
+-- MAILTO="admin-dmarc@lists.cde-ev.de, cde@mifritscher.de"
+-- 30 8 * * * psql -f /cdedb2/bin/get-recent-spammer-domains.sql
+
 BEGIN;
 
     DROP TABLE IF EXISTS temp_rejected_senders;
@@ -56,4 +61,3 @@ BEGIN;
     ORDER BY anz DESC LIMIT 50;
 
 ROLLBACK;
-
