@@ -5116,6 +5116,9 @@ msgstr "Forcieren eines Abstimmungsstarts ist nur im Entwicklermodus möglich."
 msgid "Unable to remove active ballot."
 msgstr "Eine aktive Abstimmung kann nicht gelöscht werden."
 
+msgid "You are not participating in this assembly."
+msgstr "Du nimmst nicht an der Versammlung teil."
+
 msgid "Ballot is outside its voting period."
 msgstr "Abstimmung ist außerhalb des Abstimmungszeitraums."
 
@@ -7417,6 +7420,16 @@ msgstr "Ergebnisdetails"
 msgid "Ballot Comment"
 msgstr "Abstimmungskommentar"
 
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid ""
+"Voting has not started yet. This is a preview how the voting form will look "
+"like."
+msgstr ""
+"Die Abstimmung hat noch nicht begonnen. Dies ist eine Vorschau, wie das "
+"Abstimmungsformular aussehen wird."
+
 #, python-brace-format
 msgid "Result ({title})"
 msgstr "Ergebnis ({title})"
@@ -7577,9 +7590,6 @@ msgstr "Anzahl"
 
 msgid "Your Vote"
 msgstr "Deine Stimme"
-
-msgid "You are not participating in this assembly."
-msgstr "Du nimmst nicht an der Versammlung teil."
 
 msgid "You did not vote."
 msgstr "Du hast nicht abgestimmt."
@@ -14271,9 +14281,6 @@ msgstr "Fragebogen-Teil löschen"
 msgid "Reorder Questionnaires ({title})"
 msgstr "Fragebögen umordnen ({title})"
 
-msgid "Preview"
-msgstr "Vorschau"
-
 msgid "Magic Role"
 msgstr "Spezialfunktion"
 
@@ -15278,7 +15285,7 @@ msgid "Moderation"
 msgstr "Moderation"
 
 msgid "Roster Visibility"
-msgstr "Sichtbarkeit für Abonnent:innen"
+msgstr "Sichtbarkeit der Abonnent:innen"
 
 #, python-brace-format
 msgid ""

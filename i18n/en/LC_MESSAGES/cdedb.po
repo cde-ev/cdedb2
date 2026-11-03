@@ -1620,11 +1620,13 @@ msgstr ""
 msgid "Add another word or two. Uncommon words are better."
 msgstr ""
 
+#, fuzzy
 msgid "Straight rows of keys are easy to guess."
-msgstr ""
+msgstr "Repeats like “aaa” are easy to guess."
 
+#, fuzzy
 msgid "Short keyboard patterns are easy to guess."
-msgstr ""
+msgstr "Repeats like “aaa” are easy to guess."
 
 msgid "Use a longer keyboard pattern with more turns."
 msgstr ""
@@ -1632,9 +1634,10 @@ msgstr ""
 msgid "Repeats like \"aaa\" are easy to guess."
 msgstr "Repeats like “aaa” are easy to guess."
 
+#, fuzzy
 msgid ""
 "Repeats like \"abcabcabc\" are only slightly harder to guess than \"abc\"."
-msgstr ""
+msgstr "Repeats like “aaa” are easy to guess."
 
 msgid "Avoid repeated words and characters."
 msgstr ""
@@ -1645,8 +1648,9 @@ msgstr "Sequences like “abc“ or “6543” are easy to guess."
 msgid "Avoid sequences."
 msgstr ""
 
+#, fuzzy
 msgid "Recent years are easy to guess."
-msgstr ""
+msgstr "Repeats like “aaa” are easy to guess."
 
 msgid "Avoid recent years."
 msgstr ""
@@ -2545,8 +2549,9 @@ msgstr ""
 msgid "Must have privileged access to change assembly."
 msgstr ""
 
+#, fuzzy
 msgid "Assembly already concluded."
-msgstr ""
+msgstr "Assembly concluded"
 
 msgid "Cannot alter assembly presiders after assembly has been concluded."
 msgstr ""
@@ -2560,8 +2565,9 @@ msgstr ""
 msgid "Cannot delete assembly with locked ballots."
 msgstr ""
 
+#, fuzzy
 msgid "Assembly"
-msgstr ""
+msgstr "Assemblies"
 
 msgid "Must have privileged access to change ballot."
 msgstr ""
@@ -2669,8 +2675,9 @@ msgstr ""
 msgid "Cannot delete attachment once any linked ballot has been locked."
 msgstr ""
 
+#, fuzzy
 msgid "Assembly Attachment"
-msgstr ""
+msgstr "Attachment added"
 
 msgid "Must have privileged access to add attachment link."
 msgstr ""
@@ -2701,8 +2708,9 @@ msgid ""
 "have been locked."
 msgstr ""
 
+#, fuzzy
 msgid "Deleted attachment version can not be changed."
-msgstr ""
+msgstr "Attachment version changed"
 
 msgid "Must have privileged access to remove attachment version."
 msgstr ""
@@ -2793,8 +2801,9 @@ msgstr ""
 msgid "Multiple active permits are disallowed."
 msgstr ""
 
+#, fuzzy
 msgid "Invalid persona."
-msgstr ""
+msgstr "Invalid External Fee Configurations"
 
 #, python-brace-format
 msgid "Deletion of {type} blocked by {block}."
@@ -2816,8 +2825,9 @@ msgstr ""
 msgid "Transaction already tallied."
 msgstr ""
 
+#, fuzzy
 msgid "Transaction was not successful."
-msgstr ""
+msgstr "Successful"
 
 msgid "This period does not exist."
 msgstr ""
@@ -3125,8 +3135,9 @@ msgstr ""
 msgid "Could not determine persona to reset."
 msgstr ""
 
+#, fuzzy
 msgid "May not provide both old password and reset_cookie."
-msgstr ""
+msgstr "Password reset cookie created"
 
 msgid "Password verification failed."
 msgstr ""
@@ -3177,8 +3188,9 @@ msgstr ""
 msgid "Username change failed."
 msgstr ""
 
+#, fuzzy
 msgid "Genesis modification failed."
-msgstr ""
+msgstr "unconfirmed"
 
 msgid "Event mismatch."
 msgstr ""
@@ -3246,11 +3258,13 @@ msgstr ""
 msgid "Event already balanced."
 msgstr ""
 
+#, fuzzy
 msgid "Event isn't balanced."
-msgstr ""
+msgstr "Event balanced"
 
+#, fuzzy
 msgid "Event isn't locked."
-msgstr ""
+msgstr "Event locked"
 
 msgid "Only courses from one event allowed."
 msgstr ""
@@ -3378,8 +3392,9 @@ msgstr ""
 msgid "All registrations must belong to the same event."
 msgstr ""
 
+#, fuzzy
 msgid "Must be in the past."
-msgstr ""
+msgstr "Ein Geburtsdatum muss in der Vergangenheit liegen."
 
 msgid "Checkout must be after checkin."
 msgstr ""
@@ -3541,11 +3556,13 @@ msgstr ""
 msgid "Invalid notification type {t} found."
 msgstr ""
 
+#, fuzzy
 msgid "Change committed."
-msgstr ""
+msgstr "Change confirmed"
 
+#, fuzzy
 msgid "Change pending."
-msgstr ""
+msgstr "Change awaits confirmation"
 
 msgid "Change failed."
 msgstr ""
@@ -3641,8 +3658,9 @@ msgstr ""
 msgid "Birth Name"
 msgstr ""
 
+#, fuzzy
 msgid "Gender"
-msgstr ""
+msgstr "male"
 
 msgid "Pronouns"
 msgstr ""
@@ -3671,14 +3689,17 @@ msgstr ""
 msgid "City"
 msgstr ""
 
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "Andorra"
 
+#, fuzzy
 msgid "Mailinglists"
-msgstr ""
+msgstr "Team (Moderated Opt-in)"
 
+#, fuzzy
 msgid "Realm"
-msgstr ""
+msgstr "Mailinglists"
 
 msgid "Events"
 msgstr ""
@@ -3692,8 +3713,9 @@ msgstr "CdE"
 msgid "CdE-Member"
 msgstr ""
 
+#, fuzzy
 msgid "Searchable"
-msgstr ""
+msgstr "Searchable Members"
 
 msgid "Admin"
 msgstr ""
@@ -3737,8 +3759,9 @@ msgstr ""
 msgid "Honorary Member"
 msgstr ""
 
+#, fuzzy
 msgid "Printed exPuls"
-msgstr ""
+msgstr "Paper exPuls"
 
 msgid "Searchability Decided"
 msgstr ""
@@ -3767,8 +3790,9 @@ msgstr ""
 msgid "Miscellaneous"
 msgstr ""
 
+#, fuzzy
 msgid "Lastschrift Granted"
-msgstr ""
+msgstr "Bank Account for Direct Debits"
 
 msgid "Lastschrift Revoked"
 msgstr ""
@@ -3818,11 +3842,13 @@ msgstr ""
 msgid "is unlocked"
 msgstr ""
 
+#, fuzzy
 msgid "is confirmed"
-msgstr ""
+msgstr "unconfirmed"
 
+#, fuzzy
 msgid "is closed"
-msgstr ""
+msgstr "is closed"
 
 msgid "Entry Version"
 msgstr ""
@@ -3863,8 +3889,9 @@ msgstr ""
 msgid "Is Informed"
 msgstr ""
 
+#, fuzzy
 msgid "Companion"
-msgstr ""
+msgstr "Companions"
 
 msgid "Is Withdrawn"
 msgstr ""
@@ -3872,8 +3899,9 @@ msgstr ""
 msgid "Any Involvement"
 msgstr ""
 
+#, fuzzy
 msgid "Registration"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "CdEDB-ID"
 msgstr ""
@@ -3881,8 +3909,9 @@ msgstr ""
 msgid "User"
 msgstr ""
 
+#, fuzzy
 msgid "Member at registration"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "Is Orga"
 msgstr ""
@@ -3896,20 +3925,24 @@ msgstr ""
 msgid "Payment"
 msgstr ""
 
+#, fuzzy
 msgid "Amount Paid"
-msgstr ""
+msgstr "Registrations with Missing Payment"
 
+#, fuzzy
 msgid "Remaining Owed"
-msgstr ""
+msgstr "Registrations with Remaining Owed"
 
+#, fuzzy
 msgid "Amount Owed"
-msgstr ""
+msgstr "Registrations with Amount Owed of Zero"
 
 msgid "Parental Consent"
 msgstr ""
 
+#, fuzzy
 msgid "Mixed Lodging"
-msgstr ""
+msgstr "Illegal Mixed Lodgings"
 
 msgid "Participant List Consent"
 msgstr ""
@@ -3926,11 +3959,13 @@ msgstr ""
 msgid "Currently checked-in"
 msgstr ""
 
+#, fuzzy
 msgid "Has been checked-in"
-msgstr ""
+msgstr "Checked in Absentees"
 
+#, fuzzy
 msgid "Checked in at"
-msgstr ""
+msgstr "Checked in Absentees"
 
 msgid "First checkin"
 msgstr ""
@@ -3944,8 +3979,9 @@ msgstr ""
 msgid "Last checkout"
 msgstr ""
 
+#, fuzzy
 msgid "Registration Time"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Last Modification Time"
 msgstr ""
@@ -3962,17 +3998,20 @@ msgstr ""
 msgid "Event Part"
 msgstr ""
 
+#, fuzzy
 msgid "registration status"
-msgstr ""
+msgstr "Guest"
 
 msgid "camping mat user"
 msgstr ""
 
+#, fuzzy
 msgid "lodgement"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
+#, fuzzy
 msgid "lodgement ID"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "lodgement group"
 msgstr ""
@@ -4024,8 +4063,9 @@ msgstr ""
 msgid "instructed course nr+shortname"
 msgstr ""
 
+#, fuzzy
 msgid "instructed course title"
-msgstr ""
+msgstr "Dokuteam Courselist"
 
 msgid "instructed course shortname"
 msgstr ""
@@ -4056,8 +4096,9 @@ msgstr ""
 msgid "Other Fields"
 msgstr ""
 
+#, fuzzy
 msgid "Course"
-msgstr ""
+msgstr "Hidden Courses"
 
 msgid "course id"
 msgstr ""
@@ -4108,8 +4149,9 @@ msgstr ""
 msgid "total choices"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgement"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Regular Capacity"
 msgstr ""
@@ -4120,11 +4162,13 @@ msgstr ""
 msgid "Total Capacity"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgement Notes"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
+#, fuzzy
 msgid "Lodgement Group"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Lodgement Group ID"
 msgstr ""
@@ -4138,17 +4182,20 @@ msgstr ""
 msgid "Camping Mat Inhabitants"
 msgstr ""
 
+#, fuzzy
 msgid "Total Inhabitants"
-msgstr ""
+msgstr "Incorrect Number of Inhabitants"
 
+#, fuzzy
 msgid "Regular Remaining"
-msgstr ""
+msgstr "Registrations with Negative Remaining Owed"
 
 msgid "Camping Mat Remaining"
 msgstr ""
 
+#, fuzzy
 msgid "Total Remaining"
-msgstr ""
+msgstr "Registrations with Remaining Owed"
 
 msgid "Group Regular Inhabitants"
 msgstr ""
@@ -4210,8 +4257,9 @@ msgstr "All Users"
 msgid "00_query_ml_user_all"
 msgstr "All Users"
 
+#, fuzzy
 msgid "CdE membership & events"
-msgstr ""
+msgstr "Bank Account for Membership Fees"
 
 msgid "CdE events"
 msgstr ""
@@ -4345,8 +4393,9 @@ msgstr ""
 msgid "Password too weak for admin account."
 msgstr ""
 
+#, fuzzy
 msgid "Expiration time must be in the future."
-msgstr ""
+msgstr "Ein Geburtsdatum muss in der Vergangenheit liegen."
 
 msgid "Must be a valid email address."
 msgstr ""
@@ -4665,8 +4714,9 @@ msgstr ""
 msgid "Cannot have event part group without event."
 msgstr ""
 
+#, fuzzy
 msgid "Mustn’t be in the past."
-msgstr ""
+msgstr "Ein Geburtsdatum muss in der Vergangenheit liegen."
 
 msgid "Mustn’t be before start of voting period."
 msgstr ""
@@ -4773,8 +4823,9 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
+#, fuzzy
 msgid "Numbers"
-msgstr ""
+msgstr "Members"
 
 msgid "Dates"
 msgstr ""
@@ -4842,8 +4893,9 @@ msgstr ""
 msgid "Genesis"
 msgstr ""
 
+#, fuzzy
 msgid "Privilege Change"
-msgstr ""
+msgstr "Pending"
 
 msgid "Case"
 msgstr ""
@@ -4857,23 +4909,27 @@ msgstr ""
 msgid "Balance"
 msgstr ""
 
+#, fuzzy
 msgid "Lastschrift"
-msgstr ""
+msgstr "Bank Account for Direct Debits"
 
+#, fuzzy
 msgid "Lastschrift Transaction"
-msgstr ""
+msgstr "Pending"
 
 msgid "Event"
 msgstr ""
 
+#, fuzzy
 msgid "Registrations"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Courses"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgements"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Event Parts & Course Tracks"
 msgstr ""
@@ -4893,17 +4949,20 @@ msgstr ""
 msgid "Event Roles"
 msgstr ""
 
+#, fuzzy
 msgid "Attachment"
-msgstr ""
+msgstr "All attachments allowed"
 
+#, fuzzy
 msgid "Mailinglist"
-msgstr ""
+msgstr "Member mailinglists"
 
 msgid "Subscribers"
 msgstr ""
 
+#, fuzzy
 msgid "Subscription Requests"
-msgstr ""
+msgstr "Subscription requested"
 
 msgid "Message Moderation"
 msgstr ""
@@ -4961,8 +5020,9 @@ msgstr ""
 msgid "File already in use for other attachment."
 msgstr ""
 
+#, fuzzy
 msgid "Attachment added."
-msgstr ""
+msgstr "Attachment added"
 
 msgid "Attachment can not be deleted."
 msgstr ""
@@ -4982,8 +5042,9 @@ msgstr ""
 msgid "Attachment version can not be changed."
 msgstr ""
 
+#, fuzzy
 msgid "Attachment changed."
-msgstr ""
+msgstr "Attachment changed"
 
 msgid "Attachment version can not be deleted."
 msgstr ""
@@ -5019,6 +5080,9 @@ msgid "Force starting a ballot is only possible in dev mode."
 msgstr ""
 
 msgid "Unable to remove active ballot."
+msgstr ""
+
+msgid "You are not participating in this assembly."
 msgstr ""
 
 msgid "Ballot is outside its voting period."
@@ -5058,8 +5122,9 @@ msgstr ""
 msgid "Given presider address ignored in favor of newly created mailinglist."
 msgstr ""
 
+#, fuzzy
 msgid "Assembly created."
-msgstr ""
+msgstr "Ballot created"
 
 msgid "Assemblies with active ballots cannot be deleted."
 msgstr ""
@@ -5114,8 +5179,9 @@ msgstr ""
 msgid "Persona is younger than 10 years."
 msgstr ""
 
+#, fuzzy
 msgid "No gender specified."
-msgstr ""
+msgstr "not specified"
 
 msgid "No course available."
 msgstr ""
@@ -5166,9 +5232,9 @@ msgstr ""
 msgid "Only member admission supported."
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "{num} new members."
-msgstr ""
+msgstr "Members"
 
 #, python-brace-format
 msgid "Modified {num} existing members."
@@ -5316,8 +5382,9 @@ msgstr ""
 msgid "Started ejection."
 msgstr ""
 
+#, fuzzy
 msgid "Started automated archival."
-msgstr ""
+msgstr "Automated archival done"
 
 msgid "Wrong timing for balance update."
 msgstr ""
@@ -5493,8 +5560,9 @@ msgstr ""
 msgid "Assembly user"
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist user"
-msgstr ""
+msgstr "Member mailinglists"
 
 msgid ""
 "No birthday set yet. For registering to events, a birthday is mandatory. "
@@ -5580,8 +5648,9 @@ msgstr ""
 msgid "non-assembly user"
 msgstr ""
 
+#, fuzzy
 msgid "non-cde admin"
-msgstr ""
+msgstr "CdE Admin"
 
 #, python-brace-format
 msgid "Cannot grant this privilege to {reason}."
@@ -5596,8 +5665,9 @@ msgstr ""
 msgid "No changes were made."
 msgstr ""
 
+#, fuzzy
 msgid "Privilege change not pending."
-msgstr ""
+msgstr "Pending"
 
 msgid ""
 "This privilege change is affecting your meta admin privileges, so it has to "
@@ -5609,8 +5679,9 @@ msgid ""
 "another meta admin."
 msgstr ""
 
+#, fuzzy
 msgid "Change rejected."
-msgstr ""
+msgstr "Rejected"
 
 msgid "Password reset issued for new admin."
 msgstr ""
@@ -5633,8 +5704,9 @@ msgstr ""
 msgid "Please provide the user's email address."
 msgstr ""
 
+#, fuzzy
 msgid "Password invalidated."
-msgstr ""
+msgstr "Password deleted"
 
 msgid "Passwords don’t match."
 msgstr ""
@@ -5660,8 +5732,9 @@ msgstr ""
 msgid "Email address changed."
 msgstr ""
 
+#, fuzzy
 msgid "Persona has no pending change."
-msgstr ""
+msgstr "Change awaits confirmation"
 
 msgid "Change dropped."
 msgstr ""
@@ -5904,8 +5977,9 @@ msgstr ""
 msgid "Course list not published yet."
 msgstr ""
 
+#, fuzzy
 msgid "Course created."
-msgstr ""
+msgstr "Course created"
 
 msgid "Course cannot be deleted, because it still has attendees."
 msgstr ""
@@ -6027,8 +6101,9 @@ msgstr ""
 msgid "Unknown fee."
 msgstr ""
 
+#, fuzzy
 msgid "Event created."
-msgstr ""
+msgstr "Event Part created"
 
 msgid "Cannot lock offline instance."
 msgstr ""
@@ -6042,8 +6117,9 @@ msgstr ""
 msgid "Event already archived."
 msgstr ""
 
+#, fuzzy
 msgid "Event archived."
-msgstr ""
+msgstr "Event archived"
 
 msgid "Created past event."
 msgstr ""
@@ -6051,14 +6127,17 @@ msgstr ""
 msgid "Created multiple past events."
 msgstr ""
 
+#, fuzzy
 msgid "Event deleted."
-msgstr ""
+msgstr "Event Part deleted"
 
+#, fuzzy
 msgid "Registration already approved."
-msgstr ""
+msgstr "Applied"
 
+#, fuzzy
 msgid "Registration already unapproved."
-msgstr ""
+msgstr "Applied"
 
 msgid "Active characters found in search."
 msgstr ""
@@ -6066,8 +6145,9 @@ msgstr ""
 msgid "Multiple registrations found."
 msgstr ""
 
+#, fuzzy
 msgid "No registration found."
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Field name not unique."
 msgstr ""
@@ -6079,8 +6159,9 @@ msgstr ""
 msgid "Deleted data from {num} registrations."
 msgstr ""
 
+#, fuzzy
 msgid "No registrations."
-msgstr ""
+msgstr "Daily"
 
 #, python-brace-format
 msgid "Deleted data from {num} courses."
@@ -6093,8 +6174,9 @@ msgstr ""
 msgid "Deleted data from {num} lodgements."
 msgstr ""
 
+#, fuzzy
 msgid "No lodgements."
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Wrong associated event."
 msgstr ""
@@ -6180,8 +6262,9 @@ msgstr ""
 msgid "Instructed Course"
 msgstr ""
 
+#, fuzzy
 msgid "Course Choices"
-msgstr ""
+msgstr "Violations of Course Choice Sync"
 
 msgid "Status"
 msgstr ""
@@ -6212,11 +6295,13 @@ msgstr ""
 msgid "A filter with this selection of fields already exists."
 msgstr ""
 
+#, fuzzy
 msgid "Open Registrations"
-msgstr ""
+msgstr "Daily"
 
+#, fuzzy
 msgid "Paid"
-msgstr ""
+msgstr "Registrations with Missing Payment"
 
 msgid "Participants"
 msgstr ""
@@ -6224,20 +6309,24 @@ msgstr ""
 msgid "All minors"
 msgstr ""
 
+#, fuzzy
 msgid "U18"
-msgstr ""
+msgstr "U10 (with parents)"
 
+#, fuzzy
 msgid "U16"
-msgstr ""
+msgstr "U10 (with parents)"
 
+#, fuzzy
 msgid "U14"
-msgstr ""
+msgstr "U10 (with parents)"
 
 msgid "U10"
 msgstr "U10 (with parents)"
 
+#, fuzzy
 msgid "Never checked-in"
-msgstr ""
+msgstr "Participants not checked in"
 
 msgid "Orgas"
 msgstr ""
@@ -6251,8 +6340,9 @@ msgstr ""
 msgid "Total Active Registrations"
 msgstr ""
 
+#, fuzzy
 msgid "Not Paid"
-msgstr ""
+msgstr "Registrations with Missing Payment"
 
 msgid "thereof Orgas"
 msgstr ""
@@ -6263,20 +6353,24 @@ msgstr ""
 msgid "Present"
 msgstr ""
 
+#, fuzzy
 msgid "No Lodgement"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Has Birthday"
 msgstr ""
 
+#, fuzzy
 msgid "Registration Cancelled"
-msgstr ""
+msgstr "Cancelled"
 
+#, fuzzy
 msgid "Registration Rejected"
-msgstr ""
+msgstr "Rejected"
 
+#, fuzzy
 msgid "Total Registrations"
-msgstr ""
+msgstr "Daily"
 
 msgid "Course Offers"
 msgstr ""
@@ -6290,11 +6384,13 @@ msgstr ""
 msgid "(Potential) Instructors"
 msgstr ""
 
+#, fuzzy
 msgid "Instructors"
-msgstr ""
+msgstr "Instructor"
 
+#, fuzzy
 msgid "Attendees"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
 msgid "No Course"
 msgstr ""
@@ -6304,8 +6400,9 @@ msgid ""
 "those changes. Submit form again to proceed."
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire disabled."
-msgstr ""
+msgstr "Info"
 
 msgid "Event locked."
 msgstr ""
@@ -6313,20 +6410,24 @@ msgstr ""
 msgid "Must be orga to use preview."
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire is not enabled yet."
-msgstr ""
+msgstr "Text"
 
+#, fuzzy
 msgid "Every row must occur exactly once."
-msgstr ""
+msgstr "Every option must occur exactly once in each vote."
 
+#, fuzzy
 msgid "Registration not open."
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Event is already archived."
 msgstr ""
 
+#, fuzzy
 msgid "Event is balanced."
-msgstr ""
+msgstr "Event balanced"
 
 msgid "No minors may register. Please contact the Orgateam."
 msgstr ""
@@ -6376,8 +6477,9 @@ msgstr ""
 msgid "Invalid registrations."
 msgstr ""
 
+#, fuzzy
 msgid "No registrations selected."
-msgstr ""
+msgstr "Registration deleted"
 
 #, python-brace-format
 msgid "Updated {count} personalized fees."
@@ -6398,8 +6500,9 @@ msgstr ""
 msgid "Already checked out."
 msgstr ""
 
+#, fuzzy
 msgid "Inconsistent data."
-msgstr ""
+msgstr "Registrations with Inconsistent Payment"
 
 msgid "Should be less than 6 hours in the future."
 msgstr ""
@@ -6481,14 +6584,16 @@ msgstr ""
 msgid "Not privileged to change subscriptions."
 msgstr ""
 
+#, fuzzy
 msgid "Subscription request sent."
-msgstr ""
+msgstr "Subscription requested"
 
 msgid "Confirmation email sent."
 msgstr ""
 
+#, fuzzy
 msgid "Not subscribed."
-msgstr ""
+msgstr "Subscribed"
 
 msgid "Disallowed to change address."
 msgstr ""
@@ -6523,8 +6628,9 @@ msgstr ""
 msgid "Children"
 msgstr ""
 
+#, fuzzy
 msgid "Attachment Title"
-msgstr ""
+msgstr "All attachments allowed"
 
 msgid "Attachment Filename"
 msgstr ""
@@ -6546,8 +6652,9 @@ msgstr ""
 msgid "for {involved}"
 msgstr ""
 
+#, fuzzy
 msgid "at"
-msgstr ""
+msgstr "Date"
 
 msgid "Annotation"
 msgstr ""
@@ -6630,8 +6737,9 @@ msgstr ""
 msgid "Add File"
 msgstr ""
 
+#, fuzzy
 msgid "Attachments"
-msgstr ""
+msgstr "All attachments allowed"
 
 msgid "Label"
 msgstr ""
@@ -7051,8 +7159,9 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
+#, fuzzy
 msgid "Comment"
-msgstr ""
+msgstr "Comment"
 
 #, python-brace-format
 msgid "Edit {ballot}"
@@ -7160,6 +7269,14 @@ msgstr ""
 msgid "Ballot Comment"
 msgstr ""
 
+msgid "Preview"
+msgstr ""
+
+msgid ""
+"Voting has not started yet. This is a preview how the voting form will look "
+"like."
+msgstr ""
+
 #, python-brace-format
 msgid "Result ({title})"
 msgstr ""
@@ -7242,8 +7359,9 @@ msgid ""
 "{subscribe}."
 msgstr ""
 
+#, fuzzy
 msgid "subscribe"
-msgstr ""
+msgstr "Subscribed"
 
 #, python-brace-format
 msgid ""
@@ -7282,9 +7400,6 @@ msgid "Count"
 msgstr ""
 
 msgid "Your Vote"
-msgstr ""
-
-msgid "You are not participating in this assembly."
 msgstr ""
 
 msgid "You did not vote."
@@ -7348,15 +7463,17 @@ msgstr ""
 msgid "User Administration"
 msgstr ""
 
+#, fuzzy
 msgid "Auditor"
-msgstr ""
+msgstr "Auditors"
 
 #, python-brace-format
 msgid "Edit {title}"
 msgstr ""
 
+#, fuzzy
 msgid "Create Assembly"
-msgstr ""
+msgstr "Assemblies"
 
 msgid "Presider Address"
 msgstr ""
@@ -7583,9 +7700,9 @@ msgstr ""
 msgid "uploaded {ctime}"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "deleted {dtime}"
-msgstr ""
+msgstr "Date and Time"
 
 #, python-brace-format
 msgid "(Version {version}, definitive)"
@@ -7627,8 +7744,9 @@ msgstr ""
 msgid "Index"
 msgstr ""
 
+#, fuzzy
 msgid "Members"
-msgstr ""
+msgstr "Members"
 
 msgid "Sub Menu"
 msgstr ""
@@ -7697,8 +7815,9 @@ msgstr ""
 msgid "CdE Log"
 msgstr ""
 
+#, fuzzy
 msgid "Finance Log"
-msgstr ""
+msgstr "Other"
 
 msgid "Link Collection"
 msgstr ""
@@ -7715,8 +7834,9 @@ msgstr ""
 msgid "Validate Again"
 msgstr ""
 
+#, fuzzy
 msgid "Validate"
-msgstr ""
+msgstr "Date"
 
 msgid "Set CdE-Membership"
 msgstr ""
@@ -7786,8 +7906,9 @@ msgstr ""
 msgid "Operation for line {}"
 msgstr ""
 
+#, fuzzy
 msgid "Instructor"
-msgstr ""
+msgstr "Instructor"
 
 msgid "Update E-Mail"
 msgstr ""
@@ -7903,8 +8024,9 @@ msgid ""
 "Information about Membership below."
 msgstr ""
 
+#, fuzzy
 msgid "Lastschriftinitiative"
-msgstr ""
+msgstr "Pending"
 
 msgid "More Information"
 msgstr ""
@@ -7943,8 +8065,9 @@ msgstr ""
 msgid "Authorization Form"
 msgstr ""
 
+#, fuzzy
 msgid "Membership-Fee"
-msgstr ""
+msgstr "Bank Account for Membership Fees"
 
 msgid ""
 "You are an honorary member, therefore your membership will not automatically "
@@ -8187,8 +8310,9 @@ msgstr ""
 msgid "Amount"
 msgstr ""
 
+#, fuzzy
 msgid "This transaction needs to be cancelled!"
-msgstr ""
+msgstr "Cancelled"
 
 msgid "All selected"
 msgstr ""
@@ -8394,11 +8518,13 @@ msgstr ""
 msgid "Stats by Location"
 msgstr ""
 
+#, fuzzy
 msgid "Stats by Institution"
-msgstr ""
+msgstr "Bildung und Begabung"
 
+#, fuzzy
 msgid "Members by institution of first event"
-msgstr ""
+msgstr "Members by first event"
 
 msgid "Enter Money Transfers"
 msgstr ""
@@ -8465,8 +8591,9 @@ msgstr ""
 msgid "Matched Event"
 msgstr ""
 
+#, fuzzy
 msgid "Matched Registration"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "Fee Details"
 msgstr ""
@@ -8739,8 +8866,9 @@ msgstr ""
 msgid "Accounts Archived"
 msgstr ""
 
+#, fuzzy
 msgid "Automated Archival Done"
-msgstr ""
+msgstr "Automated archival done"
 
 msgid "Trial Memberships Ended"
 msgstr ""
@@ -8839,11 +8967,13 @@ msgstr ""
 msgid "Pending Changes"
 msgstr ""
 
+#, fuzzy
 msgid "Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Privilege Changes"
-msgstr ""
+msgstr "Pending"
 
 msgid "Account Log"
 msgstr ""
@@ -8857,11 +8987,13 @@ msgstr ""
 msgid "Measure Overview"
 msgstr ""
 
+#, fuzzy
 msgid "Complaint Helpers"
-msgstr ""
+msgstr "Other"
 
+#, fuzzy
 msgid "Complaint Log"
-msgstr ""
+msgstr "Mobbing"
 
 msgid "Metadata"
 msgstr ""
@@ -8872,14 +9004,16 @@ msgstr ""
 msgid "User Review"
 msgstr ""
 
+#, fuzzy
 msgid "Admin Administration"
-msgstr ""
+msgstr "Bad Administration"
 
 msgid "Core Administration"
 msgstr ""
 
+#, fuzzy
 msgid "Complaints"
-msgstr ""
+msgstr "Other"
 
 msgid "Change Password"
 msgstr ""
@@ -9360,8 +9494,9 @@ msgstr ""
 msgid "Mark as informed"
 msgstr ""
 
+#, fuzzy
 msgid "Companions"
-msgstr ""
+msgstr "Companions"
 
 msgid "There are no involved individuals yet."
 msgstr ""
@@ -9477,8 +9612,9 @@ msgstr ""
 msgid "A copy of this message wil be sent to you."
 msgstr ""
 
+#, fuzzy
 msgid "Reply to Anonymous Message"
-msgstr ""
+msgstr "Sent Reply to Anonymous Message"
 
 msgid "Enter the secret exactly as in the original message."
 msgstr ""
@@ -9552,20 +9688,25 @@ msgstr ""
 msgid "The Account Request will be permanently deleted."
 msgstr ""
 
+#, fuzzy
 msgid "Current Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Event Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "CdE Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Assembly Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Mailinglist Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
 msgid ""
 "Account upgrade requested by existing user. Please check for eligibility."
@@ -9575,25 +9716,28 @@ msgstr ""
 msgid "There are currently no {realm} pending for approval."
 msgstr ""
 
+#, fuzzy
 msgid "Recently Concluded Account Requests"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
 #, python-brace-format
 msgid "Edit Upgrade Request ({name})"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Edit Account Request ({name})"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
 msgid "Edit Account Request"
 msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Edit Upgrade Request"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
+#, fuzzy
 msgid "Account Request"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
 msgid "Rationale"
 msgstr ""
@@ -9673,9 +9817,9 @@ msgstr ""
 msgid "Upgrade Request of {name}"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Account Request of {name}"
-msgstr ""
+msgstr "Accountanfrage bearbeiten"
 
 #, python-brace-format
 msgid "You need to {promote} this account to {realm} realm before merging."
@@ -9762,10 +9906,11 @@ msgid_plural "There are currently {count} {link} to review."
 msgstr[0] ""
 msgstr[1] ""
 
+#, fuzzy
 msgid "account request"
 msgid_plural "account requests"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Accountanfrage bearbeiten"
+msgstr[1] "Accountanfrage bearbeiten"
 
 msgid "profile change"
 msgid_plural "profile changes"
@@ -9784,8 +9929,9 @@ msgstr ""
 msgid "{count} Registrations"
 msgstr ""
 
+#, fuzzy
 msgid "(Registration open)"
-msgstr ""
+msgstr "Locked Registration"
 
 #, python-brace-format
 msgid "(Registration until {date}, late registration open.)"
@@ -9803,12 +9949,13 @@ msgstr ""
 msgid "(Late registration until {date})"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "(Registration starts {date})"
-msgstr ""
+msgstr "Guest"
 
+#, fuzzy
 msgid "(Registration not yet approved)"
-msgstr ""
+msgstr "Applied"
 
 msgid "Statistics"
 msgstr ""
@@ -9844,8 +9991,9 @@ msgstr ""
 msgid "payment pending"
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire"
-msgstr ""
+msgstr "Text"
 
 #, python-brace-format
 msgid "formerly {registered}"
@@ -10143,8 +10291,9 @@ msgstr ""
 msgid "Active"
 msgstr ""
 
+#, fuzzy
 msgid "Realms"
-msgstr ""
+msgstr "Mailinglists"
 
 msgid "Admin Privileges"
 msgstr ""
@@ -10158,8 +10307,9 @@ msgstr ""
 msgid "Searchability"
 msgstr ""
 
+#, fuzzy
 msgid "Not Searchable"
-msgstr ""
+msgstr "Searchable Members"
 
 msgid "(Undecided)"
 msgstr ""
@@ -10179,9 +10329,9 @@ msgstr ""
 msgid "Automated change"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Privilege Change for {name}"
-msgstr ""
+msgstr "Pending"
 
 #, python-brace-format
 msgid "{link} will gain/lose the following admin privileges:"
@@ -10246,8 +10396,9 @@ msgstr ""
 msgid "Show Event Data"
 msgstr ""
 
+#, fuzzy
 msgid "Show Mailinglist Data"
-msgstr ""
+msgstr "Team mailinglists"
 
 msgid "Show Assembly Data"
 msgstr ""
@@ -10330,8 +10481,9 @@ msgstr ""
 msgid "Address hidden for member search"
 msgstr ""
 
+#, fuzzy
 msgid "Past Events"
-msgstr ""
+msgstr "Past Events"
 
 msgid "Copy-Paste Template"
 msgstr ""
@@ -10460,11 +10612,13 @@ msgstr ""
 msgid "{name} – Mailinglist Data"
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist Data"
-msgstr ""
+msgstr "Team mailinglists"
 
+#, fuzzy
 msgid "Mailinglist Subscriptions"
-msgstr ""
+msgstr "Members (Opt-in)"
 
 msgid ""
 "This lists all mailinglists this user is related to. In particular, this "
@@ -10527,8 +10681,9 @@ msgid ""
 "events that are displayed on profiles."
 msgstr ""
 
+#, fuzzy
 msgid "Finance admins"
-msgstr ""
+msgstr "Finance Admin"
 
 msgid ""
 "Finance admins may manage direct debit authorizations and membership fee "
@@ -10537,8 +10692,9 @@ msgid ""
 "updating of balances."
 msgstr ""
 
+#, fuzzy
 msgid "Event admins"
-msgstr ""
+msgstr "Event Admin"
 
 msgid ""
 "Event admins may create DB-organized events and add and remove orgas to "
@@ -10549,8 +10705,9 @@ msgid ""
 "related mailinglists."
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist admins"
-msgstr ""
+msgstr "Team mailinglists"
 
 msgid ""
 "Mailinglist admins may manage and create all types of mailinglists. They may "
@@ -10558,8 +10715,9 @@ msgid ""
 "may only access mailinglists."
 msgstr ""
 
+#, fuzzy
 msgid "CdElokal admins"
-msgstr ""
+msgstr "CdElokal Admin"
 
 msgid ""
 "CdElokal admins may manage and create CdElokal mailinglists. They do not "
@@ -10567,8 +10725,9 @@ msgid ""
 "accounts."
 msgstr ""
 
+#, fuzzy
 msgid "Assembly admins"
-msgstr ""
+msgstr "Assembly Admin"
 
 msgid ""
 "Assembly admins may create and manage assemblies and ballots. They may "
@@ -10588,8 +10747,9 @@ msgstr ""
 msgid "Generation"
 msgstr ""
 
+#, fuzzy
 msgid "Inconsistent request."
-msgstr ""
+msgstr "Registrations with Inconsistent Payment"
 
 msgid "You do not have sufficient permissions to access this page:"
 msgstr ""
@@ -10648,8 +10808,9 @@ msgstr ""
 msgid "Search for registration by ID or name"
 msgstr ""
 
+#, fuzzy
 msgid "Registration Quick-Access"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Quickly navigate to an event by name"
 msgstr ""
@@ -10660,17 +10821,20 @@ msgstr ""
 msgid "Go!"
 msgstr ""
 
+#, fuzzy
 msgid "Courselist"
-msgstr ""
+msgstr "Dokuteam Courselist"
 
+#, fuzzy
 msgid "My Registration"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "My Instructed Courses"
 msgstr ""
 
+#, fuzzy
 msgid "Registration Preview"
-msgstr ""
+msgstr "Guest"
 
 msgid "Participant info"
 msgstr ""
@@ -10678,8 +10842,9 @@ msgstr ""
 msgid "Participant list"
 msgstr ""
 
+#, fuzzy
 msgid "Inconsistencies"
-msgstr ""
+msgstr "Registrations with Inconsistent Payment"
 
 msgid "Downloads & Import"
 msgstr ""
@@ -10729,8 +10894,9 @@ msgstr ""
 msgid "Course Search"
 msgstr ""
 
+#, fuzzy
 msgid "Past Events Log"
-msgstr ""
+msgstr "Past Events"
 
 msgid "Event Administration"
 msgstr ""
@@ -10809,8 +10975,9 @@ msgstr ""
 msgid "Add Course ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "Add Course"
-msgstr ""
+msgstr "Hidden Courses"
 
 #, python-brace-format
 msgid "Edit course {course}"
@@ -10867,8 +11034,9 @@ msgstr ""
 msgid "Course Choices ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "Course Assignment"
-msgstr ""
+msgstr "Missing Course Assignments"
 
 #, python-brace-format
 msgid "{count} of {max} Att."
@@ -10914,8 +11082,9 @@ msgstr ""
 msgid "Filter: Registration IDs"
 msgstr ""
 
+#, fuzzy
 msgid "Show pending registrations"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "Show all participants"
 msgstr ""
@@ -10964,8 +11133,9 @@ msgstr ""
 msgid "Not enough Attendees"
 msgstr ""
 
+#, fuzzy
 msgid "Too many Attendees"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
 msgid "Exactly full"
 msgstr ""
@@ -11055,26 +11225,31 @@ msgid ""
 "Limits do not include course instructors."
 msgstr ""
 
+#, fuzzy
 msgid "Course Size & Choices"
-msgstr ""
+msgstr "Violations of Course Choice Sync"
 
 msgid "Limit"
 msgstr ""
 
+#, fuzzy
 msgid "Assigned"
-msgstr ""
+msgstr "Missing Course Assignments"
 
+#, fuzzy
 msgid "Min"
-msgstr ""
+msgstr "Integer"
 
 msgid "Max"
 msgstr ""
 
+#, fuzzy
 msgid "Manage Attendees"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
+#, fuzzy
 msgid "Course cancelled, has Attendees"
-msgstr ""
+msgstr "Cancelled Courses with Attendees"
 
 #, python-brace-format
 msgid "Manage Attendees of Course {course} ({title})"
@@ -11084,8 +11259,9 @@ msgstr ""
 msgid "Attendees of {course}"
 msgstr ""
 
+#, fuzzy
 msgid "Assigned Attendees"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
 msgid "There are currently no attendees assigned."
 msgstr ""
@@ -11096,8 +11272,9 @@ msgstr ""
 msgid "currently"
 msgstr ""
 
+#, fuzzy
 msgid "Remove Attendee"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
 #, python-brace-format
 msgid "Course {course} ({title})"
@@ -11125,14 +11302,17 @@ msgstr ""
 msgid "Attendees not available."
 msgstr ""
 
+#, fuzzy
 msgid "No attendees."
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
+#, fuzzy
 msgid "All Course Choices"
-msgstr ""
+msgstr "Violations of Course Choice Sync"
 
+#, fuzzy
 msgid "View Registrations"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Show on Courselist"
 msgstr ""
@@ -11181,8 +11361,9 @@ msgstr ""
 msgid "Partial Import"
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire Import"
-msgstr ""
+msgstr "Text"
 
 msgid "Printables"
 msgstr ""
@@ -11208,8 +11389,9 @@ msgstr ""
 msgid "cut out and sort into a course assignment"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgement Puzzle"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "cut out and sort into a lodgement assignment"
 msgstr ""
@@ -11264,8 +11446,9 @@ msgstr ""
 msgid "for consumption by external tools"
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire Export"
-msgstr ""
+msgstr "Text"
 
 msgid "for import in other events"
 msgstr ""
@@ -11273,11 +11456,13 @@ msgstr ""
 msgid "CSV-File"
 msgstr ""
 
+#, fuzzy
 msgid "Course list"
-msgstr ""
+msgstr "Dokuteam Courselist"
 
+#, fuzzy
 msgid "Lodgement list"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Dokuteam course list"
 msgstr "Dokuteam Courselist"
@@ -11285,8 +11470,9 @@ msgstr "Dokuteam Courselist"
 msgid "Shell-Snippet"
 msgstr ""
 
+#, fuzzy
 msgid "Dokuteam participant list"
-msgstr ""
+msgstr "Dokuteam Courselist"
 
 msgid "ZIP-Archive"
 msgstr ""
@@ -11345,8 +11531,9 @@ msgstr ""
 msgid "Event Meta Data"
 msgstr ""
 
+#, fuzzy
 msgid "Institution"
-msgstr ""
+msgstr "Bildung und Begabung"
 
 msgid "Website Link"
 msgstr ""
@@ -11436,32 +11623,36 @@ msgid ""
 "without consulting the chairmen of the CdE."
 msgstr ""
 
+#, fuzzy
 msgid "Registration Start"
-msgstr ""
+msgstr "Guest"
 
 msgid ""
 "Registration has not yet been approved. People will not be able to register "
 "at the time configured here."
 msgstr ""
 
+#, fuzzy
 msgid "Registration Soft Limit"
-msgstr ""
+msgstr "Waitlist"
 
 msgid ""
 "Is displayed initially. Changes to registration are only possible until "
 "then. If left empty, Changes will be possible indefinitely."
 msgstr ""
 
+#, fuzzy
 msgid "Registration Hard Limit"
-msgstr ""
+msgstr "Waitlist"
 
 msgid ""
 "Final registration end. Until then late registrations are possible. If left "
 "empty, late registrations will be possible indefinitely."
 msgstr ""
 
+#, fuzzy
 msgid "Show Questionnaire"
-msgstr ""
+msgstr "Text"
 
 msgid ""
 "If this is checked, all registrated users can fill out the Questionnaire. "
@@ -11875,15 +12066,17 @@ msgstr ""
 msgid "Registration in future™."
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Registration starting {start_time}"
-msgstr ""
+msgstr "Guest"
 
+#, fuzzy
 msgid "Registration is open."
-msgstr ""
+msgstr "Locked Registration"
 
+#, fuzzy
 msgid "Late-Registration is open."
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Event is happening."
 msgstr ""
@@ -11927,8 +12120,9 @@ msgid ""
 "specific events."
 msgstr ""
 
+#, fuzzy
 msgid "event admins"
-msgstr ""
+msgstr "Event Admin"
 
 msgid "ID of the new event helper"
 msgstr ""
@@ -12055,11 +12249,13 @@ msgstr ""
 msgid "CdE-Account"
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire active"
-msgstr ""
+msgstr "Text"
 
+#, fuzzy
 msgid "Minor Form"
-msgstr ""
+msgstr "Missing Minor Forms"
 
 #, python-brace-format
 msgid "Form present: {link}"
@@ -12108,11 +12304,13 @@ msgid ""
 "Create a participant mailinglist for this event with a default configuration."
 msgstr ""
 
+#, fuzzy
 msgid "Approve Registration"
-msgstr ""
+msgstr "Registration Query"
 
+#, fuzzy
 msgid "Unapprove Registration"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "Allows registration to begin at the configured time. Is reversible."
 msgstr ""
@@ -12168,8 +12366,9 @@ msgstr ""
 msgid "Shown to orgas on the event overview."
 msgstr ""
 
+#, fuzzy
 msgid "Registration Status"
-msgstr ""
+msgstr "Guest"
 
 msgid "Shown on the \"My Registration\" page."
 msgstr ""
@@ -12177,8 +12376,9 @@ msgstr ""
 msgid "Part of the registration confirmation mail."
 msgstr ""
 
+#, fuzzy
 msgid "Registration Mail"
-msgstr ""
+msgstr "Daily"
 
 msgid "Participant Info"
 msgstr ""
@@ -12192,8 +12392,9 @@ msgstr ""
 msgid "Shown to orgas on the \"Configure Custom Fields\" page."
 msgstr ""
 
+#, fuzzy
 msgid "Questionnaire Notes"
-msgstr ""
+msgstr "Text"
 
 msgid ""
 "Shown to orgas on the \"Configure Questionnaire\" and \"Conigure "
@@ -12208,8 +12409,9 @@ msgstr ""
 msgid "Set {field}"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgement Query"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Set Field"
 msgstr ""
@@ -12225,14 +12427,16 @@ msgid ""
 "\""
 msgstr ""
 
+#, fuzzy
 msgid "No registrations found."
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "No courses found."
 msgstr ""
 
+#, fuzzy
 msgid "No lodgements found."
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 #, python-brace-format
 msgid "Select Field ({title})"
@@ -12271,8 +12475,9 @@ msgstr ""
 msgid "Group[[EventDatafield]]"
 msgstr "Group By"
 
+#, fuzzy
 msgid "Datatype"
-msgstr ""
+msgstr "Integer"
 
 msgid "Display at Checkin"
 msgstr ""
@@ -12608,14 +12813,17 @@ msgstr ""
 msgid "Collapse all"
 msgstr ""
 
+#, fuzzy
 msgid "Changed registration attributes"
-msgstr ""
+msgstr "Guest"
 
+#, fuzzy
 msgid "New registrations"
-msgstr ""
+msgstr "Registration Query"
 
+#, fuzzy
 msgid "Deleted registrations"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "Changed courses"
 msgstr ""
@@ -12626,23 +12834,28 @@ msgstr ""
 msgid "New courses"
 msgstr ""
 
+#, fuzzy
 msgid "Deleted courses"
-msgstr ""
+msgstr "Dokuteam Courselist"
 
+#, fuzzy
 msgid "Changed lodgements"
-msgstr ""
+msgstr "Lodgements"
 
 msgid "Changed lodgement attributes"
 msgstr ""
 
+#, fuzzy
 msgid "New lodgements"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
+#, fuzzy
 msgid "Deleted lodgements"
-msgstr ""
+msgstr "Lodgements"
 
+#, fuzzy
 msgid "Lodgement Groups"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Added"
 msgstr ""
@@ -12659,9 +12872,9 @@ msgstr ""
 msgid "Apply changes"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Questionnaire Import for Event {title}"
-msgstr ""
+msgstr "Custom Field"
 
 msgid ""
 "Upload a questionnaire configuration and or a collection of custom "
@@ -12696,8 +12909,9 @@ msgstr ""
 msgid "Create Lodgement ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "Create Lodgement"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "New Lodgement Group Title"
 msgstr ""
@@ -12776,8 +12990,9 @@ msgstr ""
 msgid "Include participants without wishes and not being wished"
 msgstr ""
 
+#, fuzzy
 msgid "Show Lodgements"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Display assigned lodgements as clusters (reduces graph layout quality)"
 msgstr ""
@@ -12805,11 +13020,13 @@ msgstr ""
 msgid "Lodgements ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "Add Lodgement"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
+#, fuzzy
 msgid "Inhabitants"
-msgstr ""
+msgstr "Incorrect Number of Inhabitants"
 
 msgid "Regular"
 msgstr ""
@@ -12817,14 +13034,16 @@ msgstr ""
 msgid "Move or delete lodgements from this group"
 msgstr ""
 
+#, fuzzy
 msgid "Manage Inhabitants"
-msgstr ""
+msgstr "Incorrect Number of Inhabitants"
 
 msgid "Underfull (but not empty)"
 msgstr ""
 
+#, fuzzy
 msgid "Illegal Camping Mat Assignment"
-msgstr ""
+msgstr "Incorrect Camping Mat Assignments"
 
 msgid "Overfull"
 msgstr ""
@@ -12898,8 +13117,9 @@ msgstr ""
 msgid "- do not move lodgements -"
 msgstr ""
 
+#, fuzzy
 msgid "Move Lodgements"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 msgid "Delete Lodgement Group"
 msgstr ""
@@ -13074,8 +13294,9 @@ msgstr ""
 msgid "Change Custom Filter"
 msgstr ""
 
+#, fuzzy
 msgid "Add Registration Filter"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Add Course Filter"
 msgstr ""
@@ -13144,12 +13365,13 @@ msgstr ""
 msgid "Lodgement Query ({title})"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Registrations ({title})"
-msgstr ""
+msgstr "Applied"
 
+#, fuzzy
 msgid "Add Registration"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Send Mail to all registrations listed below as BCC."
 msgstr ""
@@ -13160,8 +13382,9 @@ msgstr ""
 msgid "Email button is only available, if the email field is shown."
 msgstr ""
 
+#, fuzzy
 msgid "Course Assignments"
-msgstr ""
+msgstr "Missing Course Assignments"
 
 msgid "Set Personalized Fee Amount"
 msgstr ""
@@ -13186,16 +13409,17 @@ msgstr ""
 msgid "In {x}. Choice"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Questionnaire Preview ({title})"
-msgstr ""
+msgstr "Fee Preview"
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Questionnaire ({title})"
-msgstr ""
+msgstr "Text"
 
+#, fuzzy
 msgid "Questionnaire Preview"
-msgstr ""
+msgstr "Fee Preview"
 
 msgid "Participant Questionnaire"
 msgstr ""
@@ -13209,8 +13433,9 @@ msgstr ""
 msgid "Submit"
 msgstr ""
 
+#, fuzzy
 msgid "Lodgement Wishes"
-msgstr ""
+msgstr "Missing Lodgement Assignments"
 
 #, python-brace-format
 msgid ""
@@ -13218,8 +13443,9 @@ msgid ""
 "formats:"
 msgstr ""
 
+#, fuzzy
 msgid "questionnaire field"
-msgstr ""
+msgstr "Custom Field"
 
 msgid ""
 "Full name (any given name plus family name), forename/nickname plus family "
@@ -13264,9 +13490,6 @@ msgstr ""
 msgid "Reorder Questionnaires ({title})"
 msgstr ""
 
-msgid "Preview"
-msgstr ""
-
 msgid "Magic Role"
 msgstr ""
 
@@ -13283,8 +13506,9 @@ msgstr ""
 msgid "New Registration ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "New Registration"
-msgstr ""
+msgstr "Locked Registration"
 
 msgid "Online CdEDB-ID"
 msgstr ""
@@ -13293,15 +13517,17 @@ msgstr ""
 msgid "Course {}"
 msgstr ""
 
+#, fuzzy
 msgid "Registration Data"
-msgstr ""
+msgstr "Guest"
 
 #, python-brace-format
 msgid "Edit Registration for {title}"
 msgstr ""
 
+#, fuzzy
 msgid "Edit Registration"
-msgstr ""
+msgstr "Locked Registration"
 
 #, python-brace-format
 msgid "Enter Money Transfers ({title})"
@@ -13346,8 +13572,9 @@ msgstr ""
 msgid "Edit Registrations ({title})"
 msgstr ""
 
+#, fuzzy
 msgid "Edit Registrations"
-msgstr ""
+msgstr "Locked Registration"
 
 #, python-brace-format
 msgid "Overwrite “{label}”"
@@ -13370,8 +13597,9 @@ msgstr ""
 msgid "{}: Instructor of"
 msgstr ""
 
+#, fuzzy
 msgid "Instructor of"
-msgstr ""
+msgstr "no Instructor"
 
 msgid ""
 "Summary to be added to the log entries. This is prefixed with \"Multi-Edit: "
@@ -13525,19 +13753,21 @@ msgstr ""
 msgid "Refresh"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Registration Preview for {title}"
-msgstr ""
+msgstr "For every registration"
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Registration for {title}"
-msgstr ""
+msgstr "Applied"
 
+#, fuzzy
 msgid "Configure Registration"
-msgstr ""
+msgstr "Registration Query"
 
+#, fuzzy
 msgid "Reorder Registration"
-msgstr ""
+msgstr "Registration Query"
 
 msgid "All data except Event Parts can be changed until the registration ends."
 msgstr ""
@@ -13599,15 +13829,17 @@ msgstr ""
 msgid "View as Orga"
 msgstr ""
 
+#, fuzzy
 msgid "Your Registration"
-msgstr ""
+msgstr "Registration Query"
 
 #, python-brace-format
 msgid "Please fill in the {link} now."
 msgstr ""
 
+#, fuzzy
 msgid "questionnaire"
-msgstr ""
+msgstr "Text"
 
 #, python-brace-format
 msgid "Changes can be made until the registration end ({date})."
@@ -13693,8 +13925,9 @@ msgstr ""
 msgid "{}. choice"
 msgstr ""
 
+#, fuzzy
 msgid "Show Course Assignments"
-msgstr ""
+msgstr "Missing Course Assignments"
 
 #, python-brace-format
 msgid ""
@@ -13738,8 +13971,9 @@ msgstr ""
 msgid "to"
 msgstr ""
 
+#, fuzzy
 msgid "Edit times"
-msgstr ""
+msgstr "Date and Time"
 
 msgid "now"
 msgstr ""
@@ -13896,8 +14130,9 @@ msgstr ""
 msgid "select all"
 msgstr ""
 
+#, fuzzy
 msgid "all"
-msgstr ""
+msgstr "All Accounts"
 
 msgid "select none"
 msgstr ""
@@ -14008,8 +14243,9 @@ msgstr ""
 msgid "{title} – Advanced Management"
 msgstr ""
 
+#, fuzzy
 msgid "All Mailinglists"
-msgstr ""
+msgstr "Team (Moderated Opt-in)"
 
 msgid "Advanced Management"
 msgstr ""
@@ -14054,8 +14290,9 @@ msgstr ""
 msgid "Remove {name} as blocked subscriber"
 msgstr ""
 
+#, fuzzy
 msgid "Whitelist"
-msgstr ""
+msgstr "Whitelist"
 
 msgid "Sender addresses that are not moderated."
 msgstr ""
@@ -14123,11 +14360,13 @@ msgstr ""
 msgid "Management"
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist-Overview"
-msgstr ""
+msgstr "Event mailinglists"
 
+#, fuzzy
 msgid "Active Mailinglists"
-msgstr ""
+msgstr "Team (Moderated Opt-in)"
 
 msgid "Administered Mailinglists"
 msgstr ""
@@ -14135,8 +14374,9 @@ msgstr ""
 msgid "Merge Accounts"
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist Administration"
-msgstr ""
+msgstr "Members (Invitation only)"
 
 #, python-brace-format
 msgid "{title} – Change Type"
@@ -14145,11 +14385,13 @@ msgstr ""
 msgid "Change Type"
 msgstr ""
 
+#, fuzzy
 msgid "New Mailinglist Type"
-msgstr ""
+msgstr "Team (Moderated Opt-in)"
 
+#, fuzzy
 msgid "Mailinglist Type"
-msgstr ""
+msgstr "Team (Moderated Opt-in)"
 
 msgid "Domain"
 msgstr ""
@@ -14184,14 +14426,16 @@ msgid ""
 "Note that mailinglist creation can take up to 15 minutes to take effect."
 msgstr ""
 
+#, fuzzy
 msgid "Moderation & Subscribers"
-msgstr ""
+msgstr "Subscribers may write"
 
 msgid "Moderation"
 msgstr ""
 
+#, fuzzy
 msgid "Roster Visibility"
-msgstr ""
+msgstr "None"
 
 #, python-brace-format
 msgid ""
@@ -14427,16 +14671,17 @@ msgstr ""
 msgid "Currently, these people are subscribed to this mailinglist:"
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Mailinglist of Event {link}"
-msgstr ""
+msgstr "Event mailinglists"
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Mailinglist of Assembly {link}"
-msgstr ""
+msgstr "Assembly lists"
 
+#, fuzzy
 msgid "Mailinglist Address"
-msgstr ""
+msgstr "Member mailinglists"
 
 msgid "Moderator Contact"
 msgstr ""
@@ -14514,20 +14759,24 @@ msgid ""
 "information. Note that this can take up to 15 minutes to take effect."
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglist-User Management"
-msgstr ""
+msgstr "Event mailinglists"
 
 msgid "This search will only show pure mailinglist users."
 msgstr ""
 
+#, fuzzy
 msgid "Mailinglists Log"
-msgstr ""
+msgstr "Member mailinglists"
 
+#, fuzzy
 msgid "subscribed"
-msgstr ""
+msgstr "Subscribed"
 
+#, fuzzy
 msgid "not subscribed"
-msgstr ""
+msgstr "Subscribed"
 
 msgid "Help"
 msgstr ""
@@ -14547,8 +14796,9 @@ msgstr ""
 msgid "Short Markdown summary"
 msgstr ""
 
+#, fuzzy
 msgid "Tutorial"
-msgstr ""
+msgstr "Trial Members"
 
 msgid "(mandatory input)"
 msgstr ""
@@ -14639,9 +14889,9 @@ msgid ""
 "{registration} is participant in mutually exclusive parts ({part_list})."
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Present at mutually exclusive parts ({part_list})."
-msgstr ""
+msgstr "Mutually Exclusive Participation"
 
 #, python-brace-format
 msgid "{registration} is present at mutually exclusive parts ({part_list})."
@@ -14852,9 +15102,9 @@ msgstr ""
 msgid "{course} is not offered in {track} but has {num} attendees."
 msgstr ""
 
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Cancelled but has {num} attendees."
-msgstr ""
+msgstr "Cancelled Courses with Attendees"
 
 #, python-brace-format
 msgid "{course} is cancelled in {track} but has {num} attendees."
@@ -14900,8 +15150,9 @@ msgstr ""
 msgid "{course} has {num} instructors but no attendees in {track}."
 msgstr ""
 
+#, fuzzy
 msgid "Lonely attendees"
-msgstr ""
+msgstr "Courses with Lonely Attendees"
 
 msgid "Lonely instructors"
 msgstr ""
@@ -14936,8 +15187,9 @@ msgstr ""
 msgid "Event fees should be collected at the Skatbank account."
 msgstr ""
 
+#, fuzzy
 msgid "Registration is locked."
-msgstr ""
+msgstr "Locked Registration"
 
 #, python-brace-format
 msgid "External fee {fee} does not check 'is_member'."
