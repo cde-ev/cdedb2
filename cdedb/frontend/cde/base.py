@@ -847,7 +847,7 @@ class CdEBaseFrontend(AbstractUserFrontend):
                 problem = (
                     None,
                     ValueError(
-                        n_("Lines %(first)s and %(second)s are the same."),
+                        n_("Lines {first} and {second} are the same."),
                         {'first': ds1['lineno'] + 1, 'second': ds2['lineno'] + 1},
                     ),
                 )
@@ -857,7 +857,7 @@ class CdEBaseFrontend(AbstractUserFrontend):
                 warning = (
                     None,
                     ValueError(
-                        n_("Lines %(first)s and %(second)s look the same."),
+                        n_("Lines {first} and {second} look the same."),
                         {'first': ds1['lineno'], 'second': ds2['lineno']},
                     ),
                 )
@@ -910,11 +910,11 @@ class CdEBaseFrontend(AbstractUserFrontend):
         )
         if success:
             if num_new:
-                rs.notify("success", n_("%(num)s new members."), {'num': num_new})
+                rs.notify("success", n_("{num} new members."), {'num': num_new})
             if num_renewed:
                 rs.notify(
                     "success",
-                    n_("Modified %(num)s existing members."),
+                    n_("Modified {num} existing members."),
                     {'num': num_renewed},
                 )
             return self.redirect(rs, "cde/index")
@@ -923,7 +923,7 @@ class CdEBaseFrontend(AbstractUserFrontend):
                 rs.notify("warning", n_("DB serialization error."))
             else:
                 rs.notify(
-                    "error", n_("Unexpected error on line %(num)s."), {'num': num_new}
+                    "error", n_("Unexpected error on line {num}."), {'num': num_new}
                 )
             return self.batch_admission_form(rs, data=data, csvfields=fields)
 

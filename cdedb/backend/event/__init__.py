@@ -365,7 +365,7 @@ class EventBackend(
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "event",
                     "block": blockers.keys() - cascade,
@@ -515,7 +515,7 @@ class EventBackend(
                 self.event_keeper_drop(rs, event_id)
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "event", "block": blockers.keys()},
                 )
         return ret

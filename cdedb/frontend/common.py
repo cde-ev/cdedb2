@@ -163,6 +163,7 @@ from cdedb.filter import (
     safe_filter,
     sanitize_None,
 )
+from cdedb.frontend.i18n import MyI18n
 from cdedb.models.common import CdEDataclass
 from cdedb.models.core import EmailAddressReport
 from cdedb.models.event import CustomQueryFilter
@@ -446,7 +447,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
             undefined.__bool__ = jinja2.Undefined.__bool__  # type: ignore[method-assign]
         self.jinja_env = jinja2.Environment(
             loader=jinja2.FileSystemLoader(str(self.template_dir)),
-            extensions=['jinja2.ext.i18n', 'jinja2.ext.do', 'jinja2.ext.loopcontrols'],
+            extensions=[MyI18n, 'jinja2.ext.do', 'jinja2.ext.loopcontrols'],
             finalize=sanitize_None,
             autoescape=True,
             auto_reload=self.conf["CDEDB_DEV"],
@@ -690,7 +691,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
         # check that default values are not overridden
         if set(data) & set(params):
             raise ValueError(
-                n_("Default values cannot be overridden: %(keys)s"),
+                n_("Default values cannot be overridden: {keys}"),
                 {'keys': set(data) & set(params)},
             )
         merge_dicts(data, params)
@@ -707,12 +708,12 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
             jinja_env = self.jinja_env_other
         else:
             raise NotImplementedError(
-                n_("Requested modus does not exists: %(modus)s"), {'modus': modus}
+                n_("Requested modus does not exists: {modus}"), {'modus': modus}
             )
         tmpl = pathlib.Path(modus, self.realm_str(), f"{templatename}.tmpl")
         # sadly, jinja does not catch nicely if the template exists, so we do this here
         if not (self.template_dir / tmpl).is_file():
-            raise ValueError(n_("Template not found: %(file)s"), {'file': tmpl})
+            raise ValueError(n_("Template not found: {file}"), {'file': tmpl})
         t = jinja_env.get_template(str(tmpl))
         return t.render(**data)
 
@@ -1060,9 +1061,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
         )
         if ret:
             # This is mostly intended for the test suite.
-            rs.notify(
-                "info", n_("Stored email to hard drive at %(path)s"), {'path': ret}
-            )
+            rs.notify("info", n_("Stored email to hard drive at {path}"), {'path': ret})
         return ret
 
     def _create_mail(
@@ -1766,7 +1765,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
                 problems.append((
                     'persona_id',
                     ValueError(
-                        n_("No Member with ID %(p_id)s found."), {'p_id': persona_id}
+                        n_("No Member with ID {p_id} found."), {'p_id': persona_id}
                     ),
                 ))
             else:
@@ -1825,7 +1824,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
                             infos.append((
                                 'amount',
                                 ValueError(
-                                    n_("Not enough money. %(total)s < %(expected)s"),
+                                    n_("Not enough money. {total} < {expected}"),
                                     params,
                                 ),
                             ))
@@ -1833,7 +1832,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
                             infos.append((
                                 'amount',
                                 ValueError(
-                                    n_("Too much money. %(total)s > %(expected)s"),
+                                    n_("Too much money. {total} > {expected}"),
                                     params,
                                 ),
                             ))

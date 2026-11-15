@@ -147,7 +147,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
             elif count > len(cases):
                 rs.notify(
                     "warning",
-                    n_("%(count)s cases not shown."),
+                    n_("{count} cases not shown."),
                     {"count": count - len(cases)},
                 )
                 persona_id = check(
@@ -404,7 +404,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         for companion in ex_companions:
             rs.notify(
                 'warning',
-                n_("%(companion)s was a companion and is now marked as withdrawn."),
+                n_("{companion} was a companion and is now marked as withdrawn."),
                 {'companion': companion.get_name()},
             )
             for persona_id in active_companions[companion.id]:
@@ -764,7 +764,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if not rs.ambience['entry'].active_version:
             rs.notify(
                 'error',
-                n_("Can not replace deleted %(entry_link)s."),
+                n_("Can not replace deleted {entry_link}."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -775,7 +775,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         ):  # fmt: skip
             rs.notify(
                 'error',
-                n_("Need to unlock case before replacing %(entry_link)s."),
+                n_("Need to unlock case before replacing {entry_link}."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -856,7 +856,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if not rs.ambience['entry'].active_version:
             rs.notify(
                 'error',
-                n_("Cannot replace deleted %(entry_link)s."),
+                n_("Cannot replace deleted {entry_link}."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             anchor = ""
@@ -892,7 +892,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if entry.is_revoked:
             rs.notify(
                 'info',
-                n_("%(entry_link)s already revoked."),
+                n_("{entry_link} already revoked."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -941,7 +941,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if rs.ambience['entry'].is_revoked:
             rs.notify(
                 'error',
-                n_("%(entry_link)s already revoked."),
+                n_("{entry_link} already revoked."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -964,7 +964,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if rs.ambience['entry'].active_children:
             rs.notify(
                 'error',
-                n_("%(entry_link)s has active children."),
+                n_("{entry_link} has active children."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -977,7 +977,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         ):
             rs.notify(
                 'error',
-                n_("Need to unlock case before removing %(entry_link)s."),
+                n_("Need to unlock case before removing {entry_link}."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -1015,7 +1015,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         if rs.ambience['entry'].active_children:
             rs.notify(
                 'error',
-                n_("%(entry_link)s has active children."),
+                n_("{entry_link} has active children."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")
@@ -1122,7 +1122,7 @@ class CoreComplaintMixin(CoreBaseFrontend):
         ):  # fmt: skip
             rs.notify(
                 "error",
-                n_("Need to unlock case to access %(entry_link)s attachment."),
+                n_("Need to unlock case to access {entry_link} attachment."),
                 {"entry_link": entry_link(rs, entry_id)},
             )
             return self.redirect(rs, "core/show_case")

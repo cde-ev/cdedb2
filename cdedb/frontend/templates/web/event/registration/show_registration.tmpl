@@ -443,7 +443,7 @@
                                 {% endwith %}
                             </dd>
                             {% for i in range(track['num_choices']) %}
-                                <dt title="{{ gettext("%s. Choice")|format(i + 1) }}">{{ gettext("%s. Choice")|format(i + 1) }}</dt>
+                                <dt title="{{ gettext("{}. Choice")|format(i + 1) }}">{{ gettext("{}. Choice")|format(i + 1) }}</dt>
                                 <dd>
                                     {% if reg_track['choices']|length > i  %}
                                         {% with course_id = reg_track['choices'][i] %}

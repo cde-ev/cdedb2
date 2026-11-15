@@ -55,7 +55,7 @@
     {% endif %}
 
     <p id="attendees-count">
-        {{ gettext("%(count)s participants total.")|format(count=attendees.all|length) }}
+        {{ gettext("{count} participants total.")|format(count=attendees.all|length) }}
     </p>
     <div class="row" id="attendees-list">
         {# This is already sorted. #}

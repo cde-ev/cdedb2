@@ -842,7 +842,7 @@ class MlBackend(AbstractBackend):
         for sub in subaddresses:
             if sub in address:
                 raise ValueError(
-                    n_("Mailinglist address may not contain \"%(subaddress)s\"."),
+                    n_("Mailinglist address may not contain \"{subaddress}\"."),
                     {'subaddress': sub},
                 )
         return address
@@ -935,7 +935,7 @@ class MlBackend(AbstractBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "mailinglist",
                     "block": blockers.keys() - cascade,
@@ -976,7 +976,7 @@ class MlBackend(AbstractBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "mailinglist", "block": blockers.keys()},
                 )
 
@@ -1848,7 +1848,7 @@ class MlBackend(AbstractBackend):
                 ml_titles = [
                     e.title for e in self.get_mailinglists(rs, ml_overlap).values()
                 ]
-                msg = n_("Both users are related to the same mailinglists: %(mls)s")
+                msg = n_("Both users are related to the same mailinglists: {mls}")
                 rs.notify("error", msg, {'mls': ", ".join(ml_titles)})
                 return 0
 

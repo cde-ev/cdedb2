@@ -20,7 +20,7 @@
     {{ util.breadcrumb_link(cdedblink("event/change_lodgement"), gettext("Edit"), active=True) }}
 {% endblock %}
 {% block heading %}
-    {{ util.context_heading(gettext("Edit Lodgement %(lodgement)s")|format(lodgement=ambience['lodgement']['title']),
+    {{ util.context_heading(gettext("Edit Lodgement {lodgement}")|format(lodgement=ambience['lodgement']['title']),
                             ambience['event']['title'], 'chalkboard-teacher', gettext("Event")) }}
 {% endblock %}
 {% block content %}

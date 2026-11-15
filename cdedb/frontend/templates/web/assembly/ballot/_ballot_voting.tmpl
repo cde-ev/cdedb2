@@ -99,7 +99,7 @@
         </p>
         {% if ambience['ballot']['use_bar'] %}
             <p>
-                {% trans abm="<code>%(abm)s</code>"|s|format(abm=ASSEMBLY_BAR_SHORTNAME) %}
+                {% trans abm="<code>{abm}</code>"|s|format(abm=ASSEMBLY_BAR_SHORTNAME) %}
                     Additionally you need to use the rejection bar {{ abm }} in your preferencelist.
                     Use it in your preferencelist like you would use an option. Put all
                     options you deem suitable higher than {{ abm }} and all
@@ -188,9 +188,9 @@
             {% endtrans %}
         </p>
         <p>
-            {% trans tab="<kbd>%(key)s</kbd>"|s|format(key=gettext("TAB")),
-                     enter="<kbd>%(key)s</kbd>"|s|format(key=gettext("ENTER")),
-                     space="<kbd>%(key)s</kbd>"|s|format(key=gettext("Space")) -%}
+            {% trans tab="<kbd>{key}</kbd>"|s|format(key=gettext("TAB")),
+                     enter="<kbd>{key}</kbd>"|s|format(key=gettext("ENTER")),
+                     space="<kbd>{key}</kbd>"|s|format(key=gettext("Space")) -%}
                 There are three ways of placing options: Drag’n’Drop them into a different box or
                 click on an option and then on a box. Or you can select an option with {{ tab }},
                 confirm it with {{ enter }} or {{ space }}, then select a box with {{ tab }}

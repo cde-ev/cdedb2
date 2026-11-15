@@ -57,7 +57,7 @@
                             {{ names[reg_id] }}
                             <small class="text-muted text-nowrap">
                                 {% trans checkin=periods[-1].checkin_time|datetime(lang=lang) %}
-                                    present since %(checkin)s
+                                    present since {checkin}
                                 {% endtrans %}
                             </small>
                         {% if field_preview_values %}

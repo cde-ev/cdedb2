@@ -121,9 +121,7 @@ def access[F: Callable[..., Any]](*roles: RoleSet | Roles) -> Callable[[F], F]:
         ) -> Any:
             if not rs.user.new_roles.has_any(*roles):
                 raise PrivilegeError(
-                    n_(
-                        "%(user_roles)s is disjoint from %(roles)s for method %(method)s."
-                    ),
+                    n_("{user_roles} is disjoint from {roles} for method {method}."),
                     {
                         "user_roles": rs.user.new_roles,
                         "roles": roles,

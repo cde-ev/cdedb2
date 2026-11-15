@@ -139,7 +139,7 @@
                                                                                 'position': enums.CourseFilterPositions.assigned.value,
                                                                                 'include_active': include_active,
                                                                                 'submitform': True}),
-                                             "%s%s+%s%s"|format(violation_data['attendee_stats'].involved[(course.id, track.id)].num_learners, nbsp, nbsp,
+                                             "{}{}+{}{}"|format(violation_data['attendee_stats'].involved[(course.id, track.id)].num_learners, nbsp, nbsp,
                                                                 violation_data['attendee_stats'].involved[(course.id, track.id)].num_instructors),
                                              readonly=not is_privileged_for('course_choices')) }}
                             </td>

@@ -1630,7 +1630,7 @@ msgid "Use a longer keyboard pattern with more turns."
 msgstr ""
 
 msgid "Repeats like \"aaa\" are easy to guess."
-msgstr "Repeats like “aaa” are easy to guess."
+msgstr ""
 
 msgid ""
 "Repeats like \"abcabcabc\" are only slightly harder to guess than \"abc\"."
@@ -1640,7 +1640,7 @@ msgid "Avoid repeated words and characters."
 msgstr ""
 
 msgid "Sequences like \"abc\" or \"6543\" are easy to guess."
-msgstr "Sequences like “abc“ or “6543” are easy to guess."
+msgstr ""
 
 msgid "Avoid sequences."
 msgstr ""
@@ -1679,18 +1679,17 @@ msgid "Common names and surnames are easy to guess."
 msgstr ""
 
 msgid "Capitalization doesn't help very much."
-msgstr "Capitalization doesn’t help very much."
+msgstr ""
 
 msgid "All-uppercase is almost as easy to guess as all-lowercase."
 msgstr ""
 
 msgid "Reversed words aren't much harder to guess."
-msgstr "Reversed words aren’t much harder to guess."
+msgstr ""
 
 msgid ""
 "Predictable substitutions like \"@\" instead of \"a\" don't help very much."
 msgstr ""
-"Predictable substitutions like “@” instead of “a” don’t help very much."
 
 msgid "subman_managing_not-pending"
 msgstr "Not a pending subscription request."
@@ -2641,8 +2640,8 @@ msgstr ""
 msgid "Assembly has open ballots."
 msgstr ""
 
-#, python-format
-msgid "Conclusion of assembly blocked by %(block)s."
+#, python-brace-format
+msgid "Conclusion of {type} blocked by {block}."
 msgstr ""
 
 msgid "Can only access attachments from exactly one assembly at a time."
@@ -2796,12 +2795,12 @@ msgstr ""
 msgid "Invalid persona."
 msgstr ""
 
-#, python-format
-msgid "Deletion of %(type)s blocked by %(block)s."
+#, python-brace-format
+msgid "Deletion of {type} blocked by {block}."
 msgstr ""
 
-#, python-format
-msgid "Unable to cascade %(blocker)s."
+#, python-brace-format
+msgid "Unable to cascade {blocker}."
 msgstr ""
 
 msgid "Lastschrift already revoked."
@@ -2864,8 +2863,8 @@ msgstr ""
 msgid "Balance too low."
 msgstr ""
 
-#, python-format
-msgid "%(user_roles)s is disjoint from %(roles)s for method %(method)s."
+#, python-brace-format
+msgid "{user_roles} is disjoint from {roles} for method {method}."
 msgstr ""
 
 msgid "No contamination!"
@@ -3015,8 +3014,8 @@ msgstr ""
 msgid "User does not fit the requirements for this admin privilege."
 msgstr ""
 
-#, python-format
-msgid "Invalid privilege change state: %(status)s."
+#, python-brace-format
+msgid "Invalid privilege change state: {status}."
 msgstr ""
 
 msgid "Only a different admin may approve a privilege change you submitted."
@@ -3073,8 +3072,8 @@ msgstr ""
 msgid "Presider of unfinished assembly."
 msgstr ""
 
-#, python-format
-msgid "Sole moderator of a mailinglist %(ml_ids)s."
+#, python-brace-format
+msgid "Sole moderator of a mailinglist {ml_ids}."
 msgstr ""
 
 msgid "Cannot archive silently."
@@ -3155,8 +3154,8 @@ msgstr ""
 msgid "Unable to remove unconfirmed genesis case before confirmation timeout."
 msgstr ""
 
-#, python-format
-msgid "Unable to remove genesis case with status '%(status)s'."
+#, python-brace-format
+msgid "Unable to remove genesis case with status '{status}'."
 msgstr ""
 
 msgid "Genesis case already finalized."
@@ -3310,8 +3309,8 @@ msgstr ""
 msgid "Cannot store this kind of query."
 msgstr ""
 
-#, python-format
-msgid "Query with name '%(query)s' already exists for this event."
+#, python-brace-format
+msgid "Query with name '{query}' already exists for this event."
 msgstr ""
 
 msgid "Unknown custom filter."
@@ -3365,8 +3364,8 @@ msgstr ""
 msgid "Event is balanced. May not set personalized fee amount."
 msgstr ""
 
-#, python-format
-msgid "Unbalanced event %(event_title)s."
+#, python-brace-format
+msgid "Unbalanced event {event_title}."
 msgstr ""
 
 msgid "Cannot book fee with amount of zero."
@@ -3447,8 +3446,8 @@ msgstr ""
 msgid "Non-unique mailinglist address"
 msgstr ""
 
-#, python-format
-msgid "Mailinglist address may not contain \"%(subaddress)s\"."
+#, python-brace-format
+msgid "Mailinglist address may not contain \"{subaddress}\"."
 msgstr ""
 
 msgid "Address already taken by another user."
@@ -3472,8 +3471,8 @@ msgstr ""
 msgid "Can not merge user into himself."
 msgstr ""
 
-#, python-format
-msgid "Both users are related to the same mailinglists: %(mls)s"
+#, python-brace-format
+msgid "Both users are related to the same mailinglists: {mls}"
 msgstr ""
 
 msgid "This user does not participate at this event."
@@ -3515,30 +3514,30 @@ msgstr ""
 msgid "This API is not available in offline mode."
 msgstr ""
 
-#, python-format
-msgid "Unknown %(droid_name)s token."
+#, python-brace-format
+msgid "Unknown {droid_name} token."
 msgstr ""
 
-#, python-format
-msgid "This %(droid_name)s token has been revoked."
+#, python-brace-format
+msgid "This {droid_name} token has been revoked."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Could not verify %(droid_name)s token. This could be the result of a "
+"Could not verify {droid_name} token. This could be the result of a "
 "misconfigured offline instance."
 msgstr ""
 
-#, python-format
-msgid "Invalid %(droid_name)s token."
+#, python-brace-format
+msgid "Invalid {droid_name} token."
 msgstr ""
 
-#, python-format
-msgid "This %(droid_name)s token has expired."
+#, python-brace-format
+msgid "This {droid_name} token has expired."
 msgstr ""
 
-#, python-format
-msgid "Invalid notification type %(t)s found."
+#, python-brace-format
+msgid "Invalid notification type {t} found."
 msgstr ""
 
 msgid "Change committed."
@@ -3556,8 +3555,8 @@ msgstr ""
 msgid "Failed validation."
 msgstr ""
 
-#, python-format
-msgid "Attribute %(name)s not public"
+#, python-brace-format
+msgid "Attribute {name} not public"
 msgstr ""
 
 msgid "No inputs given."
@@ -3572,16 +3571,16 @@ msgstr ""
 msgid "Not supported."
 msgstr ""
 
-#, python-format
-msgid "Cannot unwrap str or bytes. Got %(data)s."
+#, python-brace-format
+msgid "Cannot unwrap str or bytes. Got {data}."
 msgstr ""
 
-#, python-format
-msgid "Can only unwrap collections. Got %(data)s."
+#, python-brace-format
+msgid "Can only unwrap collections. Got {data}."
 msgstr ""
 
-#, python-format
-msgid "Can only unwrap collections with one element. Got %(len)s elements."
+#, python-brace-format
+msgid "Can only unwrap collections with one element. Got {len} elements."
 msgstr ""
 
 msgid "Security degradation: anonymous and non-expiring parameter"
@@ -3599,9 +3598,9 @@ msgstr ""
 msgid "Invalid input for amount."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Constructing the query spec for %(scope)s requires additional event "
+"Constructing the query spec for {scope} requires additional event "
 "information."
 msgstr ""
 
@@ -4379,7 +4378,7 @@ msgid "Must be after 1900."
 msgstr ""
 
 msgid "A birthday must be in the past."
-msgstr "Ein Geburtsdatum muss in der Vergangenheit liegen."
+msgstr ""
 
 msgid "Invalid input for datetime."
 msgstr ""
@@ -4474,9 +4473,8 @@ msgstr ""
 msgid "Unknown or unsupported Country Code."
 msgstr ""
 
-#, python-format
-msgid ""
-"Invalid length %(len)s for Country Code %(code)s. Expexted length %(exp)s."
+#, python-brace-format
+msgid "Invalid length {len} for Country Code {code}. Expexted length {exp}."
 msgstr ""
 
 msgid "Invalid checksum."
@@ -4589,8 +4587,8 @@ msgstr ""
 msgid "Unknown lodgement group for this event."
 msgstr ""
 
-#, python-format
-msgid "Unknown field name: '%(field_name)s'."
+#, python-brace-format
+msgid "Unknown field name: '{field_name}'."
 msgstr ""
 
 msgid "Invalid field."
@@ -4602,23 +4600,23 @@ msgstr ""
 msgid "Invalid magic role."
 msgstr ""
 
-#, python-format
-msgid "Missing role: '%(magic_role)s'."
+#, python-brace-format
+msgid "Missing role: '{magic_role}'."
 msgstr ""
 
-#, python-format
-msgid "Must not duplicate this role: '%(magic_role)s'."
+#, python-brace-format
+msgid "Must not duplicate this role: '{magic_role}'."
 msgstr ""
 
-#, python-format
-msgid "Must not duplicate field: '%(field_name)s'"
+#, python-brace-format
+msgid "Must not duplicate field: '{field_name}'"
 msgstr ""
 
 msgid "Invalid UTF-8 sequence."
 msgstr ""
 
-#, python-format
-msgid "Invalid JSON syntax (line %(line)s, col %(col)s)."
+#, python-brace-format
+msgid "Invalid JSON syntax (line {line}, col {col})."
 msgstr ""
 
 msgid "Only partial exports are supported."
@@ -4705,21 +4703,21 @@ msgstr ""
 msgid "Misplaced bar."
 msgstr ""
 
-#, python-format
-msgid "Invalid  regular expression (position %(pos)s)."
+#, python-brace-format
+msgid "Invalid  regular expression (position {pos})."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Must not contain any forbidden characters (which are %(forbidden_chars)s "
+"Must not contain any forbidden characters (which are {forbidden_chars} "
 "while .^$ are allowed)."
 msgstr ""
 
 msgid "Combine a minimum of two fields."
 msgstr ""
 
-#, python-format
-msgid "Unknown field(s): %(fields)s."
+#, python-brace-format
+msgid "Unknown field(s): {fields}."
 msgstr ""
 
 msgid "Incompatible field types."
@@ -4737,15 +4735,15 @@ msgstr ""
 msgid "Not a Query."
 msgstr ""
 
-#, python-format
-msgid "Invalid constraint number %(index)s"
+#, python-brace-format
+msgid "Invalid constraint number {index}"
 msgstr ""
 
 msgid "Invalid operator."
 msgstr ""
 
-#, python-format
-msgid "Invalid ordering condition number %(index)s"
+#, python-brace-format
+msgid "Invalid ordering condition number {index}"
 msgstr ""
 
 msgid "Unknown parent entry."
@@ -4760,15 +4758,15 @@ msgstr ""
 msgid "Must be after timestamp."
 msgstr ""
 
-#, python-format
-msgid "Invalid input for the enumeration '%(enum)s'."
+#, python-brace-format
+msgid "Invalid input for the enumeration '{enum}'."
 msgstr ""
 
 msgid "SubscriptionState.none is not written into the database."
 msgstr ""
 
-#, python-format
-msgid "Invalid input for the enumeration %(enum)s"
+#, python-brace-format
+msgid "Invalid input for the enumeration {enum}"
 msgstr ""
 
 msgid "Text"
@@ -5022,6 +5020,9 @@ msgstr ""
 msgid "Unable to remove active ballot."
 msgstr ""
 
+msgid "You are not participating in this assembly."
+msgstr ""
+
 msgid "Ballot is outside its voting period."
 msgstr ""
 
@@ -5049,8 +5050,8 @@ msgstr ""
 msgid "Attendee mailinglist created."
 msgstr ""
 
-#, python-format
-msgid "Mailinglist %(address)s already exists."
+#, python-brace-format
+msgid "Mailinglist {address} already exists."
 msgstr ""
 
 msgid "Must not be empty in order to create a mailinglist."
@@ -5153,12 +5154,12 @@ msgstr ""
 msgid "No input provided."
 msgstr ""
 
-#, python-format
-msgid "Lines %(first)s and %(second)s are the same."
+#, python-brace-format
+msgid "Lines {first} and {second} are the same."
 msgstr ""
 
-#, python-format
-msgid "Lines %(first)s and %(second)s look the same."
+#, python-brace-format
+msgid "Lines {first} and {second} look the same."
 msgstr ""
 
 msgid "Lines didn’t match up."
@@ -5167,19 +5168,19 @@ msgstr ""
 msgid "Only member admission supported."
 msgstr ""
 
-#, python-format
-msgid "%(num)s new members."
+#, python-brace-format
+msgid "{num} new members."
 msgstr ""
 
-#, python-format
-msgid "Modified %(num)s existing members."
+#, python-brace-format
+msgid "Modified {num} existing members."
 msgstr ""
 
 msgid "DB serialization error."
 msgstr ""
 
-#, python-format
-msgid "Unexpected error on line %(num)s."
+#, python-brace-format
+msgid "Unexpected error on line {num}."
 msgstr ""
 
 msgid "*Nothing here yet.*"
@@ -5188,12 +5189,12 @@ msgstr ""
 msgid "Persona must have cde realm."
 msgstr ""
 
-#, python-format
-msgid "User already set a different donation of %(donation)s."
+#, python-brace-format
+msgid "User already set a different donation of {donation}."
 msgstr ""
 
-#, python-format
-msgid "Lastschrift donation must be at least %(min)s."
+#, python-brace-format
+msgid "Lastschrift donation must be at least {min}."
 msgstr ""
 
 msgid "Permit revoked."
@@ -5208,8 +5209,8 @@ msgstr ""
 msgid "Creation of SEPA-PAIN-file failed."
 msgstr ""
 
-#, python-format
-msgid "%(num)s Direct Debits issued. Notification mails sent."
+#, python-brace-format
+msgid "{num} Direct Debits issued. Notification mails sent."
 msgstr ""
 
 msgid "Unable to skip transaction."
@@ -5229,36 +5230,35 @@ msgid ""
 "possible."
 msgstr ""
 
-#, python-format
-msgid "Line %(lineno)s does not have the correct columns."
+#, python-brace-format
+msgid "Line {lineno} does not have the correct columns."
 msgstr ""
 
 msgid "Unknown account."
 msgstr ""
 
-#, python-format
-msgid ""
-"More than one transfer for this account (lines %(first)s and %(second)s)."
+#, python-brace-format
+msgid "More than one transfer for this account (lines {first} and {second})."
 msgstr ""
 
-#, python-format
-msgid "Found more than one persona ID: (%(ids)s)."
+#, python-brace-format
+msgid "Found more than one persona ID: ({ids})."
 msgstr ""
 
-#, python-format
-msgid "No Persona with ID %(persona_id)s found."
+#, python-brace-format
+msgid "No Persona with ID {persona_id} found."
 msgstr ""
 
-#, python-format
-msgid "%(text)s not found in reference."
+#, python-brace-format
+msgid "{text} not found in reference."
 msgstr ""
 
-#, python-format
-msgid "(%(p)s) is not a valid regEx (%(e)s)."
+#, python-brace-format
+msgid "({p}) is not a valid regEx ({e})."
 msgstr ""
 
-#, python-format
-msgid "Matched event %(title)s via amount owed only."
+#, python-brace-format
+msgid "Matched event {title} via amount owed only."
 msgstr ""
 
 msgid "Could not determine transaction type."
@@ -5348,16 +5348,16 @@ msgstr ""
 msgid "Given method is not callable."
 msgstr ""
 
-#, python-format
-msgid "Default values cannot be overridden: %(keys)s"
+#, python-brace-format
+msgid "Default values cannot be overridden: {keys}"
 msgstr ""
 
-#, python-format
-msgid "Requested modus does not exists: %(modus)s"
+#, python-brace-format
+msgid "Requested modus does not exists: {modus}"
 msgstr ""
 
-#, python-format
-msgid "Template not found: %(file)s"
+#, python-brace-format
+msgid "Template not found: {file}"
 msgstr ""
 
 msgid "It seems like you took too long and your previous upload was deleted."
@@ -5381,8 +5381,8 @@ msgstr ""
 msgid "The CdE database is currently under maintenance and is unavailable."
 msgstr ""
 
-#, python-format
-msgid "Stored email to hard drive at %(path)s"
+#, python-brace-format
+msgid "Stored email to hard drive at {path}"
 msgstr ""
 
 msgid "Link expired."
@@ -5417,8 +5417,8 @@ msgstr ""
 msgid "Unknown event."
 msgstr ""
 
-#, python-format
-msgid "No Member with ID %(p_id)s found."
+#, python-brace-format
+msgid "No Member with ID {p_id} found."
 msgstr ""
 
 msgid "Persona is archived."
@@ -5433,12 +5433,12 @@ msgstr ""
 msgid "Payment date before registration."
 msgstr ""
 
-#, python-format
-msgid "Not enough money. %(total)s < %(expected)s"
+#, python-brace-format
+msgid "Not enough money. {total} < {expected}"
 msgstr ""
 
-#, python-format
-msgid "Too much money. %(total)s > %(expected)s"
+#, python-brace-format
+msgid "Too much money. {total} > {expected}"
 msgstr ""
 
 msgid "Family name doesn’t match."
@@ -5506,8 +5506,8 @@ msgstr ""
 msgid "Login failure."
 msgstr ""
 
-#, python-format
-msgid "%(count)s session(s) terminated."
+#, python-brace-format
+msgid "{count} session(s) terminated."
 msgstr ""
 
 msgid "Unsupported locale"
@@ -5531,8 +5531,8 @@ msgstr ""
 msgid "Must provide id of the associated mailinglist to use this kind."
 msgstr ""
 
-#, python-format
-msgid "Lastschrift donation must be between %(min)s and %(max)s."
+#, python-brace-format
+msgid "Lastschrift donation must be between {min} and {max}."
 msgstr ""
 
 msgid ""
@@ -5546,9 +5546,9 @@ msgstr ""
 msgid "No valid realm."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Lastschrift donation is outside of %(min)s and %(max)s. The user will not be "
+"Lastschrift donation is outside of {min} and {max}. The user will not be "
 "able to change this amount by himself."
 msgstr ""
 
@@ -5585,8 +5585,8 @@ msgstr ""
 msgid "non-cde admin"
 msgstr ""
 
-#, python-format
-msgid "Cannot grant this privilege to %(reason)s."
+#, python-brace-format
+msgid "Cannot grant this privilege to {reason}."
 msgstr ""
 
 msgid "this user"
@@ -5668,8 +5668,8 @@ msgstr ""
 msgid "Change dropped."
 msgstr ""
 
-#, python-format
-msgid "Unknown query name: '%(query_name)s'"
+#, python-brace-format
+msgid "Unknown query name: '{query_name}'"
 msgstr ""
 
 msgid "Entry"
@@ -5681,8 +5681,8 @@ msgstr ""
 msgid "May not search for own involvement."
 msgstr ""
 
-#, python-format
-msgid "%(count)s cases not shown."
+#, python-brace-format
+msgid "{count} cases not shown."
 msgstr ""
 
 msgid "Need to unlock case first."
@@ -5697,8 +5697,8 @@ msgstr ""
 msgid "May not add own involvement."
 msgstr ""
 
-#, python-format
-msgid "%(companion)s was a companion and is now marked as withdrawn."
+#, python-brace-format
+msgid "{companion} was a companion and is now marked as withdrawn."
 msgstr ""
 
 msgid "Some companions would become adverse."
@@ -5758,31 +5758,31 @@ msgstr ""
 msgid "Should not include involved people."
 msgstr ""
 
-#, python-format
-msgid "Can not replace deleted %(entry_link)s."
+#, python-brace-format
+msgid "Can not replace deleted {entry_link}."
 msgstr ""
 
-#, python-format
-msgid "Need to unlock case before replacing %(entry_link)s."
+#, python-brace-format
+msgid "Need to unlock case before replacing {entry_link}."
 msgstr ""
 
-#, python-format
-msgid "Cannot replace deleted %(entry_link)s."
+#, python-brace-format
+msgid "Cannot replace deleted {entry_link}."
 msgstr ""
 
 msgid "Entry already removed."
 msgstr ""
 
-#, python-format
-msgid "%(entry_link)s already revoked."
+#, python-brace-format
+msgid "{entry_link} already revoked."
 msgstr ""
 
-#, python-format
-msgid "%(entry_link)s has active children."
+#, python-brace-format
+msgid "{entry_link} has active children."
 msgstr ""
 
-#, python-format
-msgid "Need to unlock case before removing %(entry_link)s."
+#, python-brace-format
+msgid "Need to unlock case before removing {entry_link}."
 msgstr ""
 
 msgid "Need to unlock case."
@@ -5791,8 +5791,8 @@ msgstr ""
 msgid "Entry version has no attachment."
 msgstr ""
 
-#, python-format
-msgid "Need to unlock case to access %(entry_link)s attachment."
+#, python-brace-format
+msgid "Need to unlock case to access {entry_link} attachment."
 msgstr ""
 
 msgid "Need to unlock case to access attachment."
@@ -5810,8 +5810,8 @@ msgstr ""
 msgid "Rationale too long."
 msgstr ""
 
-#, python-format
-msgid "Must specify gender for %(realm)s realm."
+#, python-brace-format
+msgid "Must specify gender for {realm} realm."
 msgstr ""
 
 msgid "Confirmation email has been resent."
@@ -5855,8 +5855,8 @@ msgstr ""
 msgid "Course not associated with past event specified."
 msgstr ""
 
-#, python-format
-msgid "Invalid persona for update. Add additional realm first: %(realm)s."
+#, python-brace-format
+msgid "Invalid persona for update. Add additional realm first: {realm}."
 msgstr ""
 
 msgid "You need to specify a past event for CdE genesis requests."
@@ -5944,30 +5944,29 @@ msgstr ""
 msgid "automatically"
 msgstr ""
 
-#, python-format
-msgid "%(name)s has no %(rank)i. choice in %(track_name)s."
+#, python-brace-format
+msgid "{name} has no {rank}. choice in {track_name}."
 msgstr ""
 
-#, python-format
-msgid "%(name)s has no %(rank)i. choice."
+#, python-brace-format
+msgid "{name} has no {rank}. choice."
 msgstr ""
 
-#, python-format
-msgid "No choice available for %(name)s."
+#, python-brace-format
+msgid "No choice available for {name}."
 msgstr ""
 
-#, python-format
-msgid "No choice available for %(name)s in %(track_name)s."
+#, python-brace-format
+msgid "No choice available for {name} in {track_name}."
 msgstr ""
 
-#, python-format
-msgid "Error committing changes for %(name)s."
+#, python-brace-format
+msgid "Error committing changes for {name}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Course assignment for %(num_committed)s of %(num_total)s registrations "
-"committed."
+"Course assignment for {num_committed} of {num_total} registrations committed."
 msgstr ""
 
 msgid "Empty PDF."
@@ -6078,22 +6077,22 @@ msgstr ""
 msgid "Nothing selected."
 msgstr ""
 
-#, python-format
-msgid "Deleted data from %(num)s registrations."
+#, python-brace-format
+msgid "Deleted data from {num} registrations."
 msgstr ""
 
 msgid "No registrations."
 msgstr ""
 
-#, python-format
-msgid "Deleted data from %(num)s courses."
+#, python-brace-format
+msgid "Deleted data from {num} courses."
 msgstr ""
 
 msgid "No courses."
 msgstr ""
 
-#, python-format
-msgid "Deleted data from %(num)s lodgements."
+#, python-brace-format
+msgid "Deleted data from {num} lodgements."
 msgstr ""
 
 msgid "No lodgements."
@@ -6128,20 +6127,20 @@ msgstr ""
 msgid "Lodgements in this group changed in the meantime."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Wish \"%(wish_text)s\" of %(from_name)s is ambiguous: It may refer to "
-"%(other_name)s as well as %(more_names)s."
+"Wish \"{wish_text}\" of {from_name} is ambiguous: It may refer to "
+"{other_name} as well as {more_names}."
 msgstr ""
 
-#, python-format
-msgid "Suppressing unpermitted wish edge from %(from_name)s to %(to_name)s."
+#, python-brace-format
+msgid "Suppressing unpermitted wish edge from {from_name} to {to_name}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Suppressing wish edge from %(from_name)s to %(to_name)s since they will not "
-"be present together (even when considering the waitlist)."
+"Suppressing wish edge from {from_name} to {to_name} since they will not be "
+"present together (even when considering the waitlist)."
 msgstr ""
 
 msgid "Data from wrong event."
@@ -6192,8 +6191,8 @@ msgstr ""
 msgid "Camping Mat"
 msgstr ""
 
-#, python-format
-msgid "Amount for %(personalized_fee_title)s"
+#, python-brace-format
+msgid "Amount for {personalized_fee_title}"
 msgstr ""
 
 msgid "Institution parameter got lost."
@@ -6202,8 +6201,8 @@ msgstr ""
 msgid "There are no past events with this institution."
 msgstr ""
 
-#, python-format
-msgid "Line %(lineno)s is faulty."
+#, python-brace-format
+msgid "Line {lineno} is faulty."
 msgstr ""
 
 msgid "Some of these users are not event users."
@@ -6343,19 +6342,19 @@ msgstr ""
 msgid "You may not choose your own course."
 msgstr ""
 
-#, python-format
-msgid "Cannot have the same course as %(i)s. and %(j)s. choice."
+#, python-brace-format
+msgid "Cannot have the same course as {i}. and {j}. choice."
 msgstr ""
 
-#, python-format
-msgid "You cannot have the same course as %(i)s. and %(j)s. choice."
+#, python-brace-format
+msgid "You cannot have the same course as {i}. and {j}. choice."
 msgstr ""
 
 msgid "Invalid course choice for this track."
 msgstr ""
 
-#, python-format
-msgid "You must choose at least %(min_choices)s courses."
+#, python-brace-format
+msgid "You must choose at least {min_choices} courses."
 msgstr ""
 
 msgid "No parts selected."
@@ -6382,8 +6381,8 @@ msgstr ""
 msgid "No registrations selected."
 msgstr ""
 
-#, python-format
-msgid "Updated %(count)s personalized fees."
+#, python-brace-format
+msgid "Updated {count} personalized fees."
 msgstr ""
 
 msgid "Rate-limit reached."
@@ -6440,12 +6439,12 @@ msgstr ""
 msgid "Message unavailable."
 msgstr ""
 
-#, python-format
-msgid "%(count)s messages moderated."
+#, python-brace-format
+msgid "{count} messages moderated."
 msgstr ""
 
-#, python-format
-msgid "%(count)s messages not moderated."
+#, python-brace-format
+msgid "{count} messages not moderated."
 msgstr ""
 
 msgid "Invalid moderation action."
@@ -6535,18 +6534,18 @@ msgstr ""
 msgid "Attachment Hash"
 msgstr ""
 
-#, python-format
-msgid "%(length)s characters"
+msgid "Description"
 msgstr ""
 
-msgid "Description"
+#, python-brace-format
+msgid "{length} characters"
 msgstr ""
 
 msgid "Log"
 msgstr ""
 
-#, python-format
-msgid "for %(involved)s"
+#, python-brace-format
+msgid "for {involved}"
 msgstr ""
 
 msgid "at"
@@ -6609,12 +6608,12 @@ msgstr ""
 msgid "Orga"
 msgstr ""
 
-#, python-format
-msgid "Participant list %(title)s"
+#, python-brace-format
+msgid "Participant list {title}"
 msgstr ""
 
-#, python-format
-msgid "Page %(curr_page)s of %(total_pages)s"
+#, python-brace-format
+msgid "Page {curr_page} of {total_pages}"
 msgstr ""
 
 msgid "Given Name"
@@ -6626,8 +6625,8 @@ msgstr ""
 msgid "Postal Code, City"
 msgstr ""
 
-#, python-format
-msgid "Add File (%(title)s)"
+#, python-brace-format
+msgid "Add File ({title})"
 msgstr ""
 
 msgid "Add File"
@@ -6654,8 +6653,8 @@ msgstr ""
 msgid "Upload"
 msgstr ""
 
-#, python-format
-msgid "Edit Version %s"
+#, python-brace-format
+msgid "Edit Version {}"
 msgstr ""
 
 msgid "Add Version"
@@ -6678,8 +6677,8 @@ msgstr ""
 msgid "Are you sure?"
 msgstr ""
 
-#, python-format
-msgid "Attachments (%(title)s)"
+#, python-brace-format
+msgid "Attachments ({title})"
 msgstr ""
 
 msgid "No attachments have been uploaded yet."
@@ -6703,36 +6702,36 @@ msgstr ""
 msgid "Quorum"
 msgstr ""
 
-#, python-format
-msgid "From %(begin)s until %(end)s."
+#, python-brace-format
+msgid "From {begin} until {end}."
 msgstr ""
 
-#, python-format
-msgid "Extension until %(extension)s if %(quorum)s votes are not reached."
+#, python-brace-format
+msgid "Extension until {extension} if {quorum} votes are not reached."
 msgstr ""
 
-#, python-format
-msgid "Extended until %(extension)s because %(quorum)s votes were not reached."
+#, python-brace-format
+msgid "Extended until {extension} because {quorum} votes were not reached."
 msgstr ""
 
-#, python-format
-msgid "No extension neccessary, because %(quorum)s votes were reached."
+#, python-brace-format
+msgid "No extension neccessary, because {quorum} votes were reached."
 msgstr ""
 
-#, python-format
-msgid "Classical voting with %(votes)s vote and \"Against all\" option."
+#, python-brace-format
+msgid "Classical voting with {votes} vote and \"Against all\" option."
 msgstr ""
 
-#, python-format
-msgid "Classical voting with %(votes)s vote."
+#, python-brace-format
+msgid "Classical voting with {votes} vote."
 msgstr ""
 
-#, python-format
-msgid "Classical voting with %(votes)s votes and \"Against all\" option."
+#, python-brace-format
+msgid "Classical voting with {votes} votes and \"Against all\" option."
 msgstr ""
 
-#, python-format
-msgid "Classical voting with %(votes)s votes."
+#, python-brace-format
+msgid "Classical voting with {votes} votes."
 msgstr ""
 
 msgid "Preferential voting with bar option."
@@ -6786,12 +6785,12 @@ msgstr ""
 msgid "Voted"
 msgstr ""
 
-#, python-format
-msgid "%(count)s attendees had given their vote for this ballot."
+#, python-brace-format
+msgid "{count} attendees had given their vote for this ballot."
 msgstr ""
 
-#, python-format
-msgid "Until now, %(count)s attendees had given their vote for this ballot."
+#, python-brace-format
+msgid "Until now, {count} attendees had given their vote for this ballot."
 msgstr ""
 
 msgid "Files"
@@ -6821,8 +6820,8 @@ msgstr ""
 msgid "Rejection limit."
 msgstr ""
 
-#, python-format
-msgid "%(abstentions)s voters had abstained."
+#, python-brace-format
+msgid "{abstentions} voters had abstained."
 msgstr ""
 
 msgid "Help for tallying"
@@ -6874,29 +6873,29 @@ msgid ""
 "a>"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "This vote is a preferential vote. You can arrange the options in the field "
 "above according to your personal preference. The preferences of all "
-"participants will be evaluated using the %(link)s, to determine the option "
+"participants will be evaluated using the {link}, to determine the option "
 "with the most votes."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "To enter your preferencelist, use the shortnames given in the list of "
-"options and the %(gt)s and %(eq)s characters. Use the greater-than character "
-"%(gt)s to give the options left of the character higher preference than "
-"those on the right. Use the equals character to give two options the same "
+"options and the {gt} and {eq} characters. Use the greater-than character "
+"{gt} to give the options left of the character higher preference than those "
+"on the right. Use the equals character to give two options the same "
 "preference. You need to have all options in your preferencelist."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Additionally you need to use the rejection bar %(abm)s in your "
-"preferencelist. Use it in your preferencelist like you would use an option. "
-"Put all options you deem suitable higher than %(abm)s and all options you "
-"reject lower, i. e. to the right of %(abm)s."
+"Additionally you need to use the rejection bar {abm} in your preferencelist. "
+"Use it in your preferencelist like you would use an option. Put all options "
+"you deem suitable higher than {abm} and all options you reject lower, i. e. "
+"to the right of {abm}."
 msgstr ""
 
 msgid "Examples"
@@ -6956,12 +6955,12 @@ msgstr ""
 msgid "TAB"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "There are three ways of placing options: Drag’n’Drop them into a different "
 "box or click on an option and then on a box. Or you can select an option "
-"with %(tab)s, confirm it with %(enter)s or %(space)s, then select a box with "
-"%(tab)s and confirm the selection with %(enter)s or %(space)s."
+"with {tab}, confirm it with {enter} or {space}, then select a box with {tab} "
+"and confirm the selection with {enter} or {space}."
 msgstr ""
 
 msgid "ENTER"
@@ -7057,8 +7056,8 @@ msgstr ""
 msgid "Comment"
 msgstr ""
 
-#, python-format
-msgid "Edit %(ballot)s"
+#, python-brace-format
+msgid "Edit {ballot}"
 msgstr ""
 
 msgid "Create Ballot"
@@ -7105,8 +7104,8 @@ msgid ""
 "Assembly-Participants."
 msgstr ""
 
-#, python-format
-msgid "Ballots (%(title)s)"
+#, python-brace-format
+msgid "Ballots ({title})"
 msgstr ""
 
 msgid "Reschedule Ballots"
@@ -7171,8 +7170,8 @@ msgid ""
 "like."
 msgstr ""
 
-#, python-format
-msgid "Result (%(title)s)"
+#, python-brace-format
+msgid "Result ({title})"
 msgstr ""
 
 msgid ""
@@ -7191,12 +7190,12 @@ msgid ""
 "preference list of all participants:"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"The greater-than character %(gt)s means that the option, represented by "
-"their shortname, on the left has higher overall preference than the one on "
-"the right. The equals character %(eq)s means that two or more options have "
-"the same overall preference across all participants."
+"The greater-than character {gt} means that the option, represented by their "
+"shortname, on the left has higher overall preference than the one on the "
+"right. The equals character {eq} means that two or more options have the "
+"same overall preference across all participants."
 msgstr ""
 
 msgid "Verify the result"
@@ -7211,28 +7210,27 @@ msgstr ""
 msgid "<code>Result Verification</code>"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"With our provided %(name)s Script, you can check that the result displayed "
-"in the DB is actually correct. To obtain the result from the votes, we apply "
-"the %(method)s internally."
+"With our provided {name} Script, you can check that the result displayed in "
+"the DB is actually correct. To obtain the result from the votes, we apply "
+"the {method} internally."
 msgstr ""
 
 msgid "<code>Own Vote Verification</code>"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"With the %(name)s Script, you can verify the correct count of your vote. "
+"With the {name} Script, you can verify the correct count of your vote. "
 "Additionally, you need the personal secret you received per mail when "
 "registering for this assembly."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Voters of this ballot can verify their vote using the %(name)s Script and "
-"the personal secret they received per mail when registering for this "
-"assembly."
+"Voters of this ballot can verify their vote using the {name} Script and the "
+"personal secret they received per mail when registering for this assembly."
 msgstr ""
 
 msgid "Download Results"
@@ -7247,28 +7245,28 @@ msgstr ""
 msgid "Result file hash"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "After a ballot has been tallied, the generated result file and its hash will "
-"be sent to %(presider)s and %(tally)s. To the latter mailinglist, everyone "
-"can %(subscribe)s."
+"be sent to {presider} and {tally}. To the latter mailinglist, everyone can "
+"{subscribe}."
 msgstr ""
 
 msgid "subscribe"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "After a ballot has been tallied, the generated result file and its hash will "
-"be sent to %(tally)s. To this mailinglist, everyone can %(subscribe)s."
+"be sent to {tally}. To this mailinglist, everyone can {subscribe}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "To ensure that the result file has not been modified on the CdE server, we "
 "show the hash of the stored result file here, so you can compare those two. "
 "Of course, you can also download the result file and calculate the "
-"%(algorithm)s hash by yourself."
+"{algorithm} hash by yourself."
 msgstr ""
 
 msgid "Cross Table of Preferences"
@@ -7294,9 +7292,6 @@ msgid "Count"
 msgstr ""
 
 msgid "Your Vote"
-msgstr ""
-
-msgid "You are not participating in this assembly."
 msgstr ""
 
 msgid "You did not vote."
@@ -7363,8 +7358,8 @@ msgstr ""
 msgid "Auditor"
 msgstr ""
 
-#, python-format
-msgid "Edit %(title)s"
+#, python-brace-format
+msgid "Edit {title}"
 msgstr ""
 
 msgid "Create Assembly"
@@ -7407,11 +7402,11 @@ msgstr ""
 msgid "Create User"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Here you can find the CdE’s general assemblies. More %(general_info)s about "
+"Here you can find the CdE’s general assemblies. More {general_info} about "
 "CdE assemblies are provided on the CdE website. Hints how to participate in "
-"an assembly are provided on the “%(howtomgv)s” page of the CdE website."
+"an assembly are provided on the “{howtomgv}” page of the CdE website."
 msgstr ""
 
 msgid "general information"
@@ -7426,8 +7421,8 @@ msgstr ""
 msgid "(already attending)"
 msgstr ""
 
-#, python-format
-msgid "(registration possible until %(date)s)"
+#, python-brace-format
+msgid "(registration possible until {date})"
 msgstr ""
 
 msgid "(registration no longer possible)"
@@ -7436,15 +7431,15 @@ msgstr ""
 msgid "Presided Assemblies"
 msgstr ""
 
-#, python-format
-msgid "%(count)s participants"
+#, python-brace-format
+msgid "{count} participants"
 msgstr ""
 
 msgid "Inactive Assemblies"
 msgstr ""
 
-#, python-format
-msgid "Participantlist (%(title)s)"
+#, python-brace-format
+msgid "Participantlist ({title})"
 msgstr ""
 
 msgid "Participantlist"
@@ -7468,8 +7463,8 @@ msgstr ""
 msgid "CdEDB-ID, Name or E-Mail"
 msgstr ""
 
-#, python-format
-msgid "%(count)s participants total."
+#, python-brace-format
+msgid "{count} participants total."
 msgstr ""
 
 msgid "Download"
@@ -7556,19 +7551,19 @@ msgstr ""
 msgid "This search will only show pure assembly users."
 msgstr ""
 
-#, python-format
-msgid "%(title)s: Log"
+#, python-brace-format
+msgid "{title}: Log"
 msgstr ""
 
 msgid "Assembly Log"
 msgstr ""
 
-#, python-format
-msgid "(Version %(version_nr)s)"
+#, python-brace-format
+msgid "(Version {version_nr})"
 msgstr ""
 
-#, python-format
-msgid "(Version %(version)s)"
+#, python-brace-format
+msgid "(Version {version})"
 msgstr ""
 
 msgid "Change Version"
@@ -7580,27 +7575,27 @@ msgstr ""
 msgid "The attachment will be permanently deleted."
 msgstr ""
 
-#, python-format
-msgid "Delete Version %(version)s"
+#, python-brace-format
+msgid "Delete Version {version}"
 msgstr ""
 
 msgid "The version of the attachment will be permanently deleted."
 msgstr ""
 
-#, python-format
-msgid "Version %(version_nr)s was deleted."
+#, python-brace-format
+msgid "Version {version_nr} was deleted."
 msgstr ""
 
-#, python-format
-msgid "uploaded %(ctime)s"
+#, python-brace-format
+msgid "uploaded {ctime}"
 msgstr ""
 
-#, python-format
-msgid "deleted %(dtime)s"
+#, python-brace-format
+msgid "deleted {dtime}"
 msgstr ""
 
-#, python-format
-msgid "(Version %(version)s, definitive)"
+#, python-brace-format
+msgid "(Version {version}, definitive)"
 msgstr ""
 
 msgid "Details"
@@ -7648,11 +7643,11 @@ msgstr ""
 msgid "You are here:"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The following email addresses are marked as defect, so you will no longer "
 "receive any emails for them. To remedy this, please contact the "
-"%(management_mail)s."
+"{management_mail}."
 msgstr ""
 
 msgid "administrators"
@@ -7778,8 +7773,8 @@ msgstr ""
 msgid "Validation results"
 msgstr ""
 
-#, python-format
-msgid "Line %(lineno)s"
+#, python-brace-format
+msgid "Line {lineno}"
 msgstr ""
 
 msgid "born"
@@ -7794,8 +7789,8 @@ msgstr ""
 msgid "Action"
 msgstr ""
 
-#, python-format
-msgid "Operation for line %s"
+#, python-brace-format
+msgid "Operation for line {}"
 msgstr ""
 
 msgid "Instructor"
@@ -7821,8 +7816,8 @@ msgstr ""
 msgid "You have decided to be visible in this index."
 msgstr ""
 
-#, python-format
-msgid "If you would like to revoke this consent, please contact %(link)s."
+#, python-brace-format
+msgid "If you would like to revoke this consent, please contact {link}."
 msgstr ""
 
 msgid "You have decided you do not want to be visible in this index."
@@ -7891,10 +7886,10 @@ msgstr ""
 msgid "FAQ"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Here you can find the CdE’s internal member area. If you have further "
-"questions, please consult the %(faq)s at the CdE website."
+"questions, please consult the {faq} at the CdE website."
 msgstr ""
 
 msgid "CdE-Member Quick-Search"
@@ -7906,8 +7901,8 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#, python-format
-msgid "To use the Member Search, You need to agree to the %(pri_pol)s."
+#, python-brace-format
+msgid "To use the Member Search, You need to agree to the {pri_pol}."
 msgstr ""
 
 msgid ""
@@ -7921,11 +7916,11 @@ msgstr ""
 msgid "More Information"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"With the Lastschriftinitiative you can support the CdE and the “%(idea)s” "
+"With the Lastschriftinitiative you can support the CdE and the “{idea}” "
 "financially, via Direct Debit of the annual membership fee and a donation. "
-"%(link)s"
+"{link}"
 msgstr ""
 
 msgid "Idee SchülerAkademie"
@@ -7934,22 +7929,22 @@ msgstr ""
 msgid "You are already a part of the Lastschriftinitiative."
 msgstr ""
 
-#, python-format
-msgid "View Your %(link)s."
+#, python-brace-format
+msgid "View Your {link}."
 msgstr ""
 
 msgid "existing Direct Debit Authorization"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"You want to support the CdE and the “%(idea)s“ financially? Then give your "
+"You want to support the CdE and the “{idea}“ financially? Then give your "
 "authorization for the CdE to withdraw the annual membership fee and a "
 "donation via Direct Debit!"
 msgstr ""
 
-#, python-format
-msgid "Get %(link_more_info)s or go directly to the %(link_form)s."
+#, python-brace-format
+msgid "Get {link_more_info} or go directly to the {link_form}."
 msgstr ""
 
 msgid "Authorization Form"
@@ -7963,19 +7958,19 @@ msgid ""
 "expire."
 msgstr ""
 
-#, python-format
-msgid "Regardless, your current balance is %(amount)s."
+#, python-brace-format
+msgid "Regardless, your current balance is {amount}."
 msgstr ""
 
-#, python-format
-msgid "Your current Balance is %(amount)s."
+#, python-brace-format
+msgid "Your current Balance is {amount}."
 msgstr ""
 
 msgid "Your Membership will end in a few days."
 msgstr ""
 
-#, python-format
-msgid "This will presumably last until %(date)s."
+#, python-brace-format
+msgid "This will presumably last until {date}."
 msgstr ""
 
 msgid ""
@@ -7987,10 +7982,10 @@ msgid ""
 "To replenish your Account Balance, transfer money to the following Account."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Current membership fee is %(amount)s per year. You can pay for multiple "
-"years in advance."
+"Current membership fee is {amount} per year. You can pay for multiple years "
+"in advance."
 msgstr ""
 
 msgid "Account holder"
@@ -8016,25 +8011,25 @@ msgstr ""
 msgid "Lastschriftinitiative – What’s that?"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "If you give the authorization, the CdE will withdraw the annual membership "
-"fee (currently %(annual_fee)s) and an additional donation via Direct Debit."
+"fee (currently {annual_fee}) and an additional donation via Direct Debit."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"The minimal donation is currently %(min_donation)s, but typical members of "
-"the Lastschriftinitiative donate %(typical_donation)s. The CdE will make "
-"sure that about 40 to 50 percent of the donation is given to %(dsa)s or "
-"otherwise used to support the “%(idea)s”."
+"The minimal donation is currently {min_donation}, but typical members of the "
+"Lastschriftinitiative donate {typical_donation}. The CdE will make sure that "
+"about 40 to 50 percent of the donation is given to {dsa} or otherwise used "
+"to support the “{idea}”."
 msgstr ""
 
 msgid "Deutsche SchülerAkademie"
 msgstr ""
 
-#, python-format
-msgid "You can find more information about %(donations)s at the CdE website."
+#, python-brace-format
+msgid "You can find more information about {donations} at the CdE website."
 msgstr ""
 
 msgid "donations"
@@ -8054,27 +8049,27 @@ msgstr ""
 msgid "Supporting the SchülerAkademie"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"The %(initiative)s implements a decision of the General Assembly 2008 to "
-"support the “%(idea)s“ financially. To this end, the CdE may give a portion "
-"of the donations received this way to %(bub)s or use them to support "
+"The {initiative} implements a decision of the General Assembly 2008 to "
+"support the “{idea}“ financially. To this end, the CdE may give a portion of "
+"the donations received this way to {bub} or use them to support "
 "SchülerAkademien in some other way."
 msgstr ""
 
 msgid "Bildung & Begabung gem. GmbH"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "To participate, please fill out the form linked below and send it by e-mail "
-"to %(management_email)s or by mail."
+"to {management_email} or by mail."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The Lastschriftinitiative is available for (former) members. For more "
-"information about membership refer to the %(faq)s at the CdE Website."
+"information about membership refer to the {faq} at the CdE Website."
 msgstr ""
 
 msgid "Please log in to fill out the authorization form."
@@ -8144,8 +8139,8 @@ msgid ""
 "import it into the online banking software."
 msgstr ""
 
-#, python-format
-msgid "Transactions which are initialised today will be booked at %(date)s."
+#, python-brace-format
+msgid "Transactions which are initialised today will be booked at {date}."
 msgstr ""
 
 msgid "Profile"
@@ -8205,8 +8200,8 @@ msgstr ""
 msgid "All selected"
 msgstr ""
 
-#, python-format
-msgid "(Selected: %(num)s, Total: %(total)s)"
+#, python-brace-format
+msgid "(Selected: {num}, Total: {total})"
 msgstr ""
 
 msgid "SEPA-PAIN"
@@ -8230,12 +8225,12 @@ msgstr ""
 msgid "All active Authorizations"
 msgstr ""
 
-#, python-format
-msgid "The total amount of donations is %(money)s."
+#, python-brace-format
+msgid "The total amount of donations is {money}."
 msgstr ""
 
-#, python-format
-msgid "Including the annual membership fees, this sums up to %(money)s."
+#, python-brace-format
+msgid "Including the annual membership fees, this sums up to {money}."
 msgstr ""
 
 msgid "All inactive Authorizations"
@@ -8268,10 +8263,10 @@ msgstr ""
 msgid "Active Direct Debit Authorization"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Please send changes in bank account or revocation of the direct debit "
-"authorization to the %(management)s."
+"authorization to the {management}."
 msgstr ""
 
 msgid "member management team"
@@ -8317,10 +8312,9 @@ msgstr ""
 msgid "Personal Information"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"This data is taken from your personal profile. To change it, use this "
-"%(link)s."
+"This data is taken from your personal profile. To change it, use this {link}."
 msgstr ""
 
 msgid "form to edit your profile"
@@ -8352,14 +8346,14 @@ msgstr ""
 msgid "Go to Search."
 msgstr ""
 
-#, python-format
-msgid "%(count)s Member found"
-msgid_plural "%(count)s Members found"
+#, python-brace-format
+msgid "{count} Member found"
+msgid_plural "{count} Members found"
 msgstr[0] ""
 msgstr[1] ""
 
-#, python-format
-msgid "Only the first %(cutoff)s results are displayed"
+#, python-brace-format
+msgid "Only the first {cutoff} results are displayed"
 msgstr ""
 
 msgid "No members found."
@@ -8374,10 +8368,10 @@ msgstr ""
 msgid "Radius"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "This search only finds searchable and active members. For all CdE users use "
-"the “%(link)s” page."
+"the “{link}” page."
 msgstr ""
 
 msgid "Properties of the search"
@@ -8436,16 +8430,16 @@ msgstr ""
 msgid "e.g."
 msgstr ""
 
-#, python-format
-msgid "%(amount)s for %(name)s for %(event)s"
+#, python-brace-format
+msgid "{amount} for {name} for {event}"
 msgstr ""
 
-#, python-format
-msgid "%(amount)s for %(name)s"
+#, python-brace-format
+msgid "{amount} for {name}"
 msgstr ""
 
-#, python-format
-msgid "%(amount)s for unknown user."
+#, python-brace-format
+msgid "{amount} for unknown user."
 msgstr ""
 
 msgid "Total"
@@ -8499,16 +8493,16 @@ msgstr ""
 msgid "Parse"
 msgstr ""
 
-#, python-format
-msgid "%(count)s Transactions with Errors"
+#, python-brace-format
+msgid "{count} Transactions with Errors"
 msgstr ""
 
-#, python-format
-msgid "%(count)s Transactions with Warnings"
+#, python-brace-format
+msgid "{count} Transactions with Warnings"
 msgstr ""
 
-#, python-format
-msgid "%(count)s Successful Transactions"
+#, python-brace-format
+msgid "{count} Successful Transactions"
 msgstr ""
 
 msgid "Go to first Error / Warning."
@@ -8531,8 +8525,8 @@ msgstr ""
 msgid "CdE-Semester"
 msgstr ""
 
-#, python-format
-msgid "We are currently in Semester %(number)s."
+#, python-brace-format
+msgid "We are currently in Semester {number}."
 msgstr ""
 
 msgid "Payment Requests will be sent."
@@ -8558,11 +8552,11 @@ msgstr ""
 msgid "Direct Debits"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The payment request is sent to all members. You may also include the "
 "semiannual address check in this mail. Make sure to initialize the "
-"%(lastschriften)s after this."
+"{lastschriften} after this."
 msgstr ""
 
 msgid ""
@@ -8570,20 +8564,20 @@ msgid ""
 "archived. Those are all users which were not active for the last two years."
 msgstr ""
 
-#, python-format
-msgid "Billing done up until %(state)s."
+#, python-brace-format
+msgid "Billing done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "%(count)s billing emails have been sent so far."
+#, python-brace-format
+msgid "{count} billing emails have been sent so far."
 msgstr ""
 
-#, python-format
-msgid "Archival mails done up until %(state)s."
+#, python-brace-format
+msgid "Archival mails done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "%(count)s archival emails have been sent so far."
+#, python-brace-format
+msgid "{count} archival emails have been sent so far."
 msgstr ""
 
 msgid "Only one Test-Mail"
@@ -8595,16 +8589,16 @@ msgstr ""
 msgid "Send Mails"
 msgstr ""
 
-#, python-format
-msgid "Done on the %(date)s."
+#, python-brace-format
+msgid "Done on the {date}."
 msgstr ""
 
-#, python-format
-msgid "%(count)s billing emails were sent."
+#, python-brace-format
+msgid "{count} billing emails were sent."
 msgstr ""
 
-#, python-format
-msgid "%(count)s archival emails were sent."
+#, python-brace-format
+msgid "{count} archival emails were sent."
 msgstr ""
 
 msgid "Remove inactive Members & Perform Automatic Archival"
@@ -8615,10 +8609,10 @@ msgid ""
 "membership leaves your balance untouched."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Eject all members whose balance is lower than the membership fee and who are "
-"not a trial member. Make sure to finalize all pending %(lastschriften)s "
+"not a trial member. Make sure to finalize all pending {lastschriften} "
 "beforehand."
 msgstr ""
 
@@ -8627,44 +8621,44 @@ msgid ""
 "and took no measurements against this."
 msgstr ""
 
-#, python-format
-msgid "Exmember Balance done up until %(state)s."
+#, python-brace-format
+msgid "Exmember Balance done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "A total of %(total)s exmember balance has been deducted so far."
+#, python-brace-format
+msgid "A total of {total} exmember balance has been deducted so far."
 msgstr ""
 
-#, python-format
-msgid "Ejection done up until %(state)s."
+#, python-brace-format
+msgid "Ejection done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "%(count)s memberships have been ended so far."
+#, python-brace-format
+msgid "{count} memberships have been ended so far."
 msgstr ""
 
-#, python-format
-msgid "Archival done up until %(state)s."
+#, python-brace-format
+msgid "Archival done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "%(count)s accounts have been archived so far."
+#, python-brace-format
+msgid "{count} accounts have been archived so far."
 msgstr ""
 
-#, python-format
-msgid "%(low_count)s members with insufficient balance."
+#, python-brace-format
+msgid "{low_count} members with insufficient balance."
 msgstr ""
 
-#, python-format
-msgid "%(low_last_count)s of these with a lastschrift."
+#, python-brace-format
+msgid "{low_last_count} of these with a lastschrift."
 msgstr ""
 
-#, python-format
-msgid "Additionally, we have %(trial_count)s trial members."
+#, python-brace-format
+msgid "Additionally, we have {trial_count} trial members."
 msgstr ""
 
-#, python-format
-msgid "And %(honorary_count)s honorary members."
+#, python-brace-format
+msgid "And {honorary_count} honorary members."
 msgstr ""
 
 msgid "Process Accounts"
@@ -8673,12 +8667,12 @@ msgstr ""
 msgid "To be done later."
 msgstr ""
 
-#, python-format
-msgid "%(count)s memberships were ended."
+#, python-brace-format
+msgid "{count} memberships were ended."
 msgstr ""
 
-#, python-format
-msgid "%(count)s accounts were archived."
+#, python-brace-format
+msgid "{count} accounts were archived."
 msgstr ""
 
 msgid "Update Balances"
@@ -8689,28 +8683,28 @@ msgid ""
 "membership instead and are normal members afterwards."
 msgstr ""
 
-#, python-format
-msgid "Member Balance done up until %(state)s."
+#, python-brace-format
+msgid "Member Balance done up until {state}."
 msgstr ""
 
-#, python-format
-msgid "A total of %(total)s member balance has been deducted so far."
+#, python-brace-format
+msgid "A total of {total} member balance has been deducted so far."
 msgstr ""
 
-#, python-format
-msgid "%(count)s trial memberships have been ended so far."
+#, python-brace-format
+msgid "{count} trial memberships have been ended so far."
 msgstr ""
 
-#, python-format
-msgid "%(total_count)s Members in total."
+#, python-brace-format
+msgid "{total_count} Members in total."
 msgstr ""
 
-#, python-format
-msgid "%(trial_count)s of these are trial members."
+#, python-brace-format
+msgid "{trial_count} of these are trial members."
 msgstr ""
 
-#, python-format
-msgid "%(honorary_count)s of these are honorary members."
+#, python-brace-format
+msgid "{honorary_count} of these are honorary members."
 msgstr ""
 
 msgid "Semester History"
@@ -8770,19 +8764,19 @@ msgstr ""
 msgid "exPuls-Semester"
 msgstr ""
 
-#, python-format
-msgid "The next exPuls will be number %(number)s."
+#, python-brace-format
+msgid "The next exPuls will be number {number}."
 msgstr ""
 
 msgid "Send Address-Checks"
 msgstr ""
 
-#, python-format
-msgid "Done on the %(date)s. %(count)s emails were sent."
+#, python-brace-format
+msgid "Done on the {date}. {count} emails were sent."
 msgstr ""
 
-#, python-format
-msgid "Done up until %(state)s. %(count)s emails have been sent so far."
+#, python-brace-format
+msgid "Done up until {state}. {count} emails have been sent so far."
 msgstr ""
 
 msgid "Mark as done"
@@ -8821,8 +8815,8 @@ msgstr ""
 msgid "Overall Balance (Members only)"
 msgstr ""
 
-#, python-format
-msgid "Edit Email Address for %(name)s"
+#, python-brace-format
+msgid "Edit Email Address for {name}"
 msgstr ""
 
 msgid "Edit Email Address"
@@ -8915,8 +8909,8 @@ msgstr ""
 msgid "Confirm new Password"
 msgstr ""
 
-#, python-format
-msgid "Change Privileges for %(name)s"
+#, python-brace-format
+msgid "Change Privileges for {name}"
 msgstr ""
 
 msgid "Change Privileges"
@@ -8925,8 +8919,8 @@ msgstr ""
 msgid "Privilege changes will have to be approved by another meta admin."
 msgstr ""
 
-#, python-format
-msgid "Edit %(name)s"
+#, python-brace-format
+msgid "Edit {name}"
 msgstr ""
 
 msgid "Edit Your Data"
@@ -8942,10 +8936,10 @@ msgid ""
 "For salutation, mailing, nametags and event notices. First name usually used."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "(If different from given names) For direct debits and donation receipts. "
-"Only visible to %(orgas_and_admins)s."
+"Only visible to {orgas_and_admins}."
 msgstr ""
 
 msgid "Orgas and Admins"
@@ -8965,9 +8959,8 @@ msgstr ""
 msgid "Suffixed academic degree or similar."
 msgstr ""
 
-#, python-format
-msgid ""
-"For lodgement assignment at events. Only visible to %(orgas_and_admins)s."
+#, python-brace-format
+msgid "For lodgement assignment at events. Only visible to {orgas_and_admins}."
 msgstr ""
 
 msgid "he/him, she/her, they/them, …"
@@ -8990,16 +8983,16 @@ msgid ""
 "authorization, in addition to the annual membership fee."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Your donation is outside of the minimal and maximal boundary values. Please "
-"contact %(mail)s if you want to change it."
+"contact {mail} if you want to change it."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The exPuls is published semi-anually printed and online. You can find "
-"further information about the online version at %(link)s."
+"further information about the online version at {link}."
 msgstr ""
 
 msgid "Visible to all Admins."
@@ -9043,12 +9036,12 @@ msgstr ""
 msgid "Send verification mail"
 msgstr ""
 
-#, python-format
-msgid "Case %s"
+#, python-brace-format
+msgid "Case {}"
 msgstr ""
 
-#, python-format
-msgid "Entry history (%(title)s)"
+#, python-brace-format
+msgid "Entry history ({title})"
 msgstr ""
 
 msgid "Entry History"
@@ -9060,16 +9053,16 @@ msgstr ""
 msgid "History"
 msgstr ""
 
-#, python-format
-msgid "%(count)s versions"
+#, python-brace-format
+msgid "{count} versions"
 msgstr ""
 
-#, python-format
-msgid "%(label)s at %(stamp)s"
+#, python-brace-format
+msgid "{label} at {stamp}"
 msgstr ""
 
-#, python-format
-msgid "%(label)s (deleted)"
+#, python-brace-format
+msgid "{label} (deleted)"
 msgstr ""
 
 msgid "Mark for purge"
@@ -9078,43 +9071,43 @@ msgstr ""
 msgid "Unmark for purge"
 msgstr ""
 
-#, python-format
-msgid "Version %s"
+#, python-brace-format
+msgid "Version {}"
 msgstr ""
 
 msgid "purged"
 msgstr ""
 
-#, python-format
-msgid "%(length)s characters."
+#, python-brace-format
+msgid "{length} characters."
 msgstr ""
 
-#, python-format
-msgid "Created at %(ctime)s by %(submitted_by)s."
+#, python-brace-format
+msgid "Created at {ctime} by {submitted_by}."
 msgstr ""
 
-#, python-format
-msgid "Deleted at %(dtime)s by %(deleted_by)s."
+#, python-brace-format
+msgid "Deleted at {dtime} by {deleted_by}."
 msgstr ""
 
-#, python-format
-msgid "Replaced at %(dtime)s by %(deleted_by)s."
+#, python-brace-format
+msgid "Replaced at {dtime} by {deleted_by}."
 msgstr ""
 
-#, python-format
-msgid "Marked for purge at %(ptime)s by %(purged_by)s."
+#, python-brace-format
+msgid "Marked for purge at {ptime} by {purged_by}."
 msgstr ""
 
-#, python-format
-msgid "(for %(involved)s)"
+#, python-brace-format
+msgid "(for {involved})"
 msgstr ""
 
-#, python-format
-msgid "; %(change_note)s"
+#, python-brace-format
+msgid "; {change_note}"
 msgstr ""
 
-#, python-format
-msgid "Edit Case %(id)s"
+#, python-brace-format
+msgid "Edit Case {id}"
 msgstr ""
 
 msgid "Create Case"
@@ -9227,8 +9220,8 @@ msgstr ""
 msgid "Replace"
 msgstr ""
 
-#, python-format
-msgid "Export Case %(id)s"
+#, python-brace-format
+msgid "Export Case {id}"
 msgstr ""
 
 msgid ""
@@ -9239,25 +9232,25 @@ msgstr ""
 msgid "Export"
 msgstr ""
 
-#, python-format
-msgid "(for %(concerned)s)"
+#, python-brace-format
+msgid "(for {concerned})"
 msgstr ""
 
-#, python-format
-msgid "%s previous versions."
+#, python-brace-format
+msgid "{num} previous versions."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Created at %(ctime)s by %(first_submitted_by)s; last changed at %(mtime)s by "
-"%(submitted_by)s."
+"Created at {ctime} by {first_submitted_by}; last changed at {mtime} by "
+"{submitted_by}."
 msgstr ""
 
 msgid "Companions_[[plural]]"
 msgstr "Companions"
 
-#, python-format
-msgid "%(count)s Cases found"
+#, python-brace-format
+msgid "{count} Cases found"
 msgstr ""
 
 msgid "No cases found."
@@ -9310,12 +9303,12 @@ msgstr ""
 msgid "ID of the new enforcer"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as enforcer"
+#, python-brace-format
+msgid "Remove {name} as enforcer"
 msgstr ""
 
-#, python-format
-msgid "Manage Companions for %(involved)s (%(title)s)"
+#, python-brace-format
+msgid "Manage Companions for {involved} ({title})"
 msgstr ""
 
 msgid "Manage Companions"
@@ -9324,27 +9317,27 @@ msgstr ""
 msgid "IDs of the new companions"
 msgstr ""
 
-#, python-format
-msgid "Withdraw %(name)s as companion"
+#, python-brace-format
+msgid "Withdraw {name} as companion"
 msgstr ""
 
-#, python-format
-msgid "Reinstate %(name)s as companion"
+#, python-brace-format
+msgid "Reinstate {name} as companion"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as companion"
+#, python-brace-format
+msgid "Remove {name} as companion"
 msgstr ""
 
-#, python-format
-msgid "from %(case)s"
+#, python-brace-format
+msgid "from {case}"
 msgstr ""
 
 msgid "Currently, there are no active measures."
 msgstr ""
 
-#, python-format
-msgid "Remove Entry (%(title)s)"
+#, python-brace-format
+msgid "Remove Entry ({title})"
 msgstr ""
 
 msgid "Remove Entry"
@@ -9358,8 +9351,8 @@ msgid ""
 "have been rescinded, revoke them instead."
 msgstr ""
 
-#, python-format
-msgid "Case %(id)s"
+#, python-brace-format
+msgid "Case {id}"
 msgstr ""
 
 msgid "View Log"
@@ -9416,8 +9409,8 @@ msgstr ""
 msgid "Intersecting involved"
 msgstr ""
 
-#, python-format
-msgid "%(name)s – Measures"
+#, python-brace-format
+msgid "{name} – Measures"
 msgstr ""
 
 msgid "Measures"
@@ -9457,9 +9450,9 @@ msgstr ""
 msgid "To"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Descriptions and Membership of these teams can be found on the %(website)s."
+"Descriptions and Membership of these teams can be found on the {website}."
 msgstr ""
 
 msgid "Website"
@@ -9506,8 +9499,8 @@ msgstr ""
 msgid "Create New Account"
 msgstr ""
 
-#, python-format
-msgid "Dearchive %(name)s"
+#, python-brace-format
+msgid "Dearchive {name}"
 msgstr ""
 
 msgid "Dearchive"
@@ -9541,11 +9534,11 @@ msgstr ""
 msgid "Reset Password"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Enter Your Password and click “Confirm” to change Your E-Mail-Address to "
-"<code>%(email)s</code>. Aftwerwards you need to user Your new email address "
-"to login."
+"Enter your password and click “Confirm” to change your email address to "
+"<code>{email}</code>. Aftwerwards you need to use your new email address to "
+"login."
 msgstr ""
 
 msgid "Add defect email address"
@@ -9585,23 +9578,23 @@ msgid ""
 "Account upgrade requested by existing user. Please check for eligibility."
 msgstr ""
 
-#, python-format
-msgid "There are currently no %(realm)s pending for approval."
+#, python-brace-format
+msgid "There are currently no {realm} pending for approval."
 msgstr ""
 
 msgid "Recently Concluded Account Requests"
 msgstr ""
 
-#, python-format
-msgid "Edit Upgrade Request (%(name)s)"
+#, python-brace-format
+msgid "Edit Upgrade Request ({name})"
 msgstr ""
 
-#, python-format
-msgid "Edit Account Request (%(name)s)"
+#, python-brace-format
+msgid "Edit Account Request ({name})"
 msgstr ""
 
 msgid "Edit Account Request"
-msgstr "Accountanfrage bearbeiten"
+msgstr ""
 
 msgid "Edit Upgrade Request"
 msgstr ""
@@ -9628,8 +9621,8 @@ msgid ""
 "Your Account has been created."
 msgstr ""
 
-#, python-format
-msgid "Rationale (max. %s Characters)"
+#, python-brace-format
+msgid "Rationale (max. {} Characters)"
 msgstr ""
 
 msgid ""
@@ -9683,16 +9676,16 @@ msgid ""
 "Select one of your past events which entitles you to become a CdE member."
 msgstr ""
 
-#, python-format
-msgid "Upgrade Request of %(name)s"
+#, python-brace-format
+msgid "Upgrade Request of {name}"
 msgstr ""
 
-#, python-format
-msgid "Account Request of %(name)s"
+#, python-brace-format
+msgid "Account Request of {name}"
 msgstr ""
 
-#, python-format
-msgid "You need to %(promote)s this account to %(realm)s realm before merging."
+#, python-brace-format
+msgid "You need to {promote} this account to {realm} realm before merging."
 msgstr ""
 
 msgid "promote"
@@ -9730,11 +9723,10 @@ msgid ""
 "consider updating one of these instead of creating a new account?"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"When updating an existing account, the CdEDB will only send an "
-"%(update_mail)s to the user. You can choose to send the full "
-"%(welcome_mail)s instead:"
+"When updating an existing account, the CdEDB will only send an {update_mail} "
+"to the user. You can choose to send the full {welcome_mail} instead:"
 msgstr ""
 
 msgid "notification email"
@@ -9746,8 +9738,8 @@ msgstr ""
 msgid "Send Welcome Mail again"
 msgstr ""
 
-#, python-format
-msgid "The CdEDB will automatically send a %(welcome_mail)s to the new user."
+#, python-brace-format
+msgid "The CdEDB will automatically send a {welcome_mail} to the new user."
 msgstr ""
 
 msgid "Approve"
@@ -9771,9 +9763,9 @@ msgstr ""
 msgid "Account Management"
 msgstr ""
 
-#, python-format
-msgid "There is currently %(count)s %(link)s to review."
-msgid_plural "There are currently %(count)s %(link)s to review."
+#, python-brace-format
+msgid "There is currently {count} {link} to review."
+msgid_plural "There are currently {count} {link} to review."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -9795,31 +9787,31 @@ msgstr[1] ""
 msgid "Orga-Events"
 msgstr ""
 
-#, python-format
-msgid "%(count)s Registrations"
+#, python-brace-format
+msgid "{count} Registrations"
 msgstr ""
 
 msgid "(Registration open)"
 msgstr ""
 
-#, python-format
-msgid "(Registration until %(date)s, late registration open.)"
+#, python-brace-format
+msgid "(Registration until {date}, late registration open.)"
 msgstr ""
 
-#, python-format
-msgid "(Registration until %(date)s)"
+#, python-brace-format
+msgid "(Registration until {date})"
 msgstr ""
 
-#, python-format
-msgid "(Registration until %(date)s, late registration until %(date2)s.)"
+#, python-brace-format
+msgid "(Registration until {date}, late registration until {date2}.)"
 msgstr ""
 
-#, python-format
-msgid "(Late registration until %(date)s)"
+#, python-brace-format
+msgid "(Late registration until {date})"
 msgstr ""
 
-#, python-format
-msgid "(Registration starts %(date)s)"
+#, python-brace-format
+msgid "(Registration starts {date})"
 msgstr ""
 
 msgid "(Registration not yet approved)"
@@ -9834,23 +9826,23 @@ msgstr ""
 msgid "Mailman mailinglist unreachable."
 msgstr ""
 
-#, python-format
-msgid "%(count)s email awaiting moderation"
-msgid_plural "%(count)s emails awaiting moderation"
+#, python-brace-format
+msgid "{count} email awaiting moderation"
+msgid_plural "{count} emails awaiting moderation"
 msgstr[0] ""
 msgstr[1] ""
 
-#, python-format
-msgid "%(count)s Subscription Request"
-msgid_plural "%(count)s Subscription Requests"
+#, python-brace-format
+msgid "{count} Subscription Request"
+msgid_plural "{count} Subscription Requests"
 msgstr[0] ""
 msgstr[1] ""
 
 msgid "Current Events"
 msgstr ""
 
-#, python-format
-msgid "already %(registered)s"
+#, python-brace-format
+msgid "already {registered}"
 msgstr ""
 
 msgid "registered"
@@ -9862,19 +9854,19 @@ msgstr ""
 msgid "Questionnaire"
 msgstr ""
 
-#, python-format
-msgid "formerly %(registered)s"
+#, python-brace-format
+msgid "formerly {registered}"
 msgstr ""
 
 msgid "Register"
 msgstr ""
 
-#, python-format
-msgid "(Until %(date)s)"
+#, python-brace-format
+msgid "(Until {date})"
 msgstr ""
 
-#, python-format
-msgid "(Late Registrations until %(date)s)"
+#, python-brace-format
+msgid "(Late Registrations until {date})"
 msgstr ""
 
 msgid "(Only late Registrations possible)"
@@ -9886,12 +9878,12 @@ msgstr ""
 msgid "(Already attending)"
 msgstr ""
 
-#, python-format
-msgid "(Registration possible until %(date)s)"
+#, python-brace-format
+msgid "(Registration possible until {date})"
 msgstr ""
 
-#, python-format
-msgid "Inspect Changes for %(name)s"
+#, python-brace-format
+msgid "Inspect Changes for {name}"
 msgstr ""
 
 msgid "Inspect Changes"
@@ -9930,12 +9922,12 @@ msgstr ""
 msgid "Edit Changes"
 msgstr ""
 
-#, python-format
-msgid "Pending Profilechanges [%(count)s]"
+#, python-brace-format
+msgid "Pending Profilechanges [{count}]"
 msgstr ""
 
-#, python-format
-msgid "Pending Privilege Changes [%(count)s]"
+#, python-brace-format
+msgid "Pending Privilege Changes [{count}]"
 msgstr ""
 
 msgid ""
@@ -9948,8 +9940,8 @@ msgid ""
 "log in."
 msgstr ""
 
-#, python-format
-msgid "Modify Balance for %(name)s"
+#, python-brace-format
+msgid "Modify Balance for {name}"
 msgstr ""
 
 msgid "Modify Balance"
@@ -9963,8 +9955,8 @@ msgstr ""
 msgid "New Balance"
 msgstr ""
 
-#, python-format
-msgid "Modify Memberhip for %(name)s"
+#, python-brace-format
+msgid "Modify Memberhip for {name}"
 msgstr ""
 
 msgid "Modify Membership"
@@ -10023,8 +10015,8 @@ msgstr ""
 msgid "Grant Honorary Membership (and Membership)"
 msgstr ""
 
-#, python-format
-msgid "Change Realms for %(name)s"
+#, python-brace-format
+msgid "Change Realms for {name}"
 msgstr ""
 
 msgid "Add Realm"
@@ -10048,10 +10040,10 @@ msgstr ""
 msgid "Additional Data"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"The CdEDB will automatically send a %(welcome_mail)s to the user. If the "
-"user receives no trial membership, this also includes payment instructions."
+"The CdEDB will automatically send a {welcome_mail} to the user. If the user "
+"receives no trial membership, this also includes payment instructions."
 msgstr ""
 
 msgid ""
@@ -10070,8 +10062,8 @@ msgstr ""
 msgid "Request Reset Link"
 msgstr ""
 
-#, python-format
-msgid "Set Profile Picture for %(name)s"
+#, python-brace-format
+msgid "Set Profile Picture for {name}"
 msgstr ""
 
 msgid "Set Profile Picture"
@@ -10107,12 +10099,12 @@ msgstr ""
 msgid "Go Back"
 msgstr ""
 
-#, python-format
-msgid "Change History of %(name)s"
+#, python-brace-format
+msgid "Change History of {name}"
 msgstr ""
 
-#, python-format
-msgid "Inconsistent Changelog. Contact %(mailto)s immediately."
+#, python-brace-format
+msgid "Inconsistent Changelog. Contact {mailto} immediately."
 msgstr ""
 
 msgid "The user is archived."
@@ -10194,12 +10186,12 @@ msgstr ""
 msgid "Automated change"
 msgstr ""
 
-#, python-format
-msgid "Privilege Change for %(name)s"
+#, python-brace-format
+msgid "Privilege Change for {name}"
 msgstr ""
 
-#, python-format
-msgid "%(link)s will gain/lose the following admin privileges:"
+#, python-brace-format
+msgid "{link} will gain/lose the following admin privileges:"
 msgstr ""
 
 msgid "to grant"
@@ -10208,8 +10200,8 @@ msgstr ""
 msgid "to revoke"
 msgstr ""
 
-#, python-format
-msgid "This change was initiated by %(submitter)s on %(ctime)s."
+#, python-brace-format
+msgid "This change was initiated by {submitter} on {ctime}."
 msgstr ""
 
 msgid "Confirm Privilege Change"
@@ -10218,16 +10210,16 @@ msgstr ""
 msgid "Reject Privilege Change"
 msgstr ""
 
-#, python-format
-msgid "This change was approved by %(reviewer)s on %(ftime)s."
+#, python-brace-format
+msgid "This change was approved by {reviewer} on {ftime}."
 msgstr ""
 
-#, python-format
-msgid "This change was cancelled by %(reviewer)s on %(ftime)s."
+#, python-brace-format
+msgid "This change was cancelled by {reviewer} on {ftime}."
 msgstr ""
 
-#, python-format
-msgid "This change was denied by %(reviewer)s on %(ftime)s."
+#, python-brace-format
+msgid "This change was denied by {reviewer} on {ftime}."
 msgstr ""
 
 msgid "Moderator Controls"
@@ -10245,8 +10237,8 @@ msgstr ""
 msgid "Edit (as Admin)"
 msgstr ""
 
-#, python-format
-msgid "Log out from all (%(count)s) devices"
+#, python-brace-format
+msgid "Log out from all ({count}) devices"
 msgstr ""
 
 msgid "Logout Everywhere"
@@ -10329,8 +10321,8 @@ msgstr ""
 msgid "New Direct Debit Authorization …"
 msgstr ""
 
-#, python-format
-msgid "You may issue a new %(direct_debit_link)s instead."
+#, python-brace-format
+msgid "You may issue a new {direct_debit_link} instead."
 msgstr ""
 
 msgid "Manage"
@@ -10360,9 +10352,9 @@ msgid ""
 "Password” form on the login page."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Sends the %(welcome_mail)s again. Use this when there were problems with e-"
+"Sends the {welcome_mail} again. Use this when there were problems with e-"
 "mail delivery."
 msgstr ""
 
@@ -10431,8 +10423,8 @@ msgid ""
 "be lost as well. It will no longer be possible to restore the Account."
 msgstr ""
 
-#, python-format
-msgid "%(name)s – Assembly Data"
+#, python-brace-format
+msgid "{name} – Assembly Data"
 msgstr ""
 
 msgid "Assembly Data"
@@ -10441,8 +10433,8 @@ msgstr ""
 msgid "Attended Assemblies"
 msgstr ""
 
-#, python-format
-msgid "%(name)s – Event Data"
+#, python-brace-format
+msgid "{name} – Event Data"
 msgstr ""
 
 msgid "Event Data"
@@ -10471,8 +10463,8 @@ msgstr ""
 msgid "This user has no registrations."
 msgstr ""
 
-#, python-format
-msgid "%(name)s – Mailinglist Data"
+#, python-brace-format
+msgid "{name} – Mailinglist Data"
 msgstr ""
 
 msgid "Mailinglist Data"
@@ -10593,7 +10585,7 @@ msgid ""
 msgstr ""
 
 msgid "Auditors"
-msgstr "Auditors"
+msgstr ""
 
 msgid ""
 "Auditors may view all logs, in particular those related to finance "
@@ -10624,25 +10616,25 @@ msgstr ""
 msgid "An unknown error occurred."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"If you think this is an error, please contact the %(team)s at %(mail)s with "
-"the error message displayed above, the current time (%(time)s) and a "
-"detailed description of your actions: What were you about to do? Which links "
-"and buttons did you click to get here? Have you changed any settings before "
-"the error occurred?"
+"If you think this is an error, please contact the {team} at {mail} with the "
+"error message displayed above, the current time ({time}) and a detailed "
+"description of your actions: What were you about to do? Which links and "
+"buttons did you click to get here? Have you changed any settings before the "
+"error occurred?"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "If you reached this page via an internal link of the CdE-Datenbank, please "
-"contact the %(team)s at %(mail)s and describe how you got here."
+"contact the {team} at {mail} and describe how you got here."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Use the navigation buttons of your browser to get back to the previous page "
-"or go to the %(frontpage_link)s of the CdE-Datenbank."
+"or go to the {frontpage_link} of the CdE-Datenbank."
 msgstr ""
 
 msgid "frontpage"
@@ -10651,13 +10643,13 @@ msgstr ""
 msgid "First try reloading this page."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "If the error persists, you probably found a bug, hidden in our code. Please "
-"contact the %(team)s at %(mail)s with the error message displayed above, the "
-"current time (%(time)s) and a detailed description of your actions: What "
-"were you about to do? Which links and buttons did you click to get here? "
-"Have you changed any settings before the error occurred?"
+"contact the {team} at {mail} with the error message displayed above, the "
+"current time ({time}) and a detailed description of your actions: What were "
+"you about to do? Which links and buttons did you click to get here? Have you "
+"changed any settings before the error occurred?"
 msgstr ""
 
 msgid "Search for registration by ID or name"
@@ -10714,10 +10706,10 @@ msgstr ""
 msgid "This event has been cancelled."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Note that access to this event has been limited due to its advanced age. "
-"Contact %(mailto)s if you have some need of information stored here."
+"Contact {mailto} if you have some need of information stored here."
 msgstr ""
 
 msgid ""
@@ -10728,8 +10720,8 @@ msgstr ""
 msgid "You should discuss this with your assigned caretakers."
 msgstr ""
 
-#, python-format
-msgid "You should discuss this with the %(akademieteam)s."
+#, python-brace-format
+msgid "You should discuss this with the {akademieteam}."
 msgstr ""
 
 msgid "Event-Overview"
@@ -10762,12 +10754,12 @@ msgstr ""
 msgid "Inconsistencies Summary"
 msgstr ""
 
-#, python-format
-msgid "There are %(count)s %(class_name)s for %(event_title)s."
+#, python-brace-format
+msgid "There are {count} {class_name} for {event_title}."
 msgstr ""
 
-#, python-format
-msgid "There are %(count)s %(class_name)s."
+#, python-brace-format
+msgid "There are {count} {class_name}."
 msgstr ""
 
 msgid "Group by Event"
@@ -10787,8 +10779,8 @@ msgid ""
 "can create something here via the configuration page."
 msgstr ""
 
-#, python-format
-msgid "Participant List %(title)s"
+#, python-brace-format
+msgid "Participant List {title}"
 msgstr ""
 
 msgid "Participant List"
@@ -10806,8 +10798,8 @@ msgstr ""
 msgid "Event Parts"
 msgstr ""
 
-#, python-format
-msgid "There are %(count)s participants in total."
+#, python-brace-format
+msgid "There are {count} participants in total."
 msgstr ""
 
 msgid "There are no participants yet."
@@ -10816,19 +10808,19 @@ msgstr ""
 msgid "Event Log"
 msgstr ""
 
-#, python-format
-msgid "Edit %(course)s (%(event)s)"
+#, python-brace-format
+msgid "Edit {course} ({event})"
 msgstr ""
 
-#, python-format
-msgid "Add Course (%(title)s)"
+#, python-brace-format
+msgid "Add Course ({title})"
 msgstr ""
 
 msgid "Add Course"
 msgstr ""
 
-#, python-format
-msgid "Edit course %(course)s"
+#, python-brace-format
+msgid "Edit course {course}"
 msgstr ""
 
 msgid "Coursenumber"
@@ -10856,9 +10848,9 @@ msgid ""
 "the courselist and the course assignment view."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"\"%(is_cancelled)s\" is an orga-internal marker to help with course "
+"\"{is_cancelled}\" is an orga-internal marker to help with course "
 "assignment. To make cancelled courses public, check Configuration → "
 "Visibility of cancelled courses."
 msgstr ""
@@ -10878,26 +10870,26 @@ msgstr ""
 msgid "Is offered"
 msgstr ""
 
-#, python-format
-msgid "Course Choices (%(title)s)"
+#, python-brace-format
+msgid "Course Choices ({title})"
 msgstr ""
 
 msgid "Course Assignment"
 msgstr ""
 
-#, python-format
-msgid "%(count)s of %(max)s Att."
+#, python-brace-format
+msgid "{count} of {max} Att."
 msgstr ""
 
-#, python-format
-msgid "%(count)s Att."
+#, python-brace-format
+msgid "{count} Att."
 msgstr ""
 
 msgid "Filter"
 msgstr ""
 
-#, python-format
-msgid "in Track %s"
+#, python-brace-format
+msgid "in Track {}"
 msgstr ""
 
 msgid "— any —"
@@ -10906,9 +10898,8 @@ msgstr ""
 msgid "Filter: Coursetrack"
 msgstr ""
 
-#, python-format
-msgid ""
-"Show only participants who %(select3)s the course %(select2)s %(select1)s"
+#, python-brace-format
+msgid "Show only participants who {select3} the course {select2} {select1}"
 msgstr ""
 
 msgid "— no Course —"
@@ -10923,8 +10914,8 @@ msgstr ""
 msgid "Filter: Course Operator"
 msgstr ""
 
-#, python-format
-msgid "Only include these IDs: %(select4)s, but %(checkbox)s."
+#, python-brace-format
+msgid "Only include these IDs: {select4}, but {checkbox}."
 msgstr ""
 
 msgid "Filter: Registration IDs"
@@ -10945,11 +10936,11 @@ msgstr ""
 msgid "in Tracks"
 msgstr ""
 
-#, python-format
-msgid "%(assign)s %(participants)s %(course)s %(tracks)s %(submit)s"
+msgid "Assign"
 msgstr ""
 
-msgid "Assign"
+#, python-brace-format
+msgid "{assign} {participants} {course} {tracks} {submit}"
 msgstr ""
 
 msgid "selected participants"
@@ -10970,8 +10961,8 @@ msgstr ""
 msgid "Instr."
 msgstr ""
 
-#, python-format
-msgid "Select %s"
+#, python-brace-format
+msgid "Select {}"
 msgstr ""
 
 msgid "Color Guide"
@@ -10995,8 +10986,8 @@ msgstr ""
 msgid "Double-Click the course number to view the course."
 msgstr ""
 
-#, python-format
-msgid "Courselist %(title)s"
+#, python-brace-format
+msgid "Courselist {title}"
 msgstr ""
 
 msgid "The Courselist is currently only visible to Orgas and Admins."
@@ -11006,15 +10997,15 @@ msgid ""
 "The instructors for each course are only visible to logged in event users."
 msgstr ""
 
-#, python-format
-msgid "%(num)s courses are currently hidden."
+#, python-brace-format
+msgid "{num} courses are currently hidden."
 msgstr ""
 
 msgid "Show in course query."
 msgstr ""
 
-#, python-format
-msgid "You can find more information %(about_this_event)s on the CdE website."
+#, python-brace-format
+msgid "You can find more information {about_this_event} on the CdE website."
 msgstr ""
 
 msgid "about this event"
@@ -11032,8 +11023,8 @@ msgstr ""
 msgid "Table of Contents"
 msgstr ""
 
-#, python-format
-msgid "by %(instructors)s"
+#, python-brace-format
+msgid "by {instructors}"
 msgstr ""
 
 msgid "This event does not yet have any courses."
@@ -11042,8 +11033,8 @@ msgstr ""
 msgid "This event does not have Courses."
 msgstr ""
 
-#, python-format
-msgid "Manage Courses (%(title)s)"
+#, python-brace-format
+msgid "Manage Courses ({title})"
 msgstr ""
 
 msgid "Include all active registrations"
@@ -11092,12 +11083,12 @@ msgstr ""
 msgid "Course cancelled, has Attendees"
 msgstr ""
 
-#, python-format
-msgid "Manage Attendees of Course %(course)s (%(title)s)"
+#, python-brace-format
+msgid "Manage Attendees of Course {course} ({title})"
 msgstr ""
 
-#, python-format
-msgid "Attendees of %(course)s"
+#, python-brace-format
+msgid "Attendees of {course}"
 msgstr ""
 
 msgid "Assigned Attendees"
@@ -11115,12 +11106,12 @@ msgstr ""
 msgid "Remove Attendee"
 msgstr ""
 
-#, python-format
-msgid "Course %(course)s (%(title)s)"
+#, python-brace-format
+msgid "Course {course} ({title})"
 msgstr ""
 
-#, python-format
-msgid "Course %(nr)s: %(course)s"
+#, python-brace-format
+msgid "Course {nr}: {course}"
 msgstr ""
 
 msgid "Email to course instructors"
@@ -11162,17 +11153,17 @@ msgstr ""
 msgid "Delete the Course."
 msgstr ""
 
-#, python-format
-msgid "Your Instructed Courses (%(title)s)"
+#, python-brace-format
+msgid "Your Instructed Courses ({title})"
 msgstr ""
 
 msgid "Your Instructed Courses"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "This page is currently not visible to participants. To change that, activate "
-"the \"%(visibility)s\" option on the \"%(configuration)s\" page."
+"the \"{visibility}\" option on the \"{configuration}\" page."
 msgstr ""
 
 msgid "Visibility of Course Assignment"
@@ -11190,8 +11181,8 @@ msgstr ""
 msgid "BCC to All"
 msgstr ""
 
-#, python-format
-msgid "Downloads for Event %(title)s"
+#, python-brace-format
+msgid "Downloads for Event {title}"
 msgstr ""
 
 msgid "Partial Import"
@@ -11264,8 +11255,8 @@ msgstr ""
 msgid "Full Event Export"
 msgstr ""
 
-#, python-format
-msgid "for setting up an %(offline_instance)s"
+#, python-brace-format
+msgid "for setting up an {offline_instance}"
 msgstr ""
 
 msgid "offline instance"
@@ -11296,7 +11287,7 @@ msgid "Lodgement list"
 msgstr ""
 
 msgid "Dokuteam course list"
-msgstr "Dokuteam Courselist"
+msgstr ""
 
 msgid "Shell-Snippet"
 msgstr ""
@@ -11307,8 +11298,8 @@ msgstr ""
 msgid "ZIP-Archive"
 msgstr ""
 
-#, python-format
-msgid "Add part (%(event_title)s)"
+#, python-brace-format
+msgid "Add part ({event_title})"
 msgstr ""
 
 msgid "Add part"
@@ -11332,8 +11323,8 @@ msgstr ""
 msgid "Field for Waitlist"
 msgstr ""
 
-#, python-format
-msgid "Field to store the %(link)s ranking of this part. Fieldtype: Integer"
+#, python-brace-format
+msgid "Field to store the {link} ranking of this part. Fieldtype: Integer"
 msgstr ""
 
 msgid "Waitlist"
@@ -11348,8 +11339,8 @@ msgid ""
 "pages. Fieldtype: Yes/No"
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Configuration"
+#, python-brace-format
+msgid "{title} – Configuration"
 msgstr ""
 
 msgid "Free Texts"
@@ -11516,17 +11507,16 @@ msgid ""
 "automatically selected by certain fee related queries. Fieldtype: IBAN"
 msgstr ""
 
-#, python-format
-msgid ""
-"Configuration of free texts has been moved to the %(freetext_link)s page."
+#, python-brace-format
+msgid "Configuration of free texts has been moved to the {freetext_link} page."
 msgstr ""
 
-#, python-format
-msgid "Edit part %(part_title)s (%(event_title)s)"
+#, python-brace-format
+msgid "Edit part {part_title} ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Edit part %(part_title)s"
+#, python-brace-format
+msgid "Edit part {part_title}"
 msgstr ""
 
 msgid ""
@@ -11556,12 +11546,12 @@ msgstr ""
 msgid "Add Coursetrack"
 msgstr ""
 
-#, python-format
-msgid "Change part group (%(event_title)s)"
+#, python-brace-format
+msgid "Change part group ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add part group (%(event_title)s)"
+#, python-brace-format
+msgid "Add part group ({event_title})"
 msgstr ""
 
 msgid "Change part group"
@@ -11582,12 +11572,12 @@ msgstr ""
 msgid "Note: This cannot be changed later."
 msgstr ""
 
-#, python-format
-msgid "Change track group (%(event_title)s)"
+#, python-brace-format
+msgid "Change track group ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add track group (%(event_title)s)"
+#, python-brace-format
+msgid "Add track group ({event_title})"
 msgstr ""
 
 msgid "Change track group"
@@ -11644,12 +11634,12 @@ msgstr ""
 msgid "Create Participant Mailinglist"
 msgstr ""
 
-#, python-format
-msgid "Change Orga Token (%(event_title)s)"
+#, python-brace-format
+msgid "Change Orga Token ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Create Orga Token (%(event_title)s)"
+#, python-brace-format
+msgid "Create Orga Token ({event_title})"
 msgstr ""
 
 msgid "Change Orga Token"
@@ -11669,8 +11659,8 @@ msgid ""
 "appropriately and do not publish them."
 msgstr ""
 
-#, python-format
-msgid "Orga Tokens (%(title)s)"
+#, python-brace-format
+msgid "Orga Tokens ({title})"
 msgstr ""
 
 msgid "Your New Orga Token"
@@ -11686,35 +11676,35 @@ msgstr ""
 msgid "Last Used"
 msgstr ""
 
-#, python-format
-msgid "Change orga token '%(title)s'"
+#, python-brace-format
+msgid "Change orga token '{title}'"
 msgstr ""
 
-#, python-format
-msgid "Delete orga token '%(title)s'"
+#, python-brace-format
+msgid "Delete orga token '{title}'"
 msgstr ""
 
-#, python-format
-msgid "Revoke orga token '%(title)s'"
+#, python-brace-format
+msgid "Revoke orga token '{title}'"
 msgstr ""
 
 msgid "No orga tokens exist yet."
 msgstr ""
 
-#, python-format
-msgid "Edit fee %(fee_title)s (%(event_title)s)"
+#, python-brace-format
+msgid "Edit fee {fee_title} ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add Personalized Fee (%(event_title)s)"
+#, python-brace-format
+msgid "Add Personalized Fee ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add Conditional Fee (%(event_title)s)"
+#, python-brace-format
+msgid "Add Conditional Fee ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Change fee %(fee_title)s"
+#, python-brace-format
+msgid "Change fee {fee_title}"
 msgstr ""
 
 msgid "Add Fee"
@@ -11735,8 +11725,8 @@ msgstr ""
 msgid "Condition"
 msgstr ""
 
-#, python-format
-msgid "Fee Stats (%(title)s)"
+#, python-brace-format
+msgid "Fee Stats ({title})"
 msgstr ""
 
 msgid "Fee Stats"
@@ -11760,15 +11750,15 @@ msgstr ""
 msgid "Budget"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"%(incomplete_paid_count)s people have paid %(incomplete_paid_amount)s "
-"without hitting their owed amount. Their payment can not be split by type "
-"and has been excluded from the \"%(paid)s\" column above."
+"{incomplete_paid_count} people have paid {incomplete_paid_amount} without "
+"hitting their owed amount. Their payment can not be split by type and has "
+"been excluded from the \"{paid}\" column above."
 msgstr ""
 
-#, python-format
-msgid "%(not_paid_count)s people have not paid anything of their fee yet."
+#, python-brace-format
+msgid "{not_paid_count} people have not paid anything of their fee yet."
 msgstr ""
 
 msgid "Fee Type Reference"
@@ -11785,23 +11775,23 @@ msgid ""
 "available fee types according to their category and budget."
 msgstr ""
 
-#, python-format
-msgid "Fees (%(title)s)"
+#, python-brace-format
+msgid "Fees ({title})"
 msgstr ""
 
-#, python-format
-msgid "Set Personalized Fees for %(fee_title)s (%(event_title)s)"
+#, python-brace-format
+msgid "Set Personalized Fees for {fee_title} ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Select Personalized Fee (%(event_title)s)"
+#, python-brace-format
+msgid "Select Personalized Fee ({event_title})"
 msgstr ""
 
 msgid "Set Personalized Amounts"
 msgstr ""
 
-#, python-format
-msgid "Set Personalized Fees for %(fee_title)s"
+#, python-brace-format
+msgid "Set Personalized Fees for {fee_title}"
 msgstr ""
 
 msgid "Select Personalized Fee"
@@ -11830,9 +11820,9 @@ msgstr ""
 msgid "Personalized Fee"
 msgstr ""
 
-#, python-format
-msgid "Groups_[[part or track]] (%(title)s)"
-msgstr "Groups (%(title)s)"
+#, python-brace-format
+msgid "Groups_[[part or track]] ({title})"
+msgstr "Groups ({title})"
 
 msgid "Part Groups"
 msgstr ""
@@ -11840,12 +11830,12 @@ msgstr ""
 msgid "Create Mailinglist for this Part Group"
 msgstr ""
 
-#, python-format
-msgid "Change part group %(shortname)s"
+#, python-brace-format
+msgid "Change part group {shortname}"
 msgstr ""
 
-#, python-format
-msgid "Delete part group %(shortname)s"
+#, python-brace-format
+msgid "Delete part group {shortname}"
 msgstr ""
 
 msgid "Track Groups"
@@ -11856,12 +11846,12 @@ msgid ""
 "recreate them if registrations already exist."
 msgstr ""
 
-#, python-format
-msgid "Change track group %(shortname)s"
+#, python-brace-format
+msgid "Change track group {shortname}"
 msgstr ""
 
-#, python-format
-msgid "Delete track group %(shortname)s"
+#, python-brace-format
+msgid "Delete track group {shortname}"
 msgstr ""
 
 msgid ""
@@ -11869,20 +11859,20 @@ msgid ""
 "registrations already exist."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Here You can find the CdE’s events. If you want to know more about the "
-"%(different_kinds_of_events)s, take a look at the CdE website. There is also "
-"a public %(faq)s regarding general information about CdE events on the CdE "
+"{different_kinds_of_events}, take a look at the CdE website. There is also a "
+"public {faq} regarding general information about CdE events on the CdE "
 "website."
 msgstr ""
 
 msgid "different kinds of events"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"A list with public information about %(current_and_future_events)s is also "
+"A list with public information about {current_and_future_events} is also "
 "available on the CdE website."
 msgstr ""
 
@@ -11892,8 +11882,8 @@ msgstr ""
 msgid "Registration in future™."
 msgstr ""
 
-#, python-format
-msgid "Registration starting %(start_time)s"
+#, python-brace-format
+msgid "Registration starting {start_time}"
 msgstr ""
 
 msgid "Registration is open."
@@ -11911,12 +11901,12 @@ msgstr ""
 msgid "event hidden,"
 msgstr ""
 
-#, python-format
-msgid "(until %(date)s)"
+#, python-brace-format
+msgid "(until {date})"
 msgstr ""
 
-#, python-format
-msgid "(late registrations until %(date)s)"
+#, python-brace-format
+msgid "(late registrations until {date})"
 msgstr ""
 
 msgid "(only late registrations possible)"
@@ -11934,12 +11924,12 @@ msgstr ""
 msgid "Recently Concluded Events"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Event helpers have comprehensive readonly access to event information which "
 "is not privacy-sensitive. Specifically, they have only aggregated access to "
 "registration data. Furthermore, they may see any information available to "
-"all participants of an event. By contrast, like orgas, %(event_admins)s have "
+"all participants of an event. By contrast, like orgas, {event_admins} have "
 "full access to all event data. Caretakers have the same access as orgas, for "
 "specific events."
 msgstr ""
@@ -11950,29 +11940,25 @@ msgstr ""
 msgid "ID of the new event helper"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as event helper"
+#, python-brace-format
+msgid "Remove {name} as event helper"
 msgstr ""
 
-#, python-format
-msgid "%(count)s Parts"
+#, python-brace-format
+msgid "{count} Parts"
 msgstr ""
 
-#, python-format
-msgid "%s Registrations"
-msgstr ""
-
-#, python-format
-msgid "%(count)s Orga"
-msgid_plural "%(count)s Orgas"
+#, python-brace-format
+msgid "{count} Orga"
+msgid_plural "{count} Orgas"
 msgstr[0] ""
 msgstr[1] ""
 
 msgid "Archived Events"
 msgstr ""
 
-#, python-format
-msgid "Manage Orgas & Caretakers (%(title)s)"
+#, python-brace-format
+msgid "Manage Orgas & Caretakers ({title})"
 msgstr ""
 
 msgid "IDs of the new orgas"
@@ -12012,8 +11998,8 @@ msgstr ""
 msgid "Remove Checkin Helper"
 msgstr ""
 
-#, python-format
-msgid "Configure Event Parts (%(title)s)"
+#, python-brace-format
+msgid "Configure Event Parts ({title})"
 msgstr ""
 
 msgid "Configure Event Parts"
@@ -12053,12 +12039,12 @@ msgstr ""
 msgid "Timeframe"
 msgstr ""
 
-#, python-format
-msgid "starts %(date)s"
+#, python-brace-format
+msgid "starts {date}"
 msgstr ""
 
-#, python-format
-msgid "(Late registrations until %(date)s)"
+#, python-brace-format
+msgid "(Late registrations until {date})"
 msgstr ""
 
 msgid "(Late registration open)"
@@ -12082,8 +12068,8 @@ msgstr ""
 msgid "Minor Form"
 msgstr ""
 
-#, python-format
-msgid "Form present: %(link)s"
+#, python-brace-format
+msgid "Form present: {link}"
 msgstr ""
 
 msgid "current Form"
@@ -12221,12 +12207,12 @@ msgid ""
 "Registration\" pages."
 msgstr ""
 
-#, python-format
-msgid "Set Field %(field)s (%(title)s)"
+#, python-brace-format
+msgid "Set Field {field} ({title})"
 msgstr ""
 
-#, python-format
-msgid "Set %(field)s"
+#, python-brace-format
+msgid "Set {field}"
 msgstr ""
 
 msgid "Lodgement Query"
@@ -12240,9 +12226,9 @@ msgid ""
 "field for multiple registrations at once."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Summary to be added to the log entries. This is prefixed with \"%s gesetzt: "
+"Summary to be added to the log entries. This is prefixed with \"{} gesetzt: "
 "\""
 msgstr ""
 
@@ -12255,8 +12241,8 @@ msgstr ""
 msgid "No lodgements found."
 msgstr ""
 
-#, python-format
-msgid "Select Field (%(title)s)"
+#, python-brace-format
+msgid "Select Field ({title})"
 msgstr ""
 
 msgid "Select Field"
@@ -12279,8 +12265,8 @@ msgstr ""
 msgid "Lodgements to be changed"
 msgstr ""
 
-#, python-format
-msgid "Configure Custom Fields (%(title)s)"
+#, python-brace-format
+msgid "Configure Custom Fields ({title})"
 msgstr ""
 
 msgid "Title of the Custom Field"
@@ -12322,10 +12308,10 @@ msgid ""
 "deletes all data that cannot be casted to the new type, upon saving."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"Enter Options in the following format: %(format)s Setting Options will "
-"create a selection box when using this field. The description text will be "
+"Enter Options in the following format: {format} Setting Options will create "
+"a selection box when using this field. The description text will be "
 "displayed in the selection box, the value will be saved to the database upon "
 "selection. The value must be compatible to the selected datatype. Empty "
 "Options will be displayed as a free text/number/date field."
@@ -12337,8 +12323,8 @@ msgstr ""
 msgid "Value"
 msgstr ""
 
-#, python-format
-msgid "Prune Field Data (%(title)s)"
+#, python-brace-format
+msgid "Prune Field Data ({title})"
 msgstr ""
 
 msgid ""
@@ -12346,12 +12332,12 @@ msgid ""
 "associated entities (registrations/courses/lodgements)."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "This will preserve the information whether there was some data stored in the "
-"field. It will do nothing for boolean (%(boolean)s) fields. If you need to "
+"field. It will do nothing for boolean ({boolean}) fields. If you need to "
 "completely remove this information, you can use the multi edit for "
-"registrations or the \"%(set_field)s\" functionality for courses and "
+"registrations or the \"{set_field}\" functionality for courses and "
 "lodgements."
 msgstr ""
 
@@ -12367,12 +12353,12 @@ msgstr ""
 msgid "All data associated with these fields will be irreversibly deleted."
 msgstr ""
 
-#, python-format
-msgid "for %(track)s"
+#, python-brace-format
+msgid "for {track}"
 msgstr ""
 
-#, python-format
-msgid "%s. Choice"
+#, python-brace-format
+msgid "{}. Choice"
 msgstr ""
 
 msgid "Optional choice"
@@ -12422,9 +12408,9 @@ msgstr ""
 msgid "For externals:"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"You can also %(link)s instead. Note that it can take a couple of days before "
+"You can also {link} instead. Note that it can take a couple of days before "
 "we can process your request."
 msgstr ""
 
@@ -12504,8 +12490,8 @@ msgstr ""
 msgid "Assigned to, but may not sleep on a camping mat."
 msgstr ""
 
-#, python-format
-msgid "%(fee_kind)s (Category: %(category)s, Budget: %(budget)s)"
+#, python-brace-format
+msgid "{fee_kind} (Category: {category}, Budget: {budget})"
 msgstr ""
 
 msgid "Inactive"
@@ -12517,8 +12503,8 @@ msgstr ""
 msgid "Go to event fee summary"
 msgstr ""
 
-#, python-format
-msgid "Delete fee %(fee_title)s"
+#, python-brace-format
+msgid "Delete fee {fee_title}"
 msgstr ""
 
 msgid "Activate JavaScript for automatic fee preview."
@@ -12560,8 +12546,8 @@ msgstr ""
 msgid "Is Concluded"
 msgstr ""
 
-#, python-format
-msgid "Partial Import for Event %(title)s"
+#, python-brace-format
+msgid "Partial Import for Event {title}"
 msgstr ""
 
 msgid "Validation errors"
@@ -12586,8 +12572,8 @@ msgid ""
 "must be approved."
 msgstr ""
 
-#, python-format
-msgid "Partial Import Validation (%(title)s)"
+#, python-brace-format
+msgid "Partial Import Validation ({title})"
 msgstr ""
 
 msgid "Attribute"
@@ -12608,10 +12594,10 @@ msgstr ""
 msgid "Min. Size"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Carefully check the summary below, as this tool has the potential to do "
-"irreversible damage to your event. (You read the %(manual)s, right?)"
+"irreversible damage to your event. (You read the {manual}, right?)"
 msgstr ""
 
 msgid "manual"
@@ -12680,8 +12666,8 @@ msgstr ""
 msgid "Apply changes"
 msgstr ""
 
-#, python-format
-msgid "Questionnaire Import for Event %(title)s"
+#, python-brace-format
+msgid "Questionnaire Import for Event {title}"
 msgstr ""
 
 msgid ""
@@ -12705,16 +12691,16 @@ msgstr ""
 msgid "Skip existing fields"
 msgstr ""
 
-#, python-format
-msgid "Edit Lodgement %(lodgement)s (%(event)s)"
+#, python-brace-format
+msgid "Edit Lodgement {lodgement} ({event})"
 msgstr ""
 
-#, python-format
-msgid "Edit Lodgement %(lodgement)s"
+#, python-brace-format
+msgid "Edit Lodgement {lodgement}"
 msgstr ""
 
-#, python-format
-msgid "Create Lodgement (%(title)s)"
+#, python-brace-format
+msgid "Create Lodgement ({title})"
 msgstr ""
 
 msgid "Create Lodgement"
@@ -12729,8 +12715,8 @@ msgstr ""
 msgid "Only for creating a new group."
 msgstr ""
 
-#, python-format
-msgid "Lodgement Groups (%(title)s)"
+#, python-brace-format
+msgid "Lodgement Groups ({title})"
 msgstr ""
 
 msgid "Manage Lodgement Groups"
@@ -12739,8 +12725,8 @@ msgstr ""
 msgid "Add Lodgement Group"
 msgstr ""
 
-#, python-format
-msgid "Lodgement Wishes Graph (%(event_title)s)"
+#, python-brace-format
+msgid "Lodgement Wishes Graph ({event_title})"
 msgstr ""
 
 msgid "Lodgement Wishes Graph"
@@ -12753,13 +12739,13 @@ msgid ""
 "nickname plus family name, email address or CdEDB id (\"DB-0000\")."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The Lodgement Wishes Graph is only available if a <i>Field for Rooming "
 "Preferences</i> is configured in the event configuration. Please create a "
-"%(link_custom_fields)s (associated to registrations) for the lodgement "
-"wishes, if not present yet, and go to %(link_config)s to select it as the "
-"field for Rooming Preferences."
+"{link_custom_fields} (associated to registrations) for the lodgement wishes, "
+"if not present yet, and go to {link_config} to select it as the field for "
+"Rooming Preferences."
 msgstr ""
 
 msgid "Event Configuration"
@@ -12822,8 +12808,8 @@ msgstr ""
 msgid "No wish issues detected."
 msgstr ""
 
-#, python-format
-msgid "Lodgements (%(title)s)"
+#, python-brace-format
+msgid "Lodgements ({title})"
 msgstr ""
 
 msgid "Add Lodgement"
@@ -12876,12 +12862,12 @@ msgid ""
 "numerically."
 msgstr ""
 
-#, python-format
-msgid "Manage Inhabitants of Lodgement %(lodgement)s (%(title)s)"
+#, python-brace-format
+msgid "Manage Inhabitants of Lodgement {lodgement} ({title})"
 msgstr ""
 
-#, python-format
-msgid "Inhabitants of %(lodgement)s"
+#, python-brace-format
+msgid "Inhabitants of {lodgement}"
 msgstr ""
 
 msgid "Assigned Inhabitants"
@@ -12899,8 +12885,8 @@ msgstr ""
 msgid "Swap inhabitants with"
 msgstr ""
 
-#, python-format
-msgid "Move or Delete Lodgements from %(group_title)s (%(title)s)"
+#, python-brace-format
+msgid "Move or Delete Lodgements from {group_title} ({title})"
 msgstr ""
 
 msgid "Move or Delete Lodgements"
@@ -12909,8 +12895,8 @@ msgstr ""
 msgid "Source Group"
 msgstr ""
 
-#, python-format
-msgid "There are %(count)s lodgements in this group."
+#, python-brace-format
+msgid "There are {count} lodgements in this group."
 msgstr ""
 
 msgid "Target Group"
@@ -12925,8 +12911,8 @@ msgstr ""
 msgid "Delete Lodgement Group"
 msgstr ""
 
-#, python-format
-msgid "Lodgement %(lodgement)s (%(title)s)"
+#, python-brace-format
+msgid "Lodgement {lodgement} ({title})"
 msgstr ""
 
 msgid "Inhabitants not available."
@@ -12943,15 +12929,15 @@ msgid ""
 "inhabitants without lodgement."
 msgstr ""
 
-#, python-format
-msgid "Edit %(pcourse)s (%(pevent)s)"
+#, python-brace-format
+msgid "Edit {pcourse} ({pevent})"
 msgstr ""
 
 msgid "Number"
 msgstr ""
 
-#, python-format
-msgid "Edit %(pevent)s"
+#, python-brace-format
+msgid "Edit {pevent}"
 msgstr ""
 
 msgid "Photo gallery"
@@ -12962,8 +12948,8 @@ msgid ""
 "authentification information encoded"
 msgstr ""
 
-#, python-format
-msgid "Create Course (%(pevent)s)"
+#, python-brace-format
+msgid "Create Course ({pevent})"
 msgstr ""
 
 msgid "Create Course"
@@ -12977,9 +12963,8 @@ msgstr ""
 msgid "Create Past Event"
 msgstr ""
 
-#, python-format
-msgid ""
-"Enter one Course per line in the format: “%(number)s”;“%(title)s”;“%(desc)s”."
+#, python-brace-format
+msgid "Enter one Course per line in the format: “{number}”;“{title}”;“{desc}”."
 msgstr ""
 
 msgid ""
@@ -12990,15 +12975,15 @@ msgstr ""
 msgid "Past Events_[[long form]]"
 msgstr "Past Events"
 
-#, python-format
-msgid "%(count)s Course"
-msgid_plural "%(count)s Courses"
+#, python-brace-format
+msgid "{count} Course"
+msgid_plural "{count} Courses"
 msgstr[0] ""
 msgstr[1] ""
 
-#, python-format
-msgid "%(count)s Participant"
-msgid_plural "%(count)s Participants"
+#, python-brace-format
+msgid "{count} Participant"
+msgid_plural "{count} Participants"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -13010,9 +12995,9 @@ msgid ""
 "all institutions are included."
 msgstr ""
 
-#, python-format
-msgid "%(count)s Course found"
-msgid_plural "%(count)s Courses found"
+#, python-brace-format
+msgid "{count} Course found"
+msgid_plural "{count} Courses found"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -13022,8 +13007,8 @@ msgstr ""
 msgid "Member Search"
 msgstr ""
 
-#, python-format
-msgid "To search by course instructor, use the %(membersearch)s instead."
+#, python-brace-format
+msgid "To search by course instructor, use the {membersearch} instead."
 msgstr ""
 
 msgid "Add Participant to this Course"
@@ -13037,8 +13022,8 @@ msgstr ""
 
 msgid "and_one_more"
 msgid_plural "and_count_more"
-msgstr[0] "and %(count)s more"
-msgstr[1] "and %(count)s more"
+msgstr[0] "and {count} more"
+msgstr[1] "and {count} more"
 
 msgid "This Course had no Participants."
 msgstr ""
@@ -13077,20 +13062,20 @@ msgid ""
 "information."
 msgstr ""
 
-#, python-format
-msgid "Change Custom Filter “%(filter_title)s” (%(event_title)s)"
+#, python-brace-format
+msgid "Change Custom Filter “{filter_title}” ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add Custom Registration Filter (%(event_title)s)"
+#, python-brace-format
+msgid "Add Custom Registration Filter ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add Custom Course Filter (%(event_title)s)"
+#, python-brace-format
+msgid "Add Custom Course Filter ({event_title})"
 msgstr ""
 
-#, python-format
-msgid "Add Custom Lodgement Filter (%(event_title)s)"
+#, python-brace-format
+msgid "Add Custom Lodgement Filter ({event_title})"
 msgstr ""
 
 msgid "Change Custom Filter"
@@ -13117,24 +13102,24 @@ msgstr ""
 msgid "Only fields of the same type can be combined within one custom filter."
 msgstr ""
 
-#, python-format
-msgid "Course Query (%(title)s)"
+#, python-brace-format
+msgid "Course Query ({title})"
 msgstr ""
 
-#, python-format
-msgid "Custom Filters (%(title)s)"
+#, python-brace-format
+msgid "Custom Filters ({title})"
 msgstr ""
 
-#, python-format
-msgid "Custom Registration Filters (%(title)s)"
+#, python-brace-format
+msgid "Custom Registration Filters ({title})"
 msgstr ""
 
-#, python-format
-msgid "Custom Course Filters (%(title)s)"
+#, python-brace-format
+msgid "Custom Course Filters ({title})"
 msgstr ""
 
-#, python-format
-msgid "Custom Lodgement Filters (%(title)s)"
+#, python-brace-format
+msgid "Custom Lodgement Filters ({title})"
 msgstr ""
 
 msgid "Custom Registration Filters"
@@ -13162,12 +13147,12 @@ msgid ""
 "Custom Filter."
 msgstr ""
 
-#, python-format
-msgid "Lodgement Query (%(title)s)"
+#, python-brace-format
+msgid "Lodgement Query ({title})"
 msgstr ""
 
-#, python-format
-msgid "Registrations (%(title)s)"
+#, python-brace-format
+msgid "Registrations ({title})"
 msgstr ""
 
 msgid "Add Registration"
@@ -13191,8 +13176,8 @@ msgstr ""
 msgid "Checkin/-out"
 msgstr ""
 
-#, python-format
-msgid "Statistics (%(title)s)"
+#, python-brace-format
+msgid "Statistics ({title})"
 msgstr ""
 
 msgid "Participant Statistics"
@@ -13204,16 +13189,16 @@ msgstr ""
 msgid "Only includes participants."
 msgstr ""
 
-#, python-format
-msgid "In %(x)s. Choice"
+#, python-brace-format
+msgid "In {x}. Choice"
 msgstr ""
 
-#, python-format
-msgid "Questionnaire Preview (%(title)s)"
+#, python-brace-format
+msgid "Questionnaire Preview ({title})"
 msgstr ""
 
-#, python-format
-msgid "Questionnaire (%(title)s)"
+#, python-brace-format
+msgid "Questionnaire ({title})"
 msgstr ""
 
 msgid "Questionnaire Preview"
@@ -13234,9 +13219,9 @@ msgstr ""
 msgid "Lodgement Wishes"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"You can enter lodgement wishes in the respective %(link)s in the following "
+"You can enter lodgement wishes in the respective {link} in the following "
 "formats:"
 msgstr ""
 
@@ -13263,8 +13248,8 @@ msgstr ""
 msgid "The following problems with your lodgement wishes were detected"
 msgstr ""
 
-#, python-format
-msgid "Configure Questionnaires (%(title)s)"
+#, python-brace-format
+msgid "Configure Questionnaires ({title})"
 msgstr ""
 
 msgid "Reorder Questionnaires"
@@ -13282,8 +13267,8 @@ msgstr ""
 msgid "Delete Questionnaire Part"
 msgstr ""
 
-#, python-format
-msgid "Reorder Questionnaires (%(title)s)"
+#, python-brace-format
+msgid "Reorder Questionnaires ({title})"
 msgstr ""
 
 msgid "Magic Role"
@@ -13298,8 +13283,8 @@ msgstr ""
 msgid "Reorder"
 msgstr ""
 
-#, python-format
-msgid "New Registration (%(title)s)"
+#, python-brace-format
+msgid "New Registration ({title})"
 msgstr ""
 
 msgid "New Registration"
@@ -13308,22 +13293,22 @@ msgstr ""
 msgid "Online CdEDB-ID"
 msgstr ""
 
-#, python-format
-msgid "Course %s"
+#, python-brace-format
+msgid "Course {}"
 msgstr ""
 
 msgid "Registration Data"
 msgstr ""
 
-#, python-format
-msgid "Edit Registration for %(title)s"
+#, python-brace-format
+msgid "Edit Registration for {title}"
 msgstr ""
 
 msgid "Edit Registration"
 msgstr ""
 
-#, python-format
-msgid "Enter Money Transfers (%(title)s)"
+#, python-brace-format
+msgid "Enter Money Transfers ({title})"
 msgstr ""
 
 msgid ""
@@ -13331,8 +13316,8 @@ msgid ""
 "orgateam will receive a summary of all fees."
 msgstr ""
 
-#, python-format
-msgid "The template for the notification can be found on the %(infolink)s."
+#, python-brace-format
+msgid "The template for the notification can be found on the {infolink}."
 msgstr ""
 
 msgid "email template list"
@@ -13344,15 +13329,15 @@ msgstr ""
 msgid "Saldo"
 msgstr ""
 
-#, python-format
-msgid "Edit Registration by %(name)s (%(title)s)"
+#, python-brace-format
+msgid "Edit Registration by {name} ({title})"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "The registered people are able to see their current registration status, the "
 "payment status and – for minors – the status of the parental consent at "
-"“%(my_registration)s”."
+"“{my_registration}”."
 msgstr ""
 
 msgid "Uses Camping Mat"
@@ -13361,22 +13346,22 @@ msgstr ""
 msgid "Summary to be added to the log entry."
 msgstr ""
 
-#, python-format
-msgid "Edit Registrations (%(title)s)"
+#, python-brace-format
+msgid "Edit Registrations ({title})"
 msgstr ""
 
 msgid "Edit Registrations"
 msgstr ""
 
-#, python-format
-msgid "Overwrite “%(label)s”"
+#, python-brace-format
+msgid "Overwrite “{label}”"
 msgstr ""
 
 msgid "Overwrite this field"
 msgstr ""
 
-#, python-format
-msgid "Overwrite ”%(label)s”"
+#, python-brace-format
+msgid "Overwrite ”{label}”"
 msgstr ""
 
 msgid ""
@@ -13385,8 +13370,8 @@ msgid ""
 "selected."
 msgstr ""
 
-#, python-format
-msgid "%s: Instructor of"
+#, python-brace-format
+msgid "{}: Instructor of"
 msgstr ""
 
 msgid "Instructor of"
@@ -13400,8 +13385,8 @@ msgstr ""
 msgid "Checkout"
 msgstr ""
 
-#, python-format
-msgid "%(pagename)s (%(title)s)"
+#, python-brace-format
+msgid "{pagename} ({title})"
 msgstr ""
 
 msgid "Name to Search"
@@ -13419,8 +13404,8 @@ msgstr ""
 msgid "The participant will be checked in."
 msgstr ""
 
-#, python-format
-msgid "Add Checkin/Checkout times (%(title)s)"
+#, python-brace-format
+msgid "Add Checkin/Checkout times ({title})"
 msgstr ""
 
 msgid "Add Checkin/Checkout times"
@@ -13434,10 +13419,10 @@ msgid ""
 "can be reset or deleted."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Below a preview of the checkout values that will be filled from field "
-"“%(field)s” is displayed."
+"“{field}” is displayed."
 msgstr ""
 
 msgid ""
@@ -13445,19 +13430,19 @@ msgid ""
 "registrations uniformly."
 msgstr ""
 
-#, python-format
-msgid "present since %(checkin)s"
+#, python-brace-format
+msgid "present since {checkin}"
 msgstr ""
 
 msgid "new checkout: no entry"
 msgstr ""
 
-#, python-format
-msgid "new checkout: %(new_time)s (before checkin)"
+#, python-brace-format
+msgid "new checkout: {new_time} (before checkin)"
 msgstr ""
 
-#, python-format
-msgid "new checkout: %(new_time)s"
+#, python-brace-format
+msgid "new checkout: {new_time}"
 msgstr ""
 
 msgid "Set checkout times from custom field"
@@ -13486,10 +13471,10 @@ msgid ""
 "can be reset or deleted."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Below a preview of the checkin values that will be filled from field "
-"“%(field)s” is displayed."
+"“{field}” is displayed."
 msgstr ""
 
 msgid ""
@@ -13497,19 +13482,19 @@ msgid ""
 "registrations uniformly."
 msgstr ""
 
-#, python-format
-msgid "last checkout %(checkout)s"
+#, python-brace-format
+msgid "last checkout {checkout}"
 msgstr ""
 
 msgid "new checkin: no entry"
 msgstr ""
 
-#, python-format
-msgid "new checkin: %(new_time)s (before checkout)"
+#, python-brace-format
+msgid "new checkin: {new_time} (before checkout)"
 msgstr ""
 
-#, python-format
-msgid "new checkin: %(new_time)s"
+#, python-brace-format
+msgid "new checkin: {new_time}"
 msgstr ""
 
 msgid "Set checkin times from custom field"
@@ -13524,8 +13509,8 @@ msgstr ""
 msgid "Delete checkout times"
 msgstr ""
 
-#, python-format
-msgid "Payment QR-Code (%(title)s)"
+#, python-brace-format
+msgid "Payment QR-Code ({title})"
 msgstr ""
 
 msgid ""
@@ -13544,12 +13529,12 @@ msgstr ""
 msgid "Refresh"
 msgstr ""
 
-#, python-format
-msgid "Registration Preview for %(title)s"
+#, python-brace-format
+msgid "Registration Preview for {title}"
 msgstr ""
 
-#, python-format
-msgid "Registration for %(title)s"
+#, python-brace-format
+msgid "Registration for {title}"
 msgstr ""
 
 msgid "Configure Registration"
@@ -13561,10 +13546,10 @@ msgstr ""
 msgid "All data except Event Parts can be changed until the registration ends."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "All data except Event Parts can be changed until the registration ends "
-"(%(date)s)."
+"({date})."
 msgstr ""
 
 msgid ""
@@ -13594,15 +13579,15 @@ msgid ""
 "parent who will attend the same event."
 msgstr ""
 
-#, python-format
-msgid "Fee Details for %(persona_name)s"
+#, python-brace-format
+msgid "Fee Details for {persona_name}"
 msgstr ""
 
 msgid "Already Paid"
 msgstr ""
 
-#, python-format
-msgid "Paid on %(date)s"
+#, python-brace-format
+msgid "Paid on {date}"
 msgstr ""
 
 msgid "Pending"
@@ -13611,8 +13596,8 @@ msgstr ""
 msgid "Composition of the fee"
 msgstr ""
 
-#, python-format
-msgid "Your Registration (%(title)s)"
+#, python-brace-format
+msgid "Your Registration ({title})"
 msgstr ""
 
 msgid "View as Orga"
@@ -13621,15 +13606,15 @@ msgstr ""
 msgid "Your Registration"
 msgstr ""
 
-#, python-format
-msgid "Please fill in the %(link)s now."
+#, python-brace-format
+msgid "Please fill in the {link} now."
 msgstr ""
 
 msgid "questionnaire"
 msgstr ""
 
-#, python-format
-msgid "Changes can be made until the registration end (%(date)s)."
+#, python-brace-format
+msgid "Changes can be made until the registration end ({date})."
 msgstr ""
 
 msgid ""
@@ -13644,29 +13629,29 @@ msgstr ""
 msgid "Your fee consists of:"
 msgstr ""
 
-#, python-format
-msgid "You have already paid the registration fee of %(fee)s."
+#, python-brace-format
+msgid "You have already paid the registration fee of {fee}."
 msgstr ""
 
-#, python-format
-msgid "You have already paid %(paid)s."
+#, python-brace-format
+msgid "You have already paid {paid}."
 msgstr ""
 
-#, python-format
-msgid "You still need to pay the outstanding amount of %(to_pay)s."
+#, python-brace-format
+msgid "You still need to pay the outstanding amount of {to_pay}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"You have overpaid your fee of %(fee)s by %(to_pay)s. The orgas will be in "
+"You have overpaid your fee of {fee} by {to_pay}. The orgas will be in "
 "contact with you."
 msgstr ""
 
 msgid "Bank Transfer"
 msgstr ""
 
-#, python-format
-msgid "Please transfer %(to_pay)s to the following Account."
+#, python-brace-format
+msgid "Please transfer {to_pay} to the following Account."
 msgstr ""
 
 msgid ""
@@ -13679,20 +13664,20 @@ msgid ""
 "some time (up to a few weeks) until the payment is registered here."
 msgstr ""
 
-#, python-format
-msgid "The orgas will tell you separately how to pay your fee of %(to_pay)s."
+#, python-brace-format
+msgid "The orgas will tell you separately how to pay your fee of {to_pay}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Because you are not a CdE-Member, you will have to pay an additional fee of "
-"%(additional_fee)s (already included in the above figure)."
+"{additional_fee} (already included in the above figure)."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "You need to send the parental consent form to the Orgas. You can find the "
-"form %(link)s."
+"form {link}."
 msgstr ""
 
 msgid "here"
@@ -13715,21 +13700,21 @@ msgstr ""
 msgid "Show Course Assignments"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"I %(consent)s agree that my data, including my name, address and my email, "
-"may be sent to other participants of this event beforehand."
+"I {consent} agree that my data, including my name, address and my email, may "
+"be sent to other participants of this event beforehand."
 msgstr ""
 
 msgid "do not"
 msgstr ""
 
-#, python-format
-msgid "Registration by %(name)s (%(title)s)"
+#, python-brace-format
+msgid "Registration by {name} ({title})"
 msgstr ""
 
-#, python-format
-msgid "%(given_names)s is Orga of this event."
+#, python-brace-format
+msgid "{given_names} is Orga of this event."
 msgstr ""
 
 msgid "Of Age"
@@ -13741,8 +13726,8 @@ msgstr ""
 msgid "Last modified at"
 msgstr ""
 
-#, python-format
-msgid "Course %(track)s"
+#, python-brace-format
+msgid "Course {track}"
 msgstr ""
 
 msgid "Presence"
@@ -13799,27 +13784,27 @@ msgstr ""
 msgid "Fields"
 msgstr ""
 
-#, python-format
-msgid "show %s"
+#, python-brace-format
+msgid "show {}"
 msgstr ""
 
-#, python-format
-msgid "filter operator for %s"
+#, python-brace-format
+msgid "filter operator for {}"
 msgstr ""
 
-#, python-format
-msgid "compare value for %s"
+#, python-brace-format
+msgid "compare value for {}"
 msgstr ""
 
 msgid "Sorting"
 msgstr ""
 
-#, python-format
-msgid "%s. sort key"
+#, python-brace-format
+msgid "{}. sort key"
 msgstr ""
 
-#, python-format
-msgid "%s. sort order"
+#, python-brace-format
+msgid "{}. sort order"
 msgstr ""
 
 msgid "add filter"
@@ -13948,8 +13933,8 @@ msgstr ""
 msgid "Ctrl+Click anywhere in this line to (un)select it"
 msgstr ""
 
-#, python-format
-msgid "row %s"
+#, python-brace-format
+msgid "row {}"
 msgstr ""
 
 msgid "Average"
@@ -14023,8 +14008,8 @@ msgstr ""
 msgid "Last"
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Advanced Management"
+#, python-brace-format
+msgid "{title} – Advanced Management"
 msgstr ""
 
 msgid "All Mailinglists"
@@ -14033,8 +14018,8 @@ msgstr ""
 msgid "Advanced Management"
 msgstr ""
 
-#, python-format
-msgid "You only have %(link)s and may not change subscriptions."
+#, python-brace-format
+msgid "You only have {link} and may not change subscriptions."
 msgstr ""
 
 msgid "restricted moderator access"
@@ -14054,8 +14039,8 @@ msgstr ""
 msgid "ID of the new forced subscriber"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as forced subscriber"
+#, python-brace-format
+msgid "Remove {name} as forced subscriber"
 msgstr ""
 
 msgid "Blocked Users"
@@ -14069,8 +14054,8 @@ msgstr ""
 msgid "ID of the new blocked subscriber"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as blocked subscriber"
+#, python-brace-format
+msgid "Remove {name} as blocked subscriber"
 msgstr ""
 
 msgid "Whitelist"
@@ -14082,8 +14067,8 @@ msgstr ""
 msgid "Email Address to whitelist"
 msgstr ""
 
-#, python-format
-msgid "Remove %s from Whitelist"
+#, python-brace-format
+msgid "Remove {} from Whitelist"
 msgstr ""
 
 msgid "Unsubscribers"
@@ -14092,11 +14077,11 @@ msgstr ""
 msgid "Explicity Unsubscribed State"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Users who unsubscribed from this list. They will not be re-added "
-"automatically, but may be able to subscribe manually. Consult the %(link)s "
-"for more details."
+"automatically, but may be able to subscribe manually. Consult the {link} for "
+"more details."
 msgstr ""
 
 msgid "documentation"
@@ -14107,12 +14092,12 @@ msgid ""
 "merger."
 msgstr ""
 
-#, python-format
-msgid "Reset %(name)s explicit unsubscription"
+#, python-brace-format
+msgid "Reset {name} explicit unsubscription"
 msgstr ""
 
-#, python-format
-msgid "Subscribe %(name)s"
+#, python-brace-format
+msgid "Subscribe {name}"
 msgstr ""
 
 msgid "Explicit unsubscribition has currently no effect."
@@ -14124,10 +14109,10 @@ msgstr ""
 msgid "Downloads"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "A download csv file of all users associated with this mailinglist (including "
-"name, email address and %(link)s)."
+"name, email address and {link})."
 msgstr ""
 
 msgid "Summary of subscription states"
@@ -14157,8 +14142,8 @@ msgstr ""
 msgid "Mailinglist Administration"
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Change Type"
+#, python-brace-format
+msgid "{title} – Change Type"
 msgstr ""
 
 msgid "Change Type"
@@ -14212,9 +14197,9 @@ msgstr ""
 msgid "Roster Visibility"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"'%(subscribable)s' means everyone who can freely subscribe to this list. For "
+"'{subscribable}' means everyone who can freely subscribe to this list. For "
 "lists with moderated opt-in this means only the current subscribers."
 msgstr ""
 
@@ -14273,8 +14258,8 @@ msgstr ""
 msgid "Additional Footer"
 msgstr ""
 
-#, python-format
-msgid "Preview: %(preview)sMail Subject Here"
+#, python-brace-format
+msgid "Preview: {preview}Mail Subject Here"
 msgstr ""
 
 msgid "Create New Mailinglist-Account"
@@ -14283,22 +14268,22 @@ msgstr ""
 msgid "inactive"
 msgstr ""
 
-#, python-format
-msgid "; linked with %(link)s"
+#, python-brace-format
+msgid "; linked with {link}"
 msgstr ""
 
 msgid "Mails awaiting moderation"
 msgstr ""
 
-#, python-format
-msgid "%(count)s subscriber."
-msgid_plural "%(count)s subscribers."
+#, python-brace-format
+msgid "{count} subscriber."
+msgid_plural "{count} subscribers."
 msgstr[0] ""
 msgstr[1] ""
 
-#, python-format
-msgid "%(count)s moderator."
-msgid_plural "%(count)s moderators."
+#, python-brace-format
+msgid "{count} moderator."
+msgid_plural "{count} moderators."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -14308,25 +14293,25 @@ msgstr ""
 msgid "Force mailman sync now"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Here you can find the CdE’s mailinglists, notably also those linked to "
-"events and assemblies. Further information about the "
-"%(general_mailinglists)s are provided on the CdE website."
+"events and assemblies. Further information about the {general_mailinglists} "
+"are provided on the CdE website."
 msgstr ""
 
 msgid "general mailinglists"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Mailinglist types effect who can view, administer, or join a mailinglist. "
 "Furthermore, some add implicit subscribers. For more information, see the "
-"%(documentation)s."
+"{documentation}."
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Management"
+#, python-brace-format
+msgid "{title} – Management"
 msgstr ""
 
 msgid "Manage Mailinglist"
@@ -14338,8 +14323,8 @@ msgstr ""
 msgid "IDs of the new moderators"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as moderator"
+#, python-brace-format
+msgid "Remove {name} as moderator"
 msgstr ""
 
 msgid "Subscription Requests of other users to this mailinglist."
@@ -14354,10 +14339,10 @@ msgstr ""
 msgid "There are currently no Subscription Requests pending."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "Forced subscribers cannot be unsubscribed; blocked subscribers cannot be "
-"subscribed here. Use the %(link)s site instead. People who are already "
+"subscribed here. Use the {link} site instead. People who are already "
 "subscribed are not proposed for adding."
 msgstr ""
 
@@ -14367,8 +14352,8 @@ msgstr ""
 msgid "ID of the new subscribers"
 msgstr ""
 
-#, python-format
-msgid "Remove %(name)s as subscriber"
+#, python-brace-format
+msgid "Remove {name} as subscriber"
 msgstr ""
 
 msgid ""
@@ -14395,8 +14380,8 @@ msgstr ""
 msgid "Merge"
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Message Moderation"
+#, python-brace-format
+msgid "{title} – Message Moderation"
 msgstr ""
 
 msgid "This mailing list is not moderated via CdEDB."
@@ -14436,8 +14421,8 @@ msgstr ""
 msgid "Rejection reason"
 msgstr ""
 
-#, python-format
-msgid "%(title)s – Roster"
+#, python-brace-format
+msgid "{title} – Roster"
 msgstr ""
 
 msgid "The Roster is currently only visible to Moderators and Admins."
@@ -14446,12 +14431,12 @@ msgstr ""
 msgid "Currently, these people are subscribed to this mailinglist:"
 msgstr ""
 
-#, python-format
-msgid "Mailinglist of Event %(link)s"
+#, python-brace-format
+msgid "Mailinglist of Event {link}"
 msgstr ""
 
-#, python-format
-msgid "Mailinglist of Assembly %(link)s"
+#, python-brace-format
+msgid "Mailinglist of Assembly {link}"
 msgstr ""
 
 msgid "Mailinglist Address"
@@ -14495,11 +14480,11 @@ msgstr ""
 msgid "Change E-Mail"
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
 "This mailinglist is mandatory. Therefor you are always subscribed to this "
 "list with your primary email address. To change this address go to the "
-"%(link)s in your Account-Settings."
+"{link} in your Account-Settings."
 msgstr ""
 
 msgid "corresponding site"
@@ -14597,20 +14582,20 @@ msgstr ""
 msgid "from"
 msgstr ""
 
-#, python-format
-msgid "%s from"
+#, python-brace-format
+msgid "{} from"
 msgstr ""
 
-#, python-format
-msgid "%s to"
+#, python-brace-format
+msgid "{} to"
 msgstr ""
 
-#, python-format
-msgid "Hide %(label)s"
+#, python-brace-format
+msgid "Hide {label}"
 msgstr ""
 
-#, python-format
-msgid "Show %(label)s"
+#, python-brace-format
+msgid "Show {label}"
 msgstr ""
 
 msgid "(enabled)"
@@ -14649,95 +14634,93 @@ msgstr ""
 msgid "Wrong format for api token."
 msgstr ""
 
-#, python-format
-msgid "Participant in mutually exclusive parts (%(part_list)s)."
+#, python-brace-format
+msgid "Participant in mutually exclusive parts ({part_list})."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"%(registration)s is participant in mutually exclusive parts (%(part_list)s)."
+"{registration} is participant in mutually exclusive parts ({part_list})."
 msgstr ""
 
-#, python-format
-msgid "Present at mutually exclusive parts (%(part_list)s)."
+#, python-brace-format
+msgid "Present at mutually exclusive parts ({part_list})."
 msgstr ""
 
-#, python-format
+#, python-brace-format
+msgid "{registration} is present at mutually exclusive parts ({part_list})."
+msgstr ""
+
+#, python-brace-format
+msgid "Unsynchronized course choices in synchronized tracks ({track_list})."
+msgstr ""
+
+#, python-brace-format
 msgid ""
-"%(registration)s is present at mutually exclusive parts (%(part_list)s)."
+"{registration} has unsynchrozied course choices in synchronized tracks "
+"({track_list})."
 msgstr ""
 
-#, python-format
-msgid "Unsynchronized course choices in synchronized tracks (%(track_list)s)."
+#, python-brace-format
+msgid "Not assigned to a course in {track}."
 msgstr ""
 
-#, python-format
+#, python-brace-format
+msgid "{registration} is not assigned to a course in {track}."
+msgstr ""
+
+#, python-brace-format
+msgid "Does not instruct their course ({instructed_course}) in {track}."
+msgstr ""
+
+#, python-brace-format
+msgid "{registration} (Instructor) is not assigned to this course."
+msgstr ""
+
+#, python-brace-format
 msgid ""
-"%(registration)s has unsynchrozied course choices in synchronized tracks "
-"(%(track_list)s)."
+"{registration} does not instruct their course ({instructed_course}) in "
+"{track}."
 msgstr ""
 
-#, python-format
-msgid "Not assigned to a course in %(track)s."
+#, python-brace-format
+msgid "Did not choose their assigned course ({assigned_course}) in {track}."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is not assigned to a course in %(track)s."
+#, python-brace-format
+msgid "{registration} did not choose this course."
 msgstr ""
 
-#, python-format
-msgid "Does not instruct their course (%(instructed_course)s) in %(track)s."
-msgstr ""
-
-#, python-format
-msgid "%(registration)s (Instructor) is not assigned to this course."
-msgstr ""
-
-#, python-format
+#, python-brace-format
 msgid ""
-"%(registration)s does not instruct their course (%(instructed_course)s) in "
-"%(track)s."
+"{registration} did not choose their assigned course ({assigned_course}) in "
+"{track}."
 msgstr ""
 
-#, python-format
-msgid ""
-"Did not choose their assigned course (%(assigned_course)s) in %(track)s."
+#, python-brace-format
+msgid "Has paid a negative amount ({amount_paid})."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s did not choose this course."
-msgstr ""
-
-#, python-format
-msgid ""
-"%(registration)s did not choose their assigned course (%(assigned_course)s) "
-"in %(track)s."
-msgstr ""
-
-#, python-format
-msgid "Has paid a negative amount (%(amount_paid)s)."
-msgstr ""
-
-#, python-format
-msgid "%(registration)s has paid a negative amount (%(amount_paid)s)."
+#, python-brace-format
+msgid "{registration} has paid a negative amount ({amount_paid})."
 msgstr ""
 
 msgid "Has paid without a payment date."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s has paid without a payment date."
+#, python-brace-format
+msgid "{registration} has paid without a payment date."
 msgstr ""
 
 msgid "This likely means someone entered invalid payment data."
 msgstr ""
 
-#, python-format
-msgid "Has not paid their fee (%(amount_owed)s)."
+#, python-brace-format
+msgid "Has not paid their fee ({amount_owed})."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s has not paid their fee (%(amount_owed)s)."
+#, python-brace-format
+msgid "{registration} has not paid their fee ({amount_owed})."
 msgstr ""
 
 msgid "(They are orga)."
@@ -14746,72 +14729,70 @@ msgstr ""
 msgid "Is involved but owes no fee."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is involved but owes no fee."
+#, python-brace-format
+msgid "{registration} is involved but owes no fee."
 msgstr ""
 
-#, python-format
-msgid "Owes a negative amount (%(amount_owed)s)."
+#, python-brace-format
+msgid "Owes a negative amount ({amount_owed})."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s owes a negative amount (%(amount_owed)s)."
+#, python-brace-format
+msgid "{registration} owes a negative amount ({amount_owed})."
 msgstr ""
 
-#, python-format
-msgid "Needs to be reimbursed (%(remaining_owed)s)."
+#, python-brace-format
+msgid "Needs to be reimbursed ({remaining_owed})."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s needs to be reimbursed (%(remaining_owed)s)."
+#, python-brace-format
+msgid "{registration} needs to be reimbursed ({remaining_owed})."
 msgstr ""
 
-#, python-format
-msgid "Has not fully paid their fee (remaining: %(remaining_owed)s)."
+#, python-brace-format
+msgid "Has not fully paid their fee (remaining: {remaining_owed})."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"%(registration)s has not fully paid their fee (remaining: "
-"%(remaining_owed)s)."
+"{registration} has not fully paid their fee (remaining: {remaining_owed})."
 msgstr ""
 
 msgid "Is checked in, but should not be at these times."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is checked in, but should not be at these times."
+#, python-brace-format
+msgid "{registration} is checked in, but should not be at these times."
 msgstr ""
 
 msgid "Is checked in, but was never present."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is checked in, but was never present."
+#, python-brace-format
+msgid "{registration} is checked in, but was never present."
 msgstr ""
 
-#, python-format
-msgid "Was present in %(part)s , but never checked in."
+#, python-brace-format
+msgid "Was present in {part} , but never checked in."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s was present in %(part)s, but never checked in."
+#, python-brace-format
+msgid "{registration} was present in {part}, but never checked in."
 msgstr ""
 
-#, python-format
-msgid "Will be present in %(part)s, but has not checked in yet."
+#, python-brace-format
+msgid "Will be present in {part}, but has not checked in yet."
 msgstr ""
 
-#, python-format
-msgid ""
-"%(registration)s will be present in %(part)s, but has not checked in yet."
+#, python-brace-format
+msgid "{registration} will be present in {part}, but has not checked in yet."
 msgstr ""
 
 msgid "Is present, but parental consent is missing."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is present, but parental consent is missing."
+#, python-brace-format
+msgid "{registration} is present, but parental consent is missing."
 msgstr ""
 
 msgid "Will be present in less than a month."
@@ -14820,110 +14801,107 @@ msgstr ""
 msgid "Too young for mixed lodging."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is too young for mixed lodging."
+#, python-brace-format
+msgid "{registration} is too young for mixed lodging."
 msgstr ""
 
-#, python-format
-msgid "Assigned to, but may not sleep on a camping mat in %(part)s."
+#, python-brace-format
+msgid "Assigned to, but may not sleep on a camping mat in {part}."
 msgstr ""
 
-#, python-format
-msgid "(Lodgement: %(lodgement)s)"
+#, python-brace-format
+msgid "(Lodgement: {lodgement})"
 msgstr ""
 
-#, python-format
-msgid "%(registration)s is assigned to, but may not sleep on a camping mat."
+#, python-brace-format
+msgid "{registration} is assigned to, but may not sleep on a camping mat."
 msgstr ""
 
-#, python-format
+#, python-brace-format
 msgid ""
-"%(registration)s is assigned to, but may not sleep on a camping mat in "
-"%(part)s."
+"{registration} is assigned to, but may not sleep on a camping mat in {part}."
 msgstr ""
 
 msgid "An inhabitant is assigned to, but may not sleep on a camping mat."
 msgstr ""
 
-#, python-format
-msgid "Has no lodgement in %(part)s."
+#, python-brace-format
+msgid "Has no lodgement in {part}."
 msgstr ""
 
-#, python-format
-msgid "%(registration)s has no lodgement in %(part)s."
+#, python-brace-format
+msgid "{registration} has no lodgement in {part}."
 msgstr ""
 
 msgid "Is hidden and registration is open or about to start."
 msgstr ""
 
-#, python-format
-msgid "%(course)s is hidden and registration is open or about to start."
+#, python-brace-format
+msgid "{course} is hidden and registration is open or about to start."
 msgstr ""
 
-#, python-format
-msgid "Taking place in mutually exclusive tracks (%(track_list)s)."
+#, python-brace-format
+msgid "Taking place in mutually exclusive tracks ({track_list})."
 msgstr ""
 
-#, python-format
-msgid ""
-"%(course)s is taking place in mutually exclusive tracks (%(track_list)s)."
+#, python-brace-format
+msgid "{course} is taking place in mutually exclusive tracks ({track_list})."
 msgstr ""
 
-#, python-format
-msgid "Not offered in %(track)s but has %(num)s attendees."
+#, python-brace-format
+msgid "Not offered in {track} but has {num} attendees."
 msgstr ""
 
-#, python-format
-msgid "%(course)s is not offered in %(track)s but has %(num)s attendees."
+#, python-brace-format
+msgid "{course} is not offered in {track} but has {num} attendees."
 msgstr ""
 
-#, python-format
-msgid "Cancelled but has %(num)s attendees."
+#, python-brace-format
+msgid "Cancelled but has {num} attendees."
 msgstr ""
 
-#, python-format
-msgid "%(course)s is cancelled in %(track)s but has %(num)s attendees."
+#, python-brace-format
+msgid "{course} is cancelled in {track} but has {num} attendees."
 msgstr ""
 
-#, python-format
-msgid "Too few attendees (%(num)s < %(min_size)s)."
+#, python-brace-format
+msgid "Too few attendees ({num} < {min_size})."
 msgstr ""
 
-#, python-format
-msgid "%(course)s has too few attendees (%(num)s < %(min_size)s) in %(track)s."
+#, python-brace-format
+msgid "{course} has too few attendees ({num} < {min_size}) in {track}."
 msgstr ""
 
-#, python-format
-msgid "Too many attendees (%(num)s > %(max_size)s)."
+#, python-brace-format
+msgid "Too many attendees ({num} > {max_size})."
 msgstr ""
 
-#, python-format
-msgid ""
-"%(course)s has too many attendees (%(num)s > %(max_size)s) in %(track)s."
+#, python-brace-format
+msgid "{course} has too many attendees ({num} > {max_size}) in {track}."
 msgstr ""
 
-#, python-format
-msgid "Exactly full (%(num)s = %(max_size)s)."
+#, python-brace-format
+msgid "Exactly full ({num} = {max_size})."
 msgstr ""
 
-#, python-format
-msgid "%(course)s is exactly full (%(num)s = %(max_size)s) in %(track)s."
+#, python-brace-format
+msgid "{course} is exactly full ({num} = {max_size}) in {track}."
 msgstr ""
 
-#, python-format
-msgid "%(num)s attendees but no instructors."
+#, python-brace-format
+msgid "{num} attendees but no instructors."
 msgstr ""
 
-#, python-format
-msgid "%(course)s has %(num)s attendees but no instructors in %(track)s."
+#, python-brace-format
+msgid "{course} has {num} attendees but no instructors in {track}."
 msgstr ""
 
-#, python-format
-msgid "%(num)s instructors but no attendees."
+#, python-brace-format
+msgid "{num} instructors but no attendees."
 msgstr ""
 
-#, python-format
-msgid "%(course)s has %(num)s instructors but no attendees in %(track)s."
+#, python-brace-format
+msgid "{course} has {num} instructors but no attendees in {track}."
 msgstr ""
 
 msgid "Lonely attendees"
@@ -14935,15 +14913,15 @@ msgstr ""
 msgid "Overfull lodgement."
 msgstr ""
 
-#, python-format
-msgid "%(lodgement)s is overfull in %(part)s."
+#, python-brace-format
+msgid "{lodgement} is overfull in {part}."
 msgstr ""
 
 msgid "Underfull lodgement."
 msgstr ""
 
-#, python-format
-msgid "%(lodgement)s is underfull in %(part)s."
+#, python-brace-format
+msgid "{lodgement} is underfull in {part}."
 msgstr ""
 
 msgid "Too many camping mats."
@@ -14955,8 +14933,8 @@ msgstr ""
 msgid "Mixed with non-mixing inhabitants."
 msgstr ""
 
-#, python-format
-msgid "%(lodgement)s is mixed with non-mixing inhabitants in %(part)s."
+#, python-brace-format
+msgid "{lodgement} is mixed with non-mixing inhabitants in {part}."
 msgstr ""
 
 msgid "Event fees should be collected at the Skatbank account."
@@ -14965,12 +14943,12 @@ msgstr ""
 msgid "Registration is locked."
 msgstr ""
 
-#, python-format
-msgid "External fee %(fee)s does not check 'is_member'."
+#, python-brace-format
+msgid "External fee {fee} does not check 'is_member'."
 msgstr ""
 
-#, python-format
-msgid "Non-external fee %(fee)s depends on 'is_member'."
+#, python-brace-format
+msgid "Non-external fee {fee} depends on 'is_member'."
 msgstr ""
 
 msgid "External fee does not check 'is_member'."
@@ -14979,14 +14957,14 @@ msgstr ""
 msgid "Non-external fee depends on 'is_member'."
 msgstr ""
 
-#, python-format
-msgid "Booked %(num)s membership fees. There were %(new_members)s new members."
+#, python-brace-format
+msgid "Booked {num} membership fees. There were {new_members} new members."
 msgstr ""
 
-#, python-format
-msgid "Booked %(num)s event fees for %(event)s."
+#, python-brace-format
+msgid "Booked {num} event fees for {event}."
 msgstr ""
 
-#, python-format
-msgid "Booked %(num)s reimbursements for %(event)s."
+#, python-brace-format
+msgid "Booked {num} reimbursements for {event}."
 msgstr ""

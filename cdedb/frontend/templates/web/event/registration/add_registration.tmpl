@@ -67,7 +67,7 @@
             {% for track in part['tracks'].values()|sort %}
                 {% set course_entries = courses|entries('id', 'label', include=courses_per_track[track.id]) %}
                 {{ util.form_input_select(name="track{}.course_id".format(track.id),
-                                          label=gettext("Course %s")|format(track['shortname'])
+                                          label=gettext("Course {}")|format(track['shortname'])
                                                 if ambience['event']['tracks']|length > 1  else gettext("Course"),
                                           entries=course_entries,
                                           nulloption=nbsp) }}

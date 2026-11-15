@@ -89,7 +89,7 @@
                             </form>
                         {% endif %}
                         {{ util.href(cdedblink("event/change_part_group", {'part_group_id': part_group.id}),
-                                     title=gettext("Change part group %(shortname)s")|format(shortname=part_group['shortname']),
+                                     title=gettext("Change part group {shortname}")|format(shortname=part_group['shortname']),
                                      label=util.make_icon("pen"), anid="partgroup{}_change".format(part_group.id),
                                      aclass="btn btn-sm btn-warning",
                                      readonly=not is_privileged_for('change_part_group')) }}
@@ -99,7 +99,7 @@
                             {{ util.anti_csrf_token("event/delete_part_group") }}
                             {{ util.input_submit(
                                 label=util.make_icon("trash-alt"), aclass="btn btn-sm btn-danger", icon=None,
-                                title=gettext("Delete part group %(shortname)s")|format(shortname=part_group['shortname']),
+                                title=gettext("Delete part group {shortname}")|format(shortname=part_group['shortname']),
                                 readonly=not is_privileged_for('delete_part_group')) }}
                         </form>
                     </td>
@@ -157,7 +157,7 @@
                     {% endfor %}
                     <td class="text-nowrap">
                         {{ util.href(cdedblink("event/change_track_group", {'track_group_id': track_group.id}),
-                                     title=gettext("Change track group %(shortname)s")|format(shortname=track_group['shortname']),
+                                     title=gettext("Change track group {shortname}")|format(shortname=track_group['shortname']),
                                      label=util.make_icon("pen"), anid="trackgroup{}_change".format(track_group.id),
                                      aclass="btn btn-sm btn-warning",
                                      readonly=not is_privileged_for('change_track_group')) }}
@@ -167,7 +167,7 @@
                             {{ util.anti_csrf_token("event/delete_track_group") }}
                             {{ util.input_submit(
                                 label=util.make_icon("trash-alt"), aclass="btn btn-sm btn-danger", icon=None,
-                                title=gettext("Delete track group %(shortname)s")|format(shortname=track_group['shortname']),
+                                title=gettext("Delete track group {shortname}")|format(shortname=track_group['shortname']),
                                 readonly=not is_privileged_for('delete_track_group')) }}
                             {{ util.ack_delete(gettext("The track group will be deleted. You may not be able to recreate it if registrations already exist.")) }}
                         </form>

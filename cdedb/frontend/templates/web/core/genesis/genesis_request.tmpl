@@ -46,7 +46,7 @@
             {{ util.form_input_select(name="realm", small=True, entries=realm_options,
                                       label=gettext("Rationale"), anid="realm-select") }}
             {{ util.form_input_textarea(name="notes",
-                                        label=gettext("Rationale (max. %s Characters)")|format(max_rationale),
+                                        label=gettext("Rationale (max. {} Characters)")|format(max_rationale),
                                         small=True, maxlength=max_rationale) }}
 
             <noscript>

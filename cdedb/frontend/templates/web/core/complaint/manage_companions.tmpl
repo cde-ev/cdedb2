@@ -8,7 +8,7 @@
 {% set jshint='weak' %}
 
 {% block title %}
-    {% trans involved=involved.persona|persona_name, title=gettext("Case %s")|format(ambience['case'].id) %}
+    {% trans involved=involved.persona|persona_name, title=gettext("Case {}")|format(ambience['case'].id) %}
         Manage Companions for {{ involved }} ({{ title }})
     {% endtrans %}
 {% endblock %}
@@ -17,14 +17,14 @@
     {{ util.context_heading(
         gettext("Manage Companions"),
         involved.persona|persona_name, involved.involvement_type.get_icon(), "",
-        gettext("Case %s")|format(ambience['case'].id), 'gavel', ""
+        gettext("Case {}")|format(ambience['case'].id), 'gavel', ""
     ) }}
 {% endblock %}
 
 {% block breadcrumb %}
     {{ super() }}
     {{ util.breadcrumb_link(cdedblink("core/complaint_index"), gettext("Cases")) }}
-    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case %s")|format(ambience['case'].id), icon="gavel") }}
+    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case {}")|format(ambience['case'].id), icon="gavel") }}
     {{ util.breadcrumb_link(
         "",
         involved.persona|persona_name,
@@ -77,7 +77,7 @@
                                     label='',
                                     aclass="btn btn-xs btn-danger",
                                     icon="person-walking-arrow-right",
-                                    title=gettext("Withdraw %(name)s as companion")|format(name=companion|persona_name)|s
+                                    title=gettext("Withdraw {name} as companion")|format(name=companion|persona_name)|s
                                 ) }}
                             </form>
                         {% else %}
@@ -91,7 +91,7 @@
                                     label='',
                                     aclass="btn btn-xs btn-primary",
                                     icon="person-walking-arrow-loop-left",
-                                    title=gettext("Reinstate %(name)s as companion")|format(name=companion|persona_name)|s
+                                    title=gettext("Reinstate {name} as companion")|format(name=companion|persona_name)|s
                                 ) }}
                             </form>
                         {% endif %}
@@ -105,7 +105,7 @@
                                 label='',
                                 aclass="btn btn-xs btn-danger",
                                 icon="trash-alt",
-                                title=gettext("Remove %(name)s as companion")|format(name=companion|persona_name)|s
+                                title=gettext("Remove {name} as companion")|format(name=companion|persona_name)|s
                             ) }}
                         </form>
                     </div>

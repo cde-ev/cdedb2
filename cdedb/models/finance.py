@@ -83,8 +83,8 @@ class MoneyTransfersResult:
             rs.notify(
                 "success",
                 n_(
-                    "Booked %(num)s membership fees."
-                    " There were %(new_members)s new members."
+                    "Booked {num} membership fees."
+                    " There were {new_members} new members."
                 ),
                 {
                     'num': len(self.membership_fees),
@@ -104,7 +104,7 @@ class MoneyTransfersResult:
 
             rs.notify(
                 "success",
-                n_("Booked %(num)s event fees for %(event)s."),
+                n_("Booked {num} event fees for {event}."),
                 {'num': len(booked_transfers), 'event': event.title},
             )
             headers = {
@@ -146,7 +146,7 @@ class MoneyTransfersResult:
 
             rs.notify(
                 "success",
-                n_("Booked %(num)s reimbursements for %(event)s."),
+                n_("Booked {num} reimbursements for {event}."),
                 {'num': len(reimbursements), 'event': event.title},
             )
             headers = {

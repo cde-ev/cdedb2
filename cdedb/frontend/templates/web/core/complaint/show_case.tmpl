@@ -19,7 +19,7 @@
 {% block breadcrumb %}
     {{ super() }}
     {{ util.breadcrumb_link(cdedblink("core/complaint_index"), gettext("Cases")) }}
-    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case %s")|format(ambience['case'].id),
+    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case {}")|format(ambience['case'].id),
                             icon="gavel", active=True) }}
 {% endblock %}
 
@@ -240,7 +240,7 @@
             {% endfor %}
             {% for case_id in related_cases.keys()|sort if not related_cases[case_id] %}
                 <li>
-                    {{ gettext("Case %s")|s|format(case_id) }}:
+                    {{ gettext("Case {}")|s|format(case_id) }}:
                     <strong class="text-warning">
                         {{ util.make_icon('exclamation-triangle', title=gettext("Warning")) }}
                         {{ gettext("Not shown due to own involvement or potential bias.") }}
@@ -407,7 +407,7 @@
     {% if ambience['case'].is_strongly_related(case) %}<strong>{% endif %}
         {{- util.href(
             cdedblink("core/show_case", {'case_id': case.id}),
-            gettext("Case %s")|s|format(case.id)
+            gettext("Case {}")|s|format(case.id)
         ) }}
     {%- if ambience['case'].is_strongly_related(case) %}
         </strong>

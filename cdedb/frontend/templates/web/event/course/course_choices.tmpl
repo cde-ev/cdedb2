@@ -61,7 +61,7 @@
               aria-label="{% trans %}Filter{% endtrans %}">
             <div class="p">
                 {% if ambience['event']['tracks']|length > 1 %}
-                    {% set select1 = gettext("in Track %s")|e|format(util.input_select(
+                    {% set select1 = gettext("in Track {}")|e|format(util.input_select(
                         name="track_id", nulloption=gettext("— any —"),
                         entries=ambience['event']['tracks']|entries('id', 'title'),
                         aclass="form-control input-slim input-sm", arialabel=gettext("Filter: Coursetrack"))) %}
@@ -109,21 +109,21 @@
             {% if ambience['event']['tracks']|length == 1 %}
                 {% set tracks=util.input_hidden(name="assign_track_ids", value=(ambience['event']['tracks']|list)[0]) %}
             {% else %}
-                {% set tracks='<label class="sr-only" id="input-track_ids-label">%s</label><div class="col-md-3 strip-inner-space">%s%s</div>'|s|format(
+                {% set tracks='<label class="sr-only" id="input-track_ids-label">{}</label><div class="col-md-3 strip-inner-space">{}{}</div>'|s|format(
                     gettext("Coursetracks"), gettext("in Tracks"),
                     util.input_checkboxes(name="assign_track_ids", arialabeledby="input-track_ids-label",
                                           entries=ambience['event']['tracks']|entries('id', 'title'))) %}
             {% endif %}
             <div class="row">
-                {% trans assign='<div class="col-md-1">%s</div>'|s|format(gettext("Assign")),
-                        participants='<div class="col-md-2">%s</div>'|s|format(gettext("selected participants")),
-                        course='<div class="col-md-4"><div class="form-group">%s</div><div class="form-group">%s</div></div>'|s|format(
+                {% trans assign='<div class="col-md-1">{}</div>'|s|format(gettext("Assign")),
+                        participants='<div class="col-md-2">{}</div>'|s|format(gettext("selected participants")),
+                        course='<div class="col-md-4"><div class="form-group">{}</div><div class="form-group">{}</div></div>'|s|format(
                             util.input_select(name="assign_action", anid="input-action",
                                               entries=action_entries, arialabel=gettext("Assignment Method"), sort=True),
                             util.input_select(name="assign_course_id", anid="input-course_id", entries=course_entries,
                                               nulloption=nbsp, arialabel=gettext("Assign to Course"))),
                         tracks=tracks,
-                        submit='<div class="col-md-2">%s</div>'|s|format(util.input_submit(label=gettext("Go!"))) -%}
+                        submit='<div class="col-md-2">{}</div>'|s|format(util.input_submit(label=gettext("Go!"))) -%}
                 	{{ assign }} {{ participants }} {{ course }} {{ tracks }} {{ submit }}
                 {% endtrans %}
                 <script nonce="{{ csp_nonce }}">
@@ -204,7 +204,7 @@
                     <tr class="ls-item">
                         <td>
                             {{ util.input_checkbox("registration_ids", value=reg_id, aclass="rowSelector",
-                                    arialabel=gettext("Select %s")|format(persona|persona_name(include_nickname=True))|s)
+                                    arialabel=gettext("Select {}")|format(persona|persona_name(include_nickname=True))|s)
                                     }}
                         </td>
                         <td>

@@ -80,7 +80,7 @@
                     <form action="{{ cdedblink("core/logout_all") }}" method="POST" id="logoutallform"
                           class="display-inline">
                         {{ util.anti_csrf_token('core/logout_all') }}
-                        {{ util.input_submit(label=(gettext("Log out from all (%(count)s) devices")
+                        {{ util.input_submit(label=(gettext("Log out from all ({count}) devices")
                                                     |format(count=active_session_count)),
                                              title=gettext("Logout Everywhere"), icon="power-off",
                                              aclass="btn btn-danger btn-sm") }}
@@ -431,7 +431,7 @@
                                              gettext("New Direct Debit Authorization …"), icon="euro-sign") }}
                             {% else %}
                             {{ util.output_info(
-                                gettext("You may issue a new %(direct_debit_link)s instead.")|format(
+                                gettext("You may issue a new {direct_debit_link} instead.")|format(
                                     direct_debit_link=util.href(cdedblink("cde/i25p_index"),
                                                                 gettext("Direct Debit Authorization")))|s) }}
                             {% endif %}
@@ -451,7 +451,7 @@
                                           titles=[gettext("No"), gettext("Yes")]) }}
                     {{ util.output_info(
                             gettext("The exPuls is published semi-anually printed and online. "
-                                    "You can find further information about the online version at %(link)s.")|format(
+                                    "You can find further information about the online version at {link}.")|format(
                                      link=util.href(cdedblink('cde/view_misc'),
                                                     gettext("Members") + " / " + gettext("Miscellaneous")))|s
                     ) }}

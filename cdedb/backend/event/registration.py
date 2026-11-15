@@ -1584,7 +1584,7 @@ class EventRegistrationBackend(EventBaseBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "registration",
                     "block": blockers.keys() - cascade,
@@ -1647,7 +1647,7 @@ class EventRegistrationBackend(EventBaseBackend):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "registration", "block": blockers.keys()},
                 )
         return ret
@@ -2111,7 +2111,7 @@ class EventRegistrationBackend(EventBaseBackend):
             #  event if necessary.
             rs.notify(
                 "info",
-                n_("Unbalanced event %(event_title)s."),
+                n_("Unbalanced event {event_title}."),
                 {'event_title': event.title},
             )
             self.unbalance_event(rs, event_id)

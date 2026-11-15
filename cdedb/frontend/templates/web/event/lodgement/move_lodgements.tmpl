@@ -25,7 +25,7 @@
     <form action="{{ cdedblink('event/move_lodgements') }}" method="POST" id="movelodgementsform" class="form-horizontal">
         {{ util.anti_csrf_token('event/move_lodgements') }}
         {{ util.form_input_static(gettext("Source Group"), value=ambience['group']['title'],
-                                  info=gettext("There are %(count)s lodgements in this group.")|format(count=lodgements_in_group|length)) }}
+                                  info=gettext("There are {count} lodgements in this group.")|format(count=lodgements_in_group|length)) }}
         {% for l_id in lodgements_in_group %}
             {{ util.input_hidden('lodgement_ids', l_id) }}
         {% endfor %}

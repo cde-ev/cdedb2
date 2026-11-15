@@ -27,7 +27,7 @@
         {% set aclass="panel-default" %}
         {% set anicon="info-circle" %}
     {% endif %}
-    {% call util.bootstrap_panel(title=gettext("Line %(lineno)s")|format(lineno=t_id), aclass=aclass,
+    {% call util.bootstrap_panel(title=gettext("Line {lineno}")|format(lineno=t_id), aclass=aclass,
                                  icon=anicon, anid="transaction-container{}".format(t_id)) %}
     <div class="batch-line-body">
         <div class="row">

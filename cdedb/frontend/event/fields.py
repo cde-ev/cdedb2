@@ -211,7 +211,7 @@ class EventFieldMixin(EventBaseFrontend):
             num = result[const.FieldAssociations.registration]
             rs.notify_return_code(
                 num,
-                success=n_("Deleted data from %(num)s registrations."),
+                success=n_("Deleted data from {num} registrations."),
                 info=n_("No registrations."),
                 params={"num": num},
             )
@@ -219,7 +219,7 @@ class EventFieldMixin(EventBaseFrontend):
             num = result[const.FieldAssociations.course]
             rs.notify_return_code(
                 num,
-                success=n_("Deleted data from %(num)s courses."),
+                success=n_("Deleted data from {num} courses."),
                 info=n_("No courses."),
                 params={"num": num},
             )
@@ -227,7 +227,7 @@ class EventFieldMixin(EventBaseFrontend):
             num = result[const.FieldAssociations.lodgement]
             rs.notify_return_code(
                 num,
-                success=n_("Deleted data from %(num)s lodgements."),
+                success=n_("Deleted data from {num} lodgements."),
                 info=n_("No lodgements."),
                 params={"num": num},
             )

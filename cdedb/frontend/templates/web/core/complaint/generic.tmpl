@@ -74,7 +74,7 @@
     {% if entry.all_versions|length > 1 %}
         {{ util.href(
             cdedblink("core/case_history", {'case_id': ambience['case'].id}) + "#entry"|s + entry.id|string,
-            gettext("%s previous versions.")|format(entry.all_versions|length - 1),
+            gettext("{num} previous versions.")|format(num=entry.all_versions|length - 1),
             readonly=is_locked
         ) }}
         <br />

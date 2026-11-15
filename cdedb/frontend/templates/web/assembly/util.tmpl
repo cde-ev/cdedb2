@@ -17,7 +17,7 @@
     {% if not version["dtime"] %}
         {{ util.href(cdedblink("assembly/get_attachment_version",
                                {'attachment_id': version["attachment_id"], 'version_nr': version["version_nr"]}),
-                     version["title"]|string + " " + gettext("(Version %(version)s)")|format(version=version["version_nr"]),
+                     version["title"]|string + " " + gettext("(Version {version})")|format(version=version["version_nr"]),
                      icon="file") }}
         <span class="text-muted small">[{{ version['filename'] }}]</span>
         {% if edit_right and (add or delete) %}
@@ -53,7 +53,7 @@
                             class="hide-hover display-inline">
                         {{ util.anti_csrf_token('assembly/delete_attachment_version') }}
                         {{ util.input_submit(label="", aclass="btn btn-xs btn-danger hide-hover", icon="trash-alt",
-                                title=(gettext("Delete Version %(version)s")|format(version=version['version_nr']))) }}
+                                title=(gettext("Delete Version {version}")|format(version=version['version_nr']))) }}
                         {{ util.ack_delete(gettext("The version of the attachment will be permanently deleted."), "attachment_ack_delete") }}
                     </form>
                 {% endif %}
@@ -80,9 +80,9 @@
 {% macro print_attachment_version_for_ballot(version, is_only_version=False, is_definitive_version=False) %}
     {% set link_title = version["title"]|string %}
     {% if is_definitive_version and ambience["ballot"]["is_locked"] %}
-        {% set link_title = link_title + " " + gettext("(Version %(version)s, definitive)") %}
+        {% set link_title = link_title + " " + gettext("(Version {version}, definitive)") %}
     {% elif not is_only_version %}
-        {% set link_title = link_title + " " + gettext("(Version %(version)s)") %}
+        {% set link_title = link_title + " " + gettext("(Version {version})") %}
     {% endif %}
     {{ util.href(cdedblink("assembly/get_attachment_version",
                            {'attachment_id': version["attachment_id"], 'version_nr': version["version_nr"]}),
@@ -102,7 +102,7 @@
 {% macro print_attachment_version_for_assembly(version, is_only_version=False) %}
     {% set link_title = version["title"]|string %}
     {% if not is_only_version %}
-        {% set link_title = link_title + " " + gettext("(Version %(version)s)")|format(version=version["version_nr"]) %}
+        {% set link_title = link_title + " " + gettext("(Version {version})")|format(version=version["version_nr"]) %}
     {% endif %}
     {# Here, the endpoint "get_attachment" is used to get the current version by default #}
     {{ util.href(cdedblink("assembly/get_attachment", {'attachment_id': version["attachment_id"]}),

@@ -22,7 +22,7 @@
                 {% set link = util.href(cdedblink('event/show_event',{'event_id':event['id']}), event['title'],
                         icon='chalkboard-teacher') %}
             {% else %}
-                {% set link = "%s %s"|s|format(util.make_icon('chalkboard-teacher'), event['title']) %}
+                {% set link = "{} {}"|s|format(util.make_icon('chalkboard-teacher'), event['title']) %}
             {% endif %}
             {% trans link=link %}
                 Mailinglist of Event {{ link }}
@@ -35,7 +35,7 @@
                 {% set link = util.href(cdedblink('assembly/show_assembly',{'assembly_id':assembly['id']}), assembly['title'],
                         icon='bullhorn') %}
             {% else %}
-                {% set link = "%s %s"|s|format(util.make_icon('bullhorn'), assembly['title']) %}
+                {% set link = "{} {}"|s|format(util.make_icon('bullhorn'), assembly['title']) %}
             {% endif %}
             {% trans link=link %}
                 Mailinglist of Assembly {{ link }}

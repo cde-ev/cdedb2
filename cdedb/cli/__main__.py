@@ -39,6 +39,7 @@ from cdedb.cli.util import (
 )
 from cdedb.common import CustomJSONEncoder
 from cdedb.config import Config, SecretsConfig
+from cdedb.frontend.i18n import check_catalog
 
 
 @click.group()
@@ -296,6 +297,27 @@ def apply_evolution_trial(config: Config, secrets: SecretsConfig) -> None:
 def serve_debugger_cmd() -> None:
     """Serve the cdedb using the werkzeug development server"""
     serve_debugger()
+
+
+@development.command(name="check-i18n")
+@click.option("--fail-on-error", is_flag=True)
+@pass_config
+def check_i18n_catalogs(config: Config, fail_on_error: bool) -> None:
+    """Run 'pybabel' checks on all (relevant) translation messages."""
+    repo_path: pathlib.Path = config["REPOSITORY_PATH"]
+    errors = {
+        lang: check_catalog(
+            repo_path / "i18n" / lang / "LC_MESSAGES" / "cdedb.po", repo_path
+        )
+        for lang in config["I18N_ADVERTISED_LANGUAGES"]
+    }
+    for lang, error_list in errors.items():
+        if error_list:
+            click.echo(f"{len(error_list)} errors for {lang = !s}.")
+        for error in error_list:
+            click.echo(f"[{lang}] {error}")
+    if fail_on_error:
+        sys.exit(sum(map(len, errors.values())))
 
 
 @development.command(name="execute-sql-script")

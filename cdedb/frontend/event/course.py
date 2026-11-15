@@ -616,11 +616,9 @@ class EventCourseMixin(EventBaseFrontend):
                         rs.notify(
                             "warning",
                             (
-                                n_(
-                                    "%(name)s has no %(rank)i. choice in %(track_name)s."
-                                )
+                                n_("{name} has no {rank}. choice in {track_name}.")
                                 if len(tracks) > 1
-                                else n_("%(name)s has no %(rank)i. choice.")
+                                else n_("{name} has no {rank}. choice.")
                             ),
                             {
                                 'name': persona.get_name(),
@@ -652,11 +650,9 @@ class EventCourseMixin(EventBaseFrontend):
                             tmp['tracks'][atrack_id] = {'course_id': choice}
                             break
                     else:
-                        msg = n_("No choice available for %(name)s.")
+                        msg = n_("No choice available for {name}.")
                         if len(tracks) > 1:
-                            msg = n_(
-                                "No choice available for %(name)s in %(track_name)s."
-                            )
+                            msg = n_("No choice available for {name} in {track_name}.")
                         params = {
                             'name': persona.get_name(),
                             'track_name': tracks[atrack_id].title,
@@ -669,13 +665,13 @@ class EventCourseMixin(EventBaseFrontend):
                 else:
                     rs.notify(
                         "warning",
-                        n_("Error committing changes for %(name)s."),
+                        n_("Error committing changes for {name}."),
                         {'name': persona.get_name()},
                     )
         rs.notify(
             "success" if num_committed > 0 else "warning",
             n_(
-                "Course assignment for %(num_committed)s of %(num_total)s "
+                "Course assignment for {num_committed} of {num_total} "
                 "registrations committed."
             ),
             {'num_total': len(registration_ids), 'num_committed': num_committed},

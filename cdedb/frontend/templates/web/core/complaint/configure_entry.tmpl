@@ -8,7 +8,7 @@
 {% endblock %}
 {% set jshint='weak' %}
 
-{% set case_title = gettext("Case %s")|format(ambience['case'].id) %}
+{% set case_title = gettext("Case {}")|format(ambience['case'].id) %}
 {% set new_entry = False %}
 {% set anchor = "" %}
 {% if is_revocation %}
@@ -47,7 +47,7 @@
 {% block breadcrumb %}
     {{ super() }}
     {{ util.breadcrumb_link(cdedblink("core/complaint_index"), gettext("Cases")) }}
-    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case %s")|format(ambience['case'].id),
+    {{ util.breadcrumb_link(cdedblink("core/show_case"), gettext("Case {}")|format(ambience['case'].id),
                             icon="gavel") }}
     {{ util.breadcrumb_link(cdedblink(action_target), title, active=True) }}
 {% endblock %}

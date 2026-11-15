@@ -232,15 +232,15 @@
                         update_mail=util.href(docurl("Handbuch_Email_Templates", anchor="template-genesis-updated-tmpl"), gettext("notification email")),
                         welcome_mail=util.href(docurl("Handbuch_Email_Templates", anchor="template-welcome-tmpl"), gettext("welcome email"))
                     %}
-                        When updating an existing account, the CdEDB will only send an %(update_mail)s to the user.
-                        You can choose to send the full %(welcome_mail)s instead:
+                        When updating an existing account, the CdEDB will only send an {update_mail} to the user.
+                        You can choose to send the full {welcome_mail} instead:
                     {% endtrans %}
                 </p>
                 {{ util.input_checkbox("resend_welcome_mail", gettext("Send Welcome Mail again")) }}
             {% else %}
                 <div class="text-muted" style="margin-bottom: 8px">
                     {% trans welcome_mail=util.href(docurl("Handbuch_Email_Templates", anchor="template-welcome-tmpl"), gettext("welcome email")) %}
-                        The CdEDB will automatically send a %(welcome_mail)s to the new user.
+                        The CdEDB will automatically send a {welcome_mail} to the new user.
                     {% endtrans %}
                 </div>
             {% endif %}

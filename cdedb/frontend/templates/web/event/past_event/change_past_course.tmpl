@@ -20,7 +20,7 @@
 {% endblock %}
 
 {% block heading %}
-    {{ util.context_heading(gettext("Edit course %(course)s")|format(course=ambience['pcourse']['title']),
+    {{ util.context_heading(gettext("Edit course {course}")|format(course=ambience['pcourse']['title']),
                             ambience['pevent']['title'], 'calendar-alt', gettext("Past Event")) }}
 {% endblock %}
 

@@ -378,7 +378,7 @@ class EventCourseBackend(EventBaseBackend, abc.ABC):
         cascade = affirm(set[str], cascade or set()) & blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "course",
                     "block": blockers.keys() - cascade,
@@ -470,7 +470,7 @@ class EventCourseBackend(EventBaseBackend, abc.ABC):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "course", "block": blockers.keys()},
                 )
         return ret

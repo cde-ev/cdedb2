@@ -31,7 +31,7 @@
         {% call util.notification('info') %}
             {% trans link = util.href(docurl("Handbuch_Moderator", anchor="eingeschränkte-moderatoren"),
                                       gettext("restricted moderator access"))|s %}
-                You only have %(link)s and may not change subscriptions.
+                You only have {link} and may not change subscriptions.
             {% endtrans %}
         {% endcall %}
     {% endif %}
@@ -94,7 +94,7 @@
                                 {{ util.anti_csrf_token('ml/remove_subscription_override') }}
                                 {{ util.input_hidden(name="modsubscriber_id", value=subscription_override) }}
                                 {{ util.input_submit(label='', aclass="btn btn-xs btn-danger list-button-float", icon="minus",
-                                        title=gettext("Remove %(name)s as forced subscriber")|format(
+                                        title=gettext("Remove {name} as forced subscriber")|format(
                                             name=persona|persona_name)|s) }}
                             </form>
                         {% endif %}
@@ -146,7 +146,7 @@
                                 {{ util.anti_csrf_token('ml/remove_unsubscription_override') }}
                                 {{ util.input_hidden(name="modunsubscriber_id", value=unsubscription_override) }}
                                 {{ util.input_submit(label='', aclass="btn btn-xs btn-danger list-button-float", icon="minus",
-                                        title=gettext("Remove %(name)s as blocked subscriber")|format(
+                                        title=gettext("Remove {name} as blocked subscriber")|format(
                                             name=persona|persona_name)|s) }}
                             </form>
                         {% endif %}
@@ -191,7 +191,7 @@
                                 {{ util.anti_csrf_token('ml/remove_whitelist') }}
                                 {{ util.input_hidden(name="email", value=email) }}
                                 {{ util.input_submit(label="", aclass="btn btn-xs btn-danger list-button-float", icon="minus",
-                                        title=gettext("Remove %s from Whitelist")|format(email)) }}
+                                        title=gettext("Remove {} from Whitelist")|format(email)) }}
                             </form>
                         </li>
                     {% endfor %}
@@ -236,7 +236,7 @@
                                         {{ util.anti_csrf_token('ml/reset_unsubscription') }}
                                         {{ util.input_hidden(name="unsubscription_id", value=unsubscription) }}
                                         {{ util.input_submit(label='', aclass="btn btn-xs btn-danger list-button-float", icon="trash-alt",
-                                                title=gettext("Reset %(name)s explicit unsubscription")|format(
+                                                title=gettext("Reset {name} explicit unsubscription")|format(
                                                     name=all_unsubscriptions[unsubscription]|persona_name)|s) }}
                                     </form>
                                 {% else %}
@@ -247,7 +247,7 @@
                                         {{ util.anti_csrf_token('ml/readd_subscriber') }}
                                         {{ util.input_hidden(name="subscriber_id", value=unsubscription) }}
                                         {{ util.input_submit(label='', aclass="btn btn-xs btn-success list-button-float", icon="plus",
-                                                title=gettext("Subscribe %(name)s")|format(
+                                                title=gettext("Subscribe {name}")|format(
                                                     name=all_unsubscriptions[unsubscription]|persona_name)|s) }}
                                     </form>
                                 {% endif %}

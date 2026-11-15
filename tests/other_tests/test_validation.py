@@ -97,7 +97,7 @@ class TestValidationBase(unittest.TestCase):
                         real_exception_args = cm.exception.args
                         if len(real_exception_args) > 1:
                             real_exception_args = (
-                                real_exception_args[0] % real_exception_args[1],
+                                real_exception_args[0].format(**real_exception_args[1]),
                                 *real_exception_args[2:],
                             )
                         self.assertEqual(expected_exception_args, real_exception_args)

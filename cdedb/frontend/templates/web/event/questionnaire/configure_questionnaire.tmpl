@@ -111,7 +111,7 @@
                                 "true": "{{ gettext("true") }}",
                                 "false": "{{ gettext("false") }}",
                             };
-                            let duplicate_field_error = '<div class="help-block">{{ util.make_icon('exclamation-circle') }} {{ gettext("Must not duplicate field: '%(field_name)s'") }}</div>';
+                            let duplicate_field_error = '<div class="help-block">{{ util.make_icon('exclamation-circle') }} {{ gettext("Must not duplicate field: '{field_name}'") }}</div>';
                             $("#drow-container-{{ kind.name }}")
                                 .cdedbDynamicRow({
                                     addButton: $("#drow-addbutton-{{ kind.name }}"),

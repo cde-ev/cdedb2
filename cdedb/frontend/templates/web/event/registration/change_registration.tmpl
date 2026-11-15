@@ -21,7 +21,7 @@
 {{ util.breadcrumb_link(cdedblink("event/change_registration"), gettext("Edit"), active=True) }}
 {% endblock %}
 {% block heading %}
-    {{ util.context_heading(gettext("Edit %(name)s")|format(name=persona|persona_name(include_nickname=True))|s,
+    {{ util.context_heading(gettext("Edit {name}")|format(name=persona|persona_name(include_nickname=True))|s,
                             ambience['event']['title'], 'chalkboard-teacher', gettext("Event")) }}
 {% endblock %}
 
@@ -76,7 +76,7 @@
             {% for track in ambience['event']['tracks'].values()|sort if track['part_id'] == part.id %}
                 {% set course_entries = courses|entries('id', 'label', include=courses_per_track[track.id]) %}
                 {{ util.form_input_select(name="track{}.course_id".format(track.id),
-                                          label=gettext("Course %s")|format(track['shortname'])
+                                          label=gettext("Course {}")|format(track['shortname'])
                                                 if ambience['event']['tracks']|length > 1  else gettext("Course"),
                                           entries=course_entries,
                                           nulloption=nbsp) }}

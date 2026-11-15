@@ -37,7 +37,7 @@
     <form action="{{ cdedblink('core/contact') }}" method="POST" id="contactform" class="form-horizontal protect">
         {{ util.anti_csrf_token('core/contact') }}
         {{ util.form_input_select(name="to", label=gettext("To"), entries=addresses.items(), nulloption="", small=True, wide=True,
-                                  info=gettext("Descriptions and Membership of these teams can be found on the %(website)s.")|format(
+                                  info=gettext("Descriptions and Membership of these teams can be found on the {website}.")|format(
                                       website=util.href('https://www.cde-ev.de/teams/uebersicht/', gettext("Website")))|s) }}
         {{ util.form_input_select(name="anonymous", label=gettext("Anonymity"), nulloption="", small=True, wide=True, anid="anon_switch",
                                   entries=[

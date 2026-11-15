@@ -80,7 +80,7 @@ doc:
 
 .PHONY: reload
 reload: i18n-compile venv
-	$(PYTHONBIN) -m cdedb db remove-transactions
+	$(UV) run cdedb db remove-transactions
 ifeq ($(wildcard /CONTAINER),/CONTAINER)
 	sudo apachectl restart
 	kill $$(pidof -x gunicorn) || true
@@ -119,12 +119,18 @@ $(I18NDIR)/%/LC_MESSAGES/cdedb.po: $(I18NOUTDIR)/cdedb.pot
 	msgmerge --lang=$* --update $@ $<
 	msgattrib --no-obsolete --sort-by-file -o $@ $@
 
-i18n-compile: i18n-output-dirs
+i18n-compile: i18n-output-dirs i18n-check
 i18n-compile: $(foreach lang, $(I18N_LANGUAGES), $(I18NOUTDIR)/$(lang)/LC_MESSAGES/cdedb.mo)
 
 $(I18NOUTDIR)/%/LC_MESSAGES/cdedb.mo: $(I18NDIR)/%/LC_MESSAGES/cdedb.po
-	msgfmt --verbose --check --statistics -o $@ $<
+	msgfmt -o $@ $<
 
+.PHONY: i18n-check
+i18n-check: venv
+	for lang in $(I18N_LANGUAGES) ; do \
+		msgfmt --verbose --check --statistics $(I18NDIR)/$$lang/LC_MESSAGES/cdedb.po ; \
+	done
+	$(UV) run cdedb dev check-i18n $(I18N_CHECK_OPTIONS)
 
 ###################
 # Code formatting #
@@ -221,7 +227,7 @@ template-line-length:
 	@echo ""
 
 .PHONY: lint
-lint: ruff isort
+lint: ruff isort i18n-check
 
 
 ################

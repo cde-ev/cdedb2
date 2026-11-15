@@ -345,7 +345,7 @@ class EventQueryMixin(EventBaseFrontend):
             else:
                 rs.notify(
                     "error",
-                    n_("Unknown query name: '%(query_name)s'"),
+                    n_("Unknown query name: '{query_name}'"),
                     {"query_name": query_name},
                 )
                 return self.redirect(rs, "event/show_event")

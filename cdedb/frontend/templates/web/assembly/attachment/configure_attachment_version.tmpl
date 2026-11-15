@@ -9,7 +9,7 @@
 {% set jshint = 'weak' %}
 
 {% if 'attachment_version' in ambience %}
-    {% set pagename = gettext("Edit Version %s")|format(ambience['attachment_version']['version_nr']) %}
+    {% set pagename = gettext("Edit Version {}")|format(ambience['attachment_version']['version_nr']) %}
     {% set submit_endpoint="assembly/change_attachment_version" %}
 {% else %}
     {% set pagename = gettext("Add Version") %}

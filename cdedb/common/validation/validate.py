@@ -2213,8 +2213,8 @@ def _iban(val: Any, argname: str = "iban", **kwargs: Any) -> IBAN:
                 ValueError(
                     argname,
                     n_(
-                        "Invalid length %(len)s for Country Code %(code)s."
-                        " Expexted length %(exp)s."
+                        "Invalid length {len} for Country Code {code}."
+                        " Expexted length {exp}."
                     ),
                     {
                         "len": len(val),
@@ -3210,7 +3210,7 @@ def _questionnaire_field_row(
             errs.append(
                 KeyError(
                     'field_name',
-                    n_("Unknown field name: '%(field_name)s'."),
+                    n_("Unknown field name: '{field_name}'."),
                     {"field_name": field_name},
                 )
             )
@@ -3331,7 +3331,7 @@ def _questionnaire(
             errs.append(
                 ValueError(
                     drow_basename("questionnaire", kind.name),
-                    n_("Missing role: '%(magic_role)s'."),
+                    n_("Missing role: '{magic_role}'."),
                     {"magic_role": role_class.__name__},
                 ),
             )
@@ -3343,7 +3343,7 @@ def _questionnaire(
                     errs.append(
                         ValueError(
                             drow_name("role", idx, kind.name),
-                            n_("Must not duplicate this role: '%(magic_role)s'."),
+                            n_("Must not duplicate this role: '{magic_role}'."),
                             {"magic_role": role_class.__name__},
                         ),
                     )
@@ -3422,7 +3422,7 @@ def _all_questionnaires(
                 errs.append(
                     ValueError(
                         drow_name("field_id", row_id, kind.name),
-                        n_("Must not duplicate field: '%(field_name)s'"),
+                        n_("Must not duplicate field: '{field_name}'"),
                         {'field_name': fields[field_id].field_name},
                     )
                 )
@@ -3451,7 +3451,7 @@ def _json(val: Any, argname: str = "json", **kwargs: Any) -> JSON:
     try:
         data = json.loads(val)
     except json.decoder.JSONDecodeError as e:
-        msg = n_("Invalid JSON syntax (line %(line)s, col %(col)s).")
+        msg = n_("Invalid JSON syntax (line {line}, col {col}).")
         raise ValidationSummary(
             ValueError(argname, msg, {'line': e.lineno, 'col': e.colno})
         ) from e
@@ -4560,7 +4560,7 @@ def _regex(val: Any, argname: str | None = None, **kwargs: Any) -> Regex:
         raise ValidationSummary(
             ValueError(
                 argname,
-                n_("Invalid  regular expression (position %(pos)s)."),
+                n_("Invalid  regular expression (position {pos})."),
                 {'pos': e.pos},
             )
         )
@@ -4574,7 +4574,7 @@ def _non_regex(val: Any, argname: str | None = None, **kwargs: Any) -> NonRegex:
     forbidden_chars = r'\*+?{}()[]|'
     msg = n_(
         "Must not contain any forbidden characters"
-        " (which are %(forbidden_chars)s while .^$ are allowed)."
+        " (which are {forbidden_chars} while .^$ are allowed)."
     )
     if any(char in val for char in forbidden_chars):
         raise ValidationSummary(
@@ -4604,7 +4604,7 @@ def _custom_query_filter(
             raise ValidationSummary(
                 KeyError(
                     'field',
-                    n_("Unknown field(s): %(fields)s."),
+                    n_("Unknown field(s): {fields}."),
                     {'fields': ", ".join(val['fields'] - set(query_spec))},
                 )
             )
@@ -4853,7 +4853,7 @@ def _query(val: Any, argname: str | None = None, **kwargs: Any) -> Query:
         try:
             field, operator, value = x
         except ValueError:
-            msg = n_("Invalid constraint number %(index)s")
+            msg = n_("Invalid constraint number {index}")
             errs.append(ValueError("constraints", msg, {"index": idx}))
             continue
 
@@ -4906,7 +4906,7 @@ def _query(val: Any, argname: str | None = None, **kwargs: Any) -> Query:
         try:
             field, ascending = entry
         except ValueError:
-            msg = n_("Invalid ordering condition number %(index)s")
+            msg = n_("Invalid ordering condition number {index}")
             errs.append(ValueError("order", msg, {'index': idx}))
             continue
 
@@ -5063,7 +5063,7 @@ def _enum_validator_maker[E: enum.Enum](
       name is inferred from the name of the enum.
     :param internal: If True the validator is not added to the module.
     """
-    error_msg = n_("Invalid input for the enumeration '%(enum)s'.")
+    error_msg = n_("Invalid input for the enumeration '{enum}'.")
 
     def the_validator(val: Any, argname: str | None = None, **kwargs: Any) -> E:
         if isinstance(val, anenum):
@@ -5134,7 +5134,7 @@ def _infinite_enum_validator_maker[IE: CdEIntEnum](
       name is inferred from the name of the enum.
     """
     raw_validator = _enum_validator_maker(anenum, internal=True)
-    error_msg = n_("Invalid input for the enumeration %(enum)s")
+    error_msg = n_("Invalid input for the enumeration {enum}")
 
     def the_validator(
         val: Any, argname: str | None = None, **kwargs: Any

@@ -19,7 +19,7 @@
     {{ util.breadcrumb_link(cdedblink("event/manage_inhabitants"), gettext("Manage Inhabitants"), active=True) }}
 {% endblock %}
 {% block heading %}
-    {{ util.context_heading(gettext("Inhabitants of %(lodgement)s")|format(lodgement=ambience['lodgement']['title']),
+    {{ util.context_heading(gettext("Inhabitants of {lodgement}")|format(lodgement=ambience['lodgement']['title']),
                             ambience['event']['title'], 'chalkboard-teacher', gettext("Event")) }}
 {% endblock %}
 {% block content %}
@@ -46,10 +46,10 @@
                                         {% endif -%}
                                     </td>
                                     <td>
-                                        &ensp;{{ util.input_checkbox('is_camping_mat_%s_%s'|format(part.id, registration_id), gettext("Camping Mat")) }}
+                                        &ensp;{{ util.input_checkbox('is_camping_mat_{}_{}'|format(part.id, registration_id), gettext("Camping Mat")) }}
                                     </td>
                                     <td>
-                                        &ensp;{{ util.input_checkbox('delete_%s_%s'|format(part.id, registration_id), gettext("Remove"),
+                                        &ensp;{{ util.input_checkbox('delete_{}_{}'|format(part.id, registration_id), gettext("Remove"),
                                                                 aclass="del-box") }}
                                     </td>
                                 </tr>

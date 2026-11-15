@@ -229,7 +229,7 @@ class SessionBackend:
                         f"Access using unknown {droid_class.name} token id: {token_id}."
                     )
                     raise APITokenError(
-                        n_("Unknown %(droid_name)s token."),
+                        n_("Unknown {droid_name} token."),
                         {'droid_name': droid_class.name},
                     )
 
@@ -243,13 +243,13 @@ class SessionBackend:
                     )
                     if token.rtime:
                         raise APITokenError(
-                            n_("This %(droid_name)s token has been revoked."),
+                            n_("This {droid_name} token has been revoked."),
                             {'droid_name': droid_class.name},
                         )
                     else:
                         raise APITokenError(
                             n_(
-                                "Could not verify %(droid_name)s token."
+                                "Could not verify {droid_name} token."
                                 " This could be the result of a misconfigured"
                                 " offline instance."
                             ),
@@ -260,7 +260,7 @@ class SessionBackend:
                         f"Invalid secret for {droid_class.name} token {token}."
                     )
                     raise APITokenError(
-                        n_("Invalid %(droid_name)s token."),
+                        n_("Invalid {droid_name} token."),
                         {'droid_name': droid_class.name},
                     )
                 if now() > token.etime:
@@ -268,7 +268,7 @@ class SessionBackend:
                         f"Access using expired {droid_class.name} token {token}."
                     )
                     raise APITokenError(
-                        n_("This %(droid_name)s token has expired."),
+                        n_("This {droid_name} token has expired."),
                         {'droid_name': droid_class.name},
                     )
 

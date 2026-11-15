@@ -196,7 +196,7 @@ class EventLowLevelBackend(AbstractBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "course track",
                     "block": blockers.keys() - cascade,
@@ -246,7 +246,7 @@ class EventLowLevelBackend(AbstractBackend):
             )
         else:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {"type": "course track", "block": blockers.keys()},
             )
         return ret
@@ -494,7 +494,7 @@ class EventLowLevelBackend(AbstractBackend):
         cascade = affirm(set[str], cascade) & blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "event part",
                     "block": blockers.keys() - cascade,
@@ -542,7 +542,7 @@ class EventLowLevelBackend(AbstractBackend):
             )
         else:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {"type": "event part", "block": blockers.keys()},
             )
         return ret
@@ -743,7 +743,7 @@ class EventLowLevelBackend(AbstractBackend):
         cascade = affirm(set[str], cascade or set()) & blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),  # pragma: no cover
+                n_("Deletion of {type} blocked by {block}."),  # pragma: no cover
                 {
                     "type": "part group",
                     "block": blockers.keys() - cascade,
@@ -791,7 +791,7 @@ class EventLowLevelBackend(AbstractBackend):
             )
         else:
             raise ValueError(  # pragma: no cover
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {"type": "part group", "block": blockers.keys()},
             )
         return ret
@@ -843,7 +843,7 @@ class EventLowLevelBackend(AbstractBackend):
         cascade = affirm(set[str], cascade or set()) & blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),  # pragma: no cover
+                n_("Deletion of {type} blocked by {block}."),  # pragma: no cover
                 {
                     "type": "track group",
                     "block": blockers.keys() - cascade,
@@ -881,7 +881,7 @@ class EventLowLevelBackend(AbstractBackend):
             )
         else:
             raise ValueError(  # pragma: no cover
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {"type": "track group", "block": blockers.keys()},
             )
         return ret
@@ -1095,7 +1095,7 @@ class EventLowLevelBackend(AbstractBackend):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "event field",
                     "block": blockers.keys() - cascade,
@@ -1160,7 +1160,7 @@ class EventLowLevelBackend(AbstractBackend):
             )
         else:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {"type": "event part", "block": blockers.keys()},
             )
 

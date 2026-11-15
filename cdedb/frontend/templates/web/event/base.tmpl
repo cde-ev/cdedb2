@@ -39,7 +39,7 @@
             form
                 .find("input")
                 .cdedbSearchRegistration(
-                    '{{ (cdedblink('event/select_registration')|e) + ('?kind=orga_registration&aux='|s) + (values['event_id']|e) + ('&phrase=%s'|s) }}',
+                    '{{ (cdedblink('event/select_registration')|e) + ('?kind=orga_registration&aux='|s) + (values['event_id']|e) + ('&phrase={}'|s) }}',
                     [], true, false, "{{ gettext("Registration Quick-Access") }}",
                 )
                 .on("change", function() {

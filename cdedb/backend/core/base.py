@@ -1368,7 +1368,7 @@ class CoreBaseBackend(AbstractBackend):
             note = change["notes"] or "Admin-Privilegien geändert."
             if change['status'] != const.PrivilegeChangeStati.pending:
                 raise ValueError(
-                    n_("Invalid privilege change state: %(status)s."),
+                    n_("Invalid privilege change state: {status}."),
                     {"status": change["status"]},
                 )
             if change_status == const.PrivilegeChangeStati.approved:
@@ -2213,7 +2213,7 @@ class CoreBaseBackend(AbstractBackend):
                 unmoderated_mailinglists = moderated_mailinglists - ml_ids
                 if unmoderated_mailinglists:
                     raise ArchiveError(
-                        n_("Sole moderator of a mailinglist %(ml_ids)s."),
+                        n_("Sole moderator of a mailinglist {ml_ids}."),
                         {'ml_ids': unmoderated_mailinglists},
                     )
             #

@@ -36,7 +36,7 @@
         </div>
         {% if user.admin_views.has(AdminViews.event_list) %}
         <div class="col-sm-3 small">
-            {{ util.href(querylink(event['id']), gettext("%s Registrations")|s|format(events_registrations[event.id]),
+            {{ util.href(querylink(event['id']), gettext("{count} Registrations")|format(count=events_registrations[event.id]),
                          readonly=not user.admin_views.has(AdminViews.event_mgmt) or not is_privileged(enums['EventPrivileges'].registrations_read, event_id=event.id)) }},
             {% trans count=event['orgas']|length %}
                 {{ count }} Orga

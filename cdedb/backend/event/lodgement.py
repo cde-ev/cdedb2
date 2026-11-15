@@ -173,7 +173,7 @@ class EventLodgementBackend(EventBaseBackend, abc.ABC):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "lodgement group",
                     "block": blockers.keys() - cascade,
@@ -206,7 +206,7 @@ class EventLodgementBackend(EventBaseBackend, abc.ABC):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "lodgement group", "block": blockers.keys()},
                 )
         return ret
@@ -447,7 +447,7 @@ class EventLodgementBackend(EventBaseBackend, abc.ABC):
         cascade &= blockers.keys()
         if blockers.keys() - cascade:
             raise ValueError(
-                n_("Deletion of %(type)s blocked by %(block)s."),
+                n_("Deletion of {type} blocked by {block}."),
                 {
                     "type": "lodgement",
                     "block": blockers.keys() - cascade,
@@ -480,7 +480,7 @@ class EventLodgementBackend(EventBaseBackend, abc.ABC):
                 )
             else:
                 raise ValueError(
-                    n_("Deletion of %(type)s blocked by %(block)s."),
+                    n_("Deletion of {type} blocked by {block}."),
                     {"type": "lodgement", "block": blockers.keys()},
                 )
         return ret
