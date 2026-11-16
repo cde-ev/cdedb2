@@ -1345,6 +1345,18 @@ class TestCdEFrontend(FrontendTest):
             if index not in exceptions:
                 with self.subTest(i=index):
                     self.assertEqual(expectation[index].strip(), line.strip())
+        self.assertIn(b"Berta", self.response.body)
+        self.assertIn(b"Petra", self.response.body)
+        # be sure that sepa-XML for one person only contains one transaction
+        self.get('/cde/user/42/lastschrift')
+        f = self.response.forms["downloadsepapainform"]
+        self.submit(f)
+        self.assertEqual(
+            self.response.headers["Content-Disposition"],
+            "attachment; filename=i25p_semester43_persona42.xml",
+        )
+        self.assertNotIn(b"Berta", self.response.body)
+        self.assertIn(b"Petra", self.response.body)
 
         # finalize
         self.get("/cde/lastschrift")
