@@ -78,7 +78,9 @@
                 {% endif %}
             </dd>
         {% endif %}
-        {% if ambience['event'].registration_start is not none and ambience['event'].is_registration_approved %}
+        {% if ambience['event'].registration_start is not none
+                and (ambience['event'].is_registration_approved or is_privileged_for("event/change_event"))
+        %}
             <dt title="{% trans %}Registration{% endtrans %}">
                 {% trans %}Registration{% endtrans %}
             </dt>
@@ -107,6 +109,9 @@
                             {% endtrans %}
                         {% endif %}
                     {% endif %}
+                {% endif %}
+                {% if not ambience['event'].is_registration_approved %}
+                    <span class="text-warning">{% trans %}Registration is locked.{% endtrans %}</span>
                 {% endif %}
             </dd>
         {% endif %}

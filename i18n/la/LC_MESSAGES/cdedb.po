@@ -13738,6 +13738,10 @@ msgid "(Afterwards late registration open)"
 msgstr "(recte ad %(date)s annuntiari potest, posterius annuntiari potest)"
 
 #, fuzzy
+msgid "Registration is locked."
+msgstr "annuntiari potest."
+
+#, fuzzy
 msgid "Manage Orgas"
 msgstr "tabellae epistularum electronicarum moderatae"
 
@@ -16932,10 +16936,6 @@ msgstr ""
 
 msgid "Event fees should be collected at the Skatbank account."
 msgstr ""
-
-#, fuzzy
-msgid "Registration is locked."
-msgstr "annuntiari potest."
 
 #, fuzzy, python-brace-format
 msgid "External fee {fee} does not check 'is_member'."

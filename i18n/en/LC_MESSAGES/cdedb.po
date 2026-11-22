@@ -12053,6 +12053,9 @@ msgstr ""
 msgid "(Afterwards late registration open)"
 msgstr ""
 
+msgid "Registration is locked."
+msgstr ""
+
 msgid "Manage Orgas"
 msgstr ""
 
@@ -14947,9 +14950,6 @@ msgid "{lodgement} is mixed with non-mixing inhabitants in {part}."
 msgstr ""
 
 msgid "Event fees should be collected at the Skatbank account."
-msgstr ""
-
-msgid "Registration is locked."
 msgstr ""
 
 #, python-brace-format
