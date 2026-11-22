@@ -82,10 +82,17 @@
         </p>
     {% else %}
         <p>
+        {% if ambience['event']['orga_address'] %}
+            {% trans contact_orga_mail=util.href(util.mailto(ambience['event']['orga_address']), gettext("Please contact the Orgas per E-Mail")) %}
+                Registration has ended, therefore no more changes are possible.
+                {{ contact_orga_mail }}, if you need to change something about your registration.
+            {% endtrans %}
+        {% else %}
             {% trans %}
                 Registration has ended, therefore no more changes are possible.
                 Please contact the Orgas per E-Mail, if you need to change something about your registration.
             {% endtrans %}
+        {% endif %}
         </p>
     {% endif %}
 

@@ -14667,6 +14667,17 @@ msgstr "Fragebogen"
 msgid "Changes can be made until the registration end ({date})."
 msgstr "Änderungen sind bis zum Anmeldeschluss ({date}) möglich."
 
+msgid "Please contact the Orgas per E-Mail"
+msgstr "Bitte wende dich per Mail an die Orgas"
+
+#, python-brace-format
+msgid ""
+"Registration has ended, therefore no more changes are possible. "
+"{contact_orga_mail}, if you need to change something about your registration."
+msgstr ""
+"Da der Anmeldeschluss vorbei ist, sind keine Änderungen mehr möglich. "
+"{contact_orga_mail}, falls du etwas ändern musst."
+
 msgid ""
 "Registration has ended, therefore no more changes are possible. Please "
 "contact the Orgas per E-Mail, if you need to change something about your "

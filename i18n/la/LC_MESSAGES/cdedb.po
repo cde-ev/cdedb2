@@ -15484,6 +15484,16 @@ msgstr "Interrogatio"
 msgid "Changes can be made until the registration end ({date})."
 msgstr "(recte ad %(date)s, posterius ad %(date2)s annuntiari potest)"
 
+#, fuzzy
+msgid "Please contact the Orgas per E-Mail"
+msgstr "inscriptionem electronicam muta"
+
+#, python-brace-format
+msgid ""
+"Registration has ended, therefore no more changes are possible. "
+"{contact_orga_mail}, if you need to change something about your registration."
+msgstr ""
+
 msgid ""
 "Registration has ended, therefore no more changes are possible. Please "
 "contact the Orgas per E-Mail, if you need to change something about your "
