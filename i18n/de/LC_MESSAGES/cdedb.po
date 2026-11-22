@@ -6213,6 +6213,13 @@ msgstr "Veranstaltung gelöscht."
 msgid "Registration already approved."
 msgstr "Anmeldung ist bereits freigeschaltet."
 
+msgid ""
+"Event is not publicly visible yet and only accessible via direct link. You "
+"can change this at the configuration page."
+msgstr ""
+"Die Veranstaltung ist nicht öffentlich sichtbar und nur über direkten Link "
+"erreichbar. Du kannst das auf der Konfigurations-Seite ändern."
+
 msgid "Registration already unapproved."
 msgstr "Anmeldung ist bereits gesperrt."
 

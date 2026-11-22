@@ -6059,6 +6059,11 @@ msgstr ""
 msgid "Registration already approved."
 msgstr ""
 
+msgid ""
+"Event is not publicly visible yet and only accessible via direct link. You "
+"can change this at the configuration page."
+msgstr ""
+
 msgid "Registration already unapproved."
 msgstr ""
 

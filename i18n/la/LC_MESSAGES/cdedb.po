@@ -7003,6 +7003,11 @@ msgstr "eventus"
 msgid "Registration already approved."
 msgstr "eventus"
 
+msgid ""
+"Event is not publicly visible yet and only accessible via direct link. You "
+"can change this at the configuration page."
+msgstr ""
+
 #, fuzzy
 msgid "Registration already unapproved."
 msgstr "eventus"
