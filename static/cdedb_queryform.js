@@ -283,6 +283,10 @@
             case 21: //lessequal
             case 24: //greaterequal
             case 25: //equal
+            case 30: //lessornull
+            case 31: //lessequalornull
+            case 33: //greaterornull
+            case 34: //greaterequalornull
             case 101: //ranged_at
             case 102: //ranged_notat
                 var changeFunction = function() {
