@@ -91,12 +91,6 @@ gunicorn = "1 day"
 passlib = "1 day"
 werkzeug = "1 day"
 
-# Allow specific pillow patch.
-pillow = "2026-10-17"
-# Indirect dependency with important security fix.
-# TODO: remove both once regular exclude-newer period has passed.
-certifi = "2026-10-21"
-
 # We only use this internally so this isn't critical.
 #  Renovate doesn't know that though and this reduces PR spam.
 cryptography = "1 day"
