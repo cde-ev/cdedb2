@@ -42,7 +42,7 @@
             load: function(query, callback) {
                 if (!query.length) return callback();
                 $.ajax({
-                    url: url.replace('%s',encodeURIComponent(query)),
+                    url: url.replace('{}',encodeURIComponent(query)),
                     type: 'GET',
                     error: function() {
                         callback();
