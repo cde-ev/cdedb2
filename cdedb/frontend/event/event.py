@@ -1937,7 +1937,7 @@ class EventEventMixin(EventBaseFrontend):
                     "warning",
                     n_(
                         "Event is not publicly visible yet and only accessible via"
-                        " direct link. You can change this at the configuration page."
+                        " direct link."
                     ),
                 )
         return self.redirect(rs, "event/show_event")
