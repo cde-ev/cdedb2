@@ -28,7 +28,7 @@
             {% if ambience['privilege_change'][admin_role.marker] is not none %}
                 <div class="row">
                     <label class="col-sm-3">
-                        {{ gettext(admin_role) }}
+                        {{ gettext(admin_role|string) }}
                     </label>
                     <div class="col-sm-4">
                         {{ util.deko_checkbox(
