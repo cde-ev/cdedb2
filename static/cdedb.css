@@ -1534,3 +1534,25 @@ span.fag {
         margin-bottom: 2px;
     }
 }
+
+.message-list {
+    table.table-layout-fixed th {
+        width: 80px
+    }
+}
+.message-details {
+    pre {
+        width: fit-content;
+        white-space: pre-line;
+    }
+    .table pre {
+        padding: 1px 4px;
+        margin-bottom: 0;
+    }
+    details>pre {
+        margin-bottom: 0;
+    }
+    details[open]::details-content {
+        margin-bottom: 5px;
+    }
+}

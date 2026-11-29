@@ -35,12 +35,12 @@
              it is not only accepted, but its author can write emails without moderation in the future.
          {% endtrans %}
         </p>
-        {% if held %}
+        {% if messages %}
             <form action="{{ cdedblink('ml/message_moderation_multi') }}" method="POST" id="moderateallform">
                 <p>
                     {{ util.anti_csrf_token('ml/message_moderation_multi') }}
-                    {% for email in held %}
-                        {{ util.input_hidden("request_ids", email.request_id) }}
+                    {% for msg in messages %}
+                        {{ util.input_hidden("request_ids", msg.request_id) }}
                     {% endfor %}
                     {% for action, label, icon, coloring in (
                             ('accept', gettext('Accept All'), 'check', 'success'),
@@ -50,49 +50,58 @@
                     {% endfor %}
                 </p>
             </form>
-            <ul>
-                {% for email in held %}
-                    <li class="hide-hover-container clearfix-after">
-                        {{ email.sender }} / {{ email.subject }}
-                        <br />
-                        {% trans %}Filter Reason:{% endtrans %} {{ email.reason }}
-                        <br />
+            <div class="list-group list-group-hover list-group-condensed message-list">
+                {% for msg in messages %}
+                    <div class="list-group-item">
+                        {{ util.email_summary(msg.message, msg.reason) }}
+                        <div class="message-details">
+                            <details>
+                                <summary class="btn btn-default mosp">
+                                    Body
+                                </summary>
+                                <pre>
+                                    {{- msg.message.body -}}
+                                </pre>
+                            </details>
+                            <details>
+                                <summary class="btn btn-default mosp">
+                                    Other Headers
+                                </summary>
+                                {{ util.show_email_headers(
+                                    msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
+                            </details>
+                        </div>
                         <form action="{{ cdedblink('ml/message_moderation') }}"
                                   method="POST"
-                                  id="msg{{ email.request_id }}"
+                                  id="msg{{ msg.request_id }}"
                                   class="hide-hover display-inline">
                             {{ util.anti_csrf_token('ml/message_moderation') }}
-                            {{ util.input_hidden(name="request_id", value=email.request_id) }}
-                            {{ util.input_hidden(name="sender", value=email.sender) }}
-                            <div class="button-par">
+                            {{ util.input_hidden(name="request_id", value=msg.request_id) }}
+                            {{ util.input_hidden(name="sender", value=msg.message.From) }}
+                            <div class="par">
                                 {{ util.input_submit(label=gettext('Whitelist_[[verb]]'), icon='plus',
                                                      value='whitelist', name="action",
                                                      aclass=("btn btn-sm btn-success"),
-                                                     readonly=(email.sender in ambience["mailinglist"].whitelist)) }}
+                                                     readonly=(msg.message.From in ambience["mailinglist"].whitelist)) }}
                                 {{ util.input_submit(label=gettext('Accept'), icon='check', value='accept',
                                                      name="action", aclass=("btn btn-sm btn-success")) }}
                                 {{ util.input_submit(label=gettext('Reject'), icon='reply', value='reject',
                                                      name="action", aclass=("btn btn-sm btn-warning"),
-                                                     anid=('mlmod-button-reject-' + (email.request_id | string))) }}
+                                                     anid=('mlmod-button-reject-' + (msg.request_id | string))) }}
                                 {{ util.input_submit(label=gettext('Discard'), icon='trash-alt', value='discard',
                                                      name="action", aclass=("btn btn-sm btn-danger")) }}
                             </div>
                             <div>
                                 {{ util.input_textarea('reason', aclass='form-control  input-sm', rows=2,
-                                                       anid=('mlmod-noscript-reason-' + (email.request_id | string))) }}
+                                                       anid=('mlmod-noscript-reason-' + (msg.request_id | string))) }}
                             </div>
                             <script nonce="{{ csp_nonce }}">
-                                $(document).ready(function() {mlmod_bind_modal({{email.request_id}})});
+                                $(document).ready(function() {mlmod_bind_modal({{msg.request_id}})});
                             </script>
                         </form>
-
-                        <details>
-                            <summary>{% trans %}Message details{% endtrans %}</summary>
-                            <pre>{{ email.msg }}</pre>
-                        </details>
-                    </li>
+                    </div>
                 {% endfor %}
-            </ul>
+            </div>
         {% else %}
             <p>{% trans %}No held messages.{% endtrans %}</p>
         {% endif %}

@@ -8,12 +8,15 @@ import datetime
 import decimal
 import email
 import email.headerregistry
+import email.policy
 import logging
 import pathlib
 import re
 from enum import auto
 from secrets import token_urlsafe
 from typing import Any, ClassVar, NotRequired, Self, TypedDict, cast
+
+import mailmanclient.restobjects.held_message
 
 import cdedb.common.validation.types as vtypes
 import cdedb.database.constants as const
@@ -949,7 +952,7 @@ class DebugEmail:
 
     body: str = dataclasses.field(metadata={"important": False})
 
-    filename: str = dataclasses.field(metadata={"important": False})
+    filename: str | None = dataclasses.field(metadata={"important": False})
 
     @classmethod
     def _important_header_keys(cls) -> list[str]:
@@ -966,12 +969,26 @@ class DebugEmail:
     @classmethod
     def from_file(cls, path: pathlib.Path) -> Self | pathlib.Path:
         try:
-            raw = path.read_bytes()
+            message = email.message_from_bytes(
+                path.read_bytes(), policy=email.policy.default
+            )
+            filename = path.stem
         except (FileNotFoundError, PermissionError):
             return path
+        return cls.from_message(message, filename=filename)
 
-        message = email.message_from_bytes(raw)
+    @classmethod
+    def from_data(cls, data: str | bytes) -> Self:
+        if isinstance(data, str):
+            message = email.message_from_string(data, policy=email.policy.default)
+        else:
+            message = email.message_from_bytes(data, policy=email.policy.default)
+        return cls.from_message(message)
 
+    @classmethod
+    def from_message(
+        cls, message: email.message.EmailMessage, *, filename: str | None = None
+    ) -> Self:
         hr = email.headerregistry.HeaderRegistry()
         headers: _Headers = {k: hr(k, v) for k, v in message.items()}  # type: ignore[assignment]
 
@@ -987,8 +1004,12 @@ class DebugEmail:
                 for k, v in headers.items()
                 if k not in cls._important_header_keys()
             },
-            body=cast(bytes, message.get_payload(decode=True)).decode(),
-            filename=path.stem,
+            body=(
+                body_part.get_content()
+                if (body_part := message.get_body(["plain", "html"]))
+                else ""
+            ),
+            filename=filename,
         )
 
     def get_sortkey(self) -> Sortkey:
@@ -1001,4 +1022,28 @@ class DebugEmail:
         # Ensure natural sort. See xsorted for details.
         return tuple(map(collate, self.get_sortkey())) < tuple(
             map(collate, other.get_sortkey())
+        )
+
+
+@dataclasses.dataclass(kw_only=True)
+class HeldMessage:
+    request_id: int
+    reason: str
+    message: DebugEmail
+
+    mailman_message: mailmanclient.restobjects.held_message.HeldMessage
+
+    @property
+    def important_headers(self) -> dict[str, str]:
+        return {"Reason": self.reason, **self.message.important_headers}
+
+    @classmethod
+    def from_mailman(
+        cls, mm_msg: mailmanclient.restobjects.held_message.HeldMessage
+    ) -> Self:
+        return cls(
+            request_id=mm_msg.request_id,
+            reason=mm_msg.reason,
+            message=DebugEmail.from_data(mm_msg.msg),
+            mailman_message=mm_msg,
         )

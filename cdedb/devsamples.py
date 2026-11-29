@@ -59,10 +59,10 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: kassenwart@example.cde
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: Finanzbericht
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
 X-MailFrom: lokalleiter.cde.bonn@gmail.com
@@ -128,10 +128,10 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: illuminati@example.cde
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: Verschwurbelung
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
 X-MailFrom: lokalleiter.cde.bonn@gmail.com
@@ -198,10 +198,10 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: nigerian_prince@example.cde
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: unerwartetes Erbe
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
 X-MailFrom: lokalleiter.cde.bonn@gmail.com

@@ -1223,3 +1223,63 @@ mailto:
         </div>
     {% endif %}
 {% endmacro %}
+
+{% macro email_summary(msg, reason=None) %}
+    <table class="table table-layout-fixed table-condensed table-borderless nosp no-upper-border">
+        <tr>
+            <th>Date</th>
+            <td>{{ msg.Date|datetime(lang=lang) }}</td>
+            <th>From</th>
+            <td>{{ msg.From }}</td>
+        </tr>
+        <tr>
+            <th>Subject</th>
+            <td colspan="3">{{ msg.Subject }}</td>
+        </tr>
+        {% if msg.To %}
+        <tr>
+            <th>To</th>
+            <td colspan="3">{{ msg.To }}</td>
+        </tr>
+        {% endif %}
+        {% if msg.CC %}
+        <tr>
+            <th>CC</th>
+            <td colspan="3">{{ msg.message.CC }}</td>
+        </tr>
+        {% endif %}
+        {% if msg.BCC %}
+        <tr>
+            <th>BCC</th>
+            <td colspan="3">{{ msg.BCC }}</td>
+        </tr>
+        {% endif %}
+        {% if reason %}
+        <tr>
+            <th>Reason</th>
+            <td colspan="3">{{ reason }}</td>
+        </tr>
+        {% endif %}
+    </table>
+{% endmacro %}
+
+{% macro show_email_headers(headers, table_class="") %}
+    <table class="table nosp {{ table_class }}">
+        {%- for header, value in headers.items() if value %}
+            <tr>
+                <th>
+                    {{ header }}
+                </th>
+                <td>
+                    {% if header == "Date" %}
+                        {{ value|datetime(lang=lang) }}
+                    {% else %}
+                        <pre>
+                            {{- value -}}
+                        </pre>
+                    {% endif %}
+                </td>
+            </tr>
+        {%- endfor -%}
+    </table>
+{% endmacro %}
