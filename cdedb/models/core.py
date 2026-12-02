@@ -951,6 +951,7 @@ class DebugEmail:
     )
 
     body: str = dataclasses.field(metadata={"important": False})
+    body_html: str = dataclasses.field(metadata={"important": False})
 
     filename: str | None = dataclasses.field(metadata={"important": False})
 
@@ -1006,7 +1007,12 @@ class DebugEmail:
             },
             body=(
                 body_part.get_content()
-                if (body_part := message.get_body(["plain", "html"]))
+                if (body_part := message.get_body(["plain"]))
+                else ""
+            ),
+            body_html=(
+                body_part.get_content()
+                if (body_part := message.get_body(["html"]))
                 else ""
             ),
             filename=filename,

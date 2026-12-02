@@ -54,9 +54,7 @@
                 {% for msg in messages %}
                     <div class="list-group-item hide-hover-container">
                         {{ util.email_summary(msg.message, msg.reason) }}
-                        <form action="{{ cdedblink('ml/message_moderation') }}"
-                                  method="POST"
-                                  id="msg{{ msg.request_id }}">
+                        <form action="{{ cdedblink('ml/message_moderation') }}" method="POST" id="msg{{ msg.request_id }}">
                             {{ util.anti_csrf_token('ml/message_moderation') }}
                             {{ util.input_hidden(name="request_id", value=msg.request_id) }}
                             {{ util.input_hidden(name="sender", value=msg.message.From) }}
@@ -79,14 +77,41 @@
                                                        anid=('mlmod-noscript-reason-' + (msg.request_id | string))) }}
                             </div>
                             <div class="message-details mosp">
-                                <details>
-                                    <summary class="btn btn-default mosp">
-                                        Body
-                                    </summary>
-                                    <pre>
-                                        {{- msg.message.body -}}
-                                    </pre>
-                                </details>
+                                {% if msg.message.body %}
+                                    <details>
+                                        <summary class="btn btn-default mosp">
+                                            Body
+                                        </summary>
+                                        <pre>
+                                            {{- msg.message.body -}}
+                                        </pre>
+                                    </details>
+                                {% endif %}
+                                {% if msg.message.body_html %}
+                                    <details>
+                                        <summary class="btn btn-default mosp">
+                                            Body (HTML-Source)
+                                        </summary>
+                                        <pre>
+                                            {{- msg.message.body_html -}}
+                                        </pre>
+                                        {% if not msg.message.body and ambience["mailinglist"].convert_html %}
+                                            <div class="text-info">
+                                                {{ util.make_icon("info-circle") }}
+                                                {% trans %}
+                                                    This message will be converted before being sent to the list.
+                                                {% endtrans %}
+                                            </div>
+                                        {% elif ambience["mailinglist"].convert_html %}
+                                            <div class="text-info">
+                                                {{ util.make_icon("info-circle") }}
+                                                {% trans %}
+                                                    Only the plaintext version above will be sent to the list.
+                                                {% endtrans %}
+                                            </div>
+                                        {% endif %}
+                                    </details>
+                                {% endif %}
                                 <details>
                                     <summary class="btn btn-default mosp">
                                         Other Headers

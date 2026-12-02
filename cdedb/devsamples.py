@@ -141,11 +141,6 @@ Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
 X-Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
 
 --00000000000095e6f305b6843107
-Content-Type: text/plain; charset="UTF-8"
-
-Test-Mail
-
---00000000000095e6f305b6843107
 Content-Type: text/html; charset="UTF-8"
 
 <div dir="ltr">Test-Mail</div>
@@ -214,11 +209,6 @@ X-Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
 Content-Type: text/plain; charset="UTF-8"
 
 Test-Mail
-
---00000000000095e6f305b6843107
-Content-Type: text/html; charset="UTF-8"
-
-<div dir="ltr">Test-Mail</div>
 
 --00000000000095e6f305b6843107--
 """.strip(),
