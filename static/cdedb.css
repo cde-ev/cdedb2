@@ -1542,6 +1542,14 @@ span.fag {
     details[open]::details-content {
         margin-top: 5px;
     }
+    .row {
+        margin-left: 0px;
+        margin-right: 0px;
+
+        & * {
+            padding-left: 0px;
+        }
+    }
 }
 .message-details {
     pre {
