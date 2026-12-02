@@ -52,33 +52,15 @@
             </form>
             <div class="list-group list-group-hover list-group-condensed message-list">
                 {% for msg in messages %}
-                    <div class="list-group-item">
+                    <div class="list-group-item hide-hover-container">
                         {{ util.email_summary(msg.message, msg.reason) }}
-                        <div class="message-details">
-                            <details>
-                                <summary class="btn btn-default mosp">
-                                    Body
-                                </summary>
-                                <pre>
-                                    {{- msg.message.body -}}
-                                </pre>
-                            </details>
-                            <details>
-                                <summary class="btn btn-default mosp">
-                                    Other Headers
-                                </summary>
-                                {{ util.show_email_headers(
-                                    msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
-                            </details>
-                        </div>
                         <form action="{{ cdedblink('ml/message_moderation') }}"
                                   method="POST"
-                                  id="msg{{ msg.request_id }}"
-                                  class="hide-hover display-inline">
+                                  id="msg{{ msg.request_id }}">
                             {{ util.anti_csrf_token('ml/message_moderation') }}
                             {{ util.input_hidden(name="request_id", value=msg.request_id) }}
                             {{ util.input_hidden(name="sender", value=msg.message.From) }}
-                            <div class="par">
+                            <div class="button-par mosp hide-hover">
                                 {{ util.input_submit(label=gettext('Whitelist_[[verb]]'), icon='plus',
                                                      value='whitelist', name="action",
                                                      aclass=("btn btn-sm btn-success"),
@@ -90,10 +72,28 @@
                                                      anid=('mlmod-button-reject-' + (msg.request_id | string))) }}
                                 {{ util.input_submit(label=gettext('Discard'), icon='trash-alt', value='discard',
                                                      name="action", aclass=("btn btn-sm btn-danger")) }}
+
                             </div>
                             <div>
                                 {{ util.input_textarea('reason', aclass='form-control  input-sm', rows=2,
                                                        anid=('mlmod-noscript-reason-' + (msg.request_id | string))) }}
+                            </div>
+                            <div class="message-details mosp">
+                                <details>
+                                    <summary class="btn btn-default mosp">
+                                        Body
+                                    </summary>
+                                    <pre>
+                                        {{- msg.message.body -}}
+                                    </pre>
+                                </details>
+                                <details>
+                                    <summary class="btn btn-default mosp">
+                                        Other Headers
+                                    </summary>
+                                    {{ util.show_email_headers(
+                                        msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
+                                </details>
                             </div>
                             <script nonce="{{ csp_nonce }}">
                                 $(document).ready(function() {mlmod_bind_modal({{msg.request_id}})});

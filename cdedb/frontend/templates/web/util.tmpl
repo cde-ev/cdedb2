@@ -1225,49 +1225,69 @@ mailto:
 {% endmacro %}
 
 {% macro email_summary(msg, reason=None) %}
-    <table class="table table-layout-fixed table-condensed table-borderless nosp no-upper-border">
-        <tr>
-            <th>Date</th>
-            <td>{{ msg.Date|datetime(lang=lang) }}</td>
-            <th>From</th>
-            <td>{{ msg.From }}</td>
-        </tr>
-        <tr>
-            <th>Subject</th>
-            <td colspan="3">{{ msg.Subject }}</td>
-        </tr>
+    <div style="padding-left: 3px">
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                Date
+            </div>
+            <div class="col-sm-3">
+                {{ msg.Date|datetime(lang=lang) }}
+            </div>
+            {% if reason %}
+                <div class="col-sm-1 fw-bold">
+                    Reason
+                </div>
+                <div class="col-sm-3">
+                    {{ reason }}
+                </div>
+            {% endif %}
+        </div>
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                From
+            </div>
+            <div class="col-sm-11">
+                {{ msg.From }}
+            </div>
+        </div>
         {% if msg.To %}
-        <tr>
-            <th>To</th>
-            <td colspan="3">{{ msg.To }}</td>
-        </tr>
+            <div class="row">
+                <div class="col-sm-1 fw-bold">
+                    To
+                </div>
+                <div class="col-sm-11">
+                    {{ msg.To }}
+                </div>
+            </div>
         {% endif %}
         {% if msg.CC %}
-        <tr>
-            <th>CC</th>
-            <td colspan="3">{{ msg.message.CC }}</td>
-        </tr>
+            <div class="row">
+                <div class="col-xs-1 fw-bold">
+                    CC
+                </div>
+                <div class="col-xs-11">
+                    {{ msg.CC }}
+                </div>
+            </div>
         {% endif %}
         {% if msg.BCC %}
-        <tr>
-            <th>BCC</th>
-            <td colspan="3">{{ msg.BCC }}</td>
-        </tr>
+            <div class="row">
+                <div class="col-sm-1 fw-bold">
+                    BCC
+                </div>
+                <div class="col-sm-11">
+                    {{ msg.BCC }}
+                </div>
+            </div>
         {% endif %}
-        {% if reason %}
-        <tr>
-            <th>Reason</th>
-            <td colspan="3">{{ reason }}</td>
-        </tr>
-        {% endif %}
-    </table>
+    </div>
 {% endmacro %}
 
 {% macro show_email_headers(headers, table_class="") %}
     <table class="table nosp {{ table_class }}">
         {%- for header, value in headers.items() if value %}
             <tr>
-                <th>
+                <th class="nowrap">
                     {{ header }}
                 </th>
                 <td>
