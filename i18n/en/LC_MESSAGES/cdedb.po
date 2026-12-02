@@ -9521,6 +9521,9 @@ msgstr ""
 msgid "View E-Mail"
 msgstr ""
 
+msgid "Other Headers"
+msgstr ""
+
 msgid "Show All E-Mails"
 msgstr ""
 
@@ -14400,16 +14403,22 @@ msgstr ""
 msgid "Discard All"
 msgstr ""
 
-msgid "Filter Reason:"
-msgstr ""
-
 msgid "Whitelist_[[verb]]"
 msgstr "Whitelist"
 
 msgid "Discard"
 msgstr ""
 
-msgid "Message details"
+msgid "Body"
+msgstr ""
+
+msgid "HTML-Source"
+msgstr ""
+
+msgid "This message will be converted before being sent to the list."
+msgstr ""
+
+msgid "Only the plaintext version above will be sent to the list."
 msgstr ""
 
 msgid "No held messages."
@@ -14620,6 +14629,21 @@ msgid "(not a member)"
 msgstr ""
 
 msgid "(trial member)"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Reason"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "CC"
+msgstr ""
+
+msgid "BCC"
 msgstr ""
 
 msgid "deleted"
