@@ -80,7 +80,9 @@
                                 {% if msg.message.body %}
                                     <details>
                                         <summary class="btn btn-default mosp">
-                                            Body
+                                            {% trans %}
+                                                Body
+                                            {% endtrans %}
                                         </summary>
                                         <pre>
                                             {{- msg.message.body -}}
@@ -90,7 +92,9 @@
                                 {% if msg.message.body_html %}
                                     <details>
                                         <summary class="btn btn-default mosp">
-                                            Body (HTML-Source)
+                                            {% trans %}
+                                                Body (HTML-Source)
+                                            {% endtrans %}
                                         </summary>
                                         <pre>
                                             {{- msg.message.body_html -}}
@@ -114,7 +118,9 @@
                                 {% endif %}
                                 <details>
                                     <summary class="btn btn-default mosp">
-                                        Other Headers
+                                        {% trans %}
+                                            Other Headers
+                                        {% endtrans %}
                                     </summary>
                                     {{ util.show_email_headers(
                                         msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}

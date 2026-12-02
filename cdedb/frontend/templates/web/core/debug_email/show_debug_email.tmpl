@@ -25,13 +25,22 @@
         {{ util.show_email_headers(email.important_headers) }}
         <details>
             <summary class="btn btn-default mosp">
-                Other Headers
+                {% trans %}
+                    Other Headers
+                {% endtrans %}
             </summary>
             {{ util.show_email_headers(email.other_headers) }}
         </details>
-        <pre>
-            {{- email.body -}}
-        </pre>
+        {% if email.body %}
+            <pre>
+                {{- email.body -}}
+            </pre>
+        {% endif %}
+        {% if email.body_html %}
+            <pre>
+                {{- email.body_html -}}
+            </pre>
+        {% endif %}
     </div>
     <hr />
     <div class="p button-par">

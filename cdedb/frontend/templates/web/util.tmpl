@@ -1228,14 +1228,18 @@ mailto:
     <div style="padding-left: 3px">
         <div class="row">
             <div class="col-sm-1 fw-bold">
-                Date
+                {% trans %}
+                    Date
+                {% endtrans %}
             </div>
             <div class="col-sm-3">
                 {{ msg.Date|datetime(lang=lang) }}
             </div>
             {% if reason %}
                 <div class="col-sm-1 fw-bold">
-                    Reason
+                    {% trans %}
+                        Reason
+                    {% endtrans %}
                 </div>
                 <div class="col-sm-3">
                     {{ reason }}
@@ -1244,7 +1248,9 @@ mailto:
         </div>
         <div class="row">
             <div class="col-sm-1 fw-bold">
-                From
+                {% trans %}
+                    From
+                {% endtrans %}
             </div>
             <div class="col-sm-11">
                 {{ msg.From }}
@@ -1253,7 +1259,9 @@ mailto:
         {% if msg.To %}
             <div class="row">
                 <div class="col-sm-1 fw-bold">
-                    To
+                    {% trans %}
+                        To
+                    {% endtrans %}
                 </div>
                 <div class="col-sm-11">
                     {{ msg.To }}
@@ -1263,7 +1271,9 @@ mailto:
         {% if msg.CC %}
             <div class="row">
                 <div class="col-xs-1 fw-bold">
-                    CC
+                    {% trans %}
+                        CC
+                    {% endtrans %}
                 </div>
                 <div class="col-xs-11">
                     {{ msg.CC }}
@@ -1273,7 +1283,9 @@ mailto:
         {% if msg.BCC %}
             <div class="row">
                 <div class="col-sm-1 fw-bold">
-                    BCC
+                    {% trans %}
+                        BCC
+                    {% endtrans %}
                 </div>
                 <div class="col-sm-11">
                     {{ msg.BCC }}
