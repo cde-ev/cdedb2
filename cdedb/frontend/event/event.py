@@ -1931,6 +1931,15 @@ class EventEventMixin(EventBaseFrontend):
                 },
                 {"approve": True},
             )
+            # issue warning notification if event not visible
+            if not rs.ambience['event'].is_visible:
+                rs.notify(
+                    "warning",
+                    n_(
+                        "Event is not publicly visible yet and only accessible via"
+                        " direct link."
+                    ),
+                )
         return self.redirect(rs, "event/show_event")
 
     @access(Roles.event, modi={"POST"})

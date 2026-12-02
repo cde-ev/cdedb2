@@ -7003,6 +7003,9 @@ msgstr "eventus"
 msgid "Registration already approved."
 msgstr "eventus"
 
+msgid "Event is not publicly visible yet and only accessible via direct link."
+msgstr ""
+
 #, fuzzy
 msgid "Registration already unapproved."
 msgstr "eventus"
@@ -13738,6 +13741,10 @@ msgid "(Afterwards late registration open)"
 msgstr "(recte ad %(date)s annuntiari potest, posterius annuntiari potest)"
 
 #, fuzzy
+msgid "Registration is locked."
+msgstr "annuntiari potest."
+
+#, fuzzy
 msgid "Manage Orgas"
 msgstr "tabellae epistularum electronicarum moderatae"
 
@@ -15484,6 +15491,16 @@ msgstr "Interrogatio"
 msgid "Changes can be made until the registration end ({date})."
 msgstr "(recte ad %(date)s, posterius ad %(date2)s annuntiari potest)"
 
+#, fuzzy
+msgid "Please contact the Orgas per E-Mail"
+msgstr "inscriptionem electronicam muta"
+
+#, python-brace-format
+msgid ""
+"Registration has ended, therefore no more changes are possible. "
+"{contact_orga_mail}, if you need to change something about your registration."
+msgstr ""
+
 msgid ""
 "Registration has ended, therefore no more changes are possible. Please "
 "contact the Orgas per E-Mail, if you need to change something about your "
@@ -16922,10 +16939,6 @@ msgstr ""
 
 msgid "Event fees should be collected at the Skatbank account."
 msgstr ""
-
-#, fuzzy
-msgid "Registration is locked."
-msgstr "annuntiari potest."
 
 #, fuzzy, python-brace-format
 msgid "External fee {fee} does not check 'is_member'."

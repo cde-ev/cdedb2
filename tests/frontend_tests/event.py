@@ -9601,8 +9601,12 @@ Teilnahmebeitrag Grosse Testakademie 2222, Emilia Eventis, DB-5-1"""
             "warning",
             static=True,
         )
-        self.assertDivNotExists("#timeframe-registration")
+        self.assertPresence("Anmeldung ist gesperrt", div="timeframe-registration")
         self.assertNoLink("/register", content="Anmelden")
+        with self.switch_user(USER_DICT["berta"]["id"]):
+            self.traverse("TripelAkademie")
+            self.assertDivNotExists("#timeframe-registration")
+            self.assertNoLink("/register", content="Anmelden")
 
         self.get("/event/event/4/register")
         self.assertTitle("TripelAkademie")
