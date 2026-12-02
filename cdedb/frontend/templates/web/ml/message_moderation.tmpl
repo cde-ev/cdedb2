@@ -19,6 +19,38 @@
                             'envelope', gettext("Mailinglist")) }}
 {% endblock %}
 
+{% block styles %}
+    <style>
+        /*
+            Layout for multiple details tags.
+            The summaries are put on the first row of a grid, the content is put on the second row, spanning all columns.
+            There is an additional column of fractional width that absorbs width changes.
+
+            The details of one row share the 'name' attribute, so only one can be open at a time.
+
+            These styles wre suggested by Claude, but slightly adapted by hand.
+         */
+        .tabs {
+            display: grid;
+            grid-template-columns: repeat(3, max-content) 1fr;
+            column-gap: 3px;
+        }
+
+        .tabs details {
+            display: contents;
+        }
+
+        .tabs summary {
+            grid-row: 1;
+        }
+
+        .tabs details[open]::details-content {
+          grid-row: 2;
+          grid-column: 1 / -1;
+        }
+    </style>
+{% endblock %}
+
 {% block content %}
     {% if held is none %}
         <p>
@@ -77,54 +109,56 @@
                                                        anid=('mlmod-noscript-reason-' + (msg.request_id | string))) }}
                             </div>
                             <div class="message-details mosp">
-                                {% if msg.message.body %}
-                                    <details>
+                                <div class="tabs button-par">
+                                    {% if msg.message.body %}
+                                        <details name="tabs-{{ loop.index }}">
+                                            <summary class="btn btn-default mosp">
+                                                {% trans %}
+                                                    Body
+                                                {% endtrans %}
+                                            </summary>
+                                            <pre>
+                                                {{- msg.message.body -}}
+                                            </pre>
+                                        </details>
+                                    {% endif %}
+                                    {% if msg.message.body_html %}
+                                        <details name="tabs-{{ loop.index }}">
+                                            <summary class="btn btn-default mosp">
+                                                {% trans %}
+                                                    HTML-Source
+                                                {% endtrans %}
+                                            </summary>
+                                            <pre>
+                                                {{- msg.message.body_html -}}
+                                            </pre>
+                                            {% if not msg.message.body and ambience["mailinglist"].convert_html %}
+                                                <div class="text-info mosp">
+                                                    {{ util.make_icon("info-circle") }}
+                                                    {% trans %}
+                                                        This message will be converted before being sent to the list.
+                                                    {% endtrans %}
+                                                </div>
+                                            {% elif ambience["mailinglist"].convert_html %}
+                                                <div class="text-info mosp">
+                                                    {{ util.make_icon("info-circle") }}
+                                                    {% trans %}
+                                                        Only the plaintext version above will be sent to the list.
+                                                    {% endtrans %}
+                                                </div>
+                                            {% endif %}
+                                        </details>
+                                    {% endif %}
+                                    <details name="tabs-{{ loop.index }}">
                                         <summary class="btn btn-default mosp">
                                             {% trans %}
-                                                Body
+                                                Other Headers
                                             {% endtrans %}
                                         </summary>
-                                        <pre>
-                                            {{- msg.message.body -}}
-                                        </pre>
+                                        {{ util.show_email_headers(
+                                            msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
                                     </details>
-                                {% endif %}
-                                {% if msg.message.body_html %}
-                                    <details>
-                                        <summary class="btn btn-default mosp">
-                                            {% trans %}
-                                                Body (HTML-Source)
-                                            {% endtrans %}
-                                        </summary>
-                                        <pre>
-                                            {{- msg.message.body_html -}}
-                                        </pre>
-                                        {% if not msg.message.body and ambience["mailinglist"].convert_html %}
-                                            <div class="text-info">
-                                                {{ util.make_icon("info-circle") }}
-                                                {% trans %}
-                                                    This message will be converted before being sent to the list.
-                                                {% endtrans %}
-                                            </div>
-                                        {% elif ambience["mailinglist"].convert_html %}
-                                            <div class="text-info">
-                                                {{ util.make_icon("info-circle") }}
-                                                {% trans %}
-                                                    Only the plaintext version above will be sent to the list.
-                                                {% endtrans %}
-                                            </div>
-                                        {% endif %}
-                                    </details>
-                                {% endif %}
-                                <details>
-                                    <summary class="btn btn-default mosp">
-                                        {% trans %}
-                                            Other Headers
-                                        {% endtrans %}
-                                    </summary>
-                                    {{ util.show_email_headers(
-                                        msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
-                                </details>
+                                </div>
                             </div>
                             <script nonce="{{ csp_nonce }}">
                                 $(document).ready(function() {mlmod_bind_modal({{msg.request_id}})});

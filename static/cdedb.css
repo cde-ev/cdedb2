@@ -1539,9 +1539,6 @@ span.fag {
     table.table-layout-fixed th {
         width: 80px
     }
-    details[open]::details-content {
-        margin-top: 5px;
-    }
     .row {
         margin-left: 0px;
         margin-right: 0px;
