@@ -15539,7 +15539,7 @@ msgid "Body"
 msgstr "Mail-Text"
 
 msgid "HTML-Source"
-msgstr "HTNL-Quelltext"
+msgstr "HTML-Quelltext"
 
 msgid "This message will be converted before being sent to the list."
 msgstr ""
