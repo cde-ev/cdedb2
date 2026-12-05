@@ -59,7 +59,7 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Kassenwart des CdE <kassenwart@example.cde>
+FROM: KASSENWART des CdE <kassenwart@example.cde>
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
 Subject: Finanzbericht

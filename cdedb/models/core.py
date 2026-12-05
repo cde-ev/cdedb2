@@ -929,10 +929,10 @@ class GenesisUpgrade(GenesisCase):
 
 
 class _Headers(TypedDict):
-    Subject: email.headerregistry.UnstructuredHeader
-    Date: email.headerregistry.DateHeader
-    From: email.headerregistry.AddressHeader
-    To: NotRequired[email.headerregistry.AddressHeader]
+    SUBJECT: email.headerregistry.UnstructuredHeader
+    DATE: email.headerregistry.DateHeader
+    FROM: email.headerregistry.AddressHeader
+    TO: NotRequired[email.headerregistry.AddressHeader]
     CC: NotRequired[email.headerregistry.AddressHeader]
     BCC: NotRequired[email.headerregistry.AddressHeader]
 
@@ -992,14 +992,14 @@ class DebugEmail:
         cls, message: email.message.EmailMessage, *, filename: str | None = None
     ) -> Self:
         hr = email.headerregistry.HeaderRegistry()
-        headers: _Headers = {k: hr(k, v) for k, v in message.items()}  # type: ignore[assignment]
+        headers: _Headers = {k.upper(): hr(k, v) for k, v in message.items()}  # type: ignore[assignment]
 
         return cls(
-            Subject=str(headers["Subject"]),
-            Date=headers["Date"].datetime or datetime.datetime.min,
-            From=str(From) if (From := headers.get("From")) else "",
+            Subject=str(headers["SUBJECT"]),
+            Date=headers["DATE"].datetime or datetime.datetime.min,
+            From=str(From) if (From := headers.get("FROM")) else "",
             sender=From.addresses[0].addr_spec if From else "",
-            To=str(headers.get("To", "")),
+            To=str(headers.get("TO", "")),
             CC=str(headers.get("CC", "")),
             BCC=str(headers.get("BCC", "")),
             other_headers={
