@@ -439,6 +439,9 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
         self.template_dir = pathlib.Path(
             self.conf["REPOSITORY_PATH"], "cdedb", "frontend", "templates"
         )
+        self.debug_mail_dir = self.conf["DEBUG_MAIL_DIR"].mkdir(
+            parents=True, exist_ok=True
+        )
         undefined: type[jinja2.Undefined]
         if self.conf['CDEDB_DEV'] or self.conf['CDEDB_TEST']:
             undefined = CdEDBUndefined
@@ -477,6 +480,7 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
             'CDEDB_OFFLINE_DEPLOYMENT': self.conf["CDEDB_OFFLINE_DEPLOYMENT"],
             'CDEDB_TEST': self.conf["CDEDB_TEST"],
             'CDEDB_DEV': self.conf["CDEDB_DEV"],
+            "DEBUG_MAIL_DIR": self.conf["DEBUG_MAIL_DIR"],
             'EXTENDED_PARAMETER_TIMEOUT': self.conf["EXTENDED_PARAMETER_TIMEOUT"],
             'ANTI_CSRF_TOKEN_NAME': ANTI_CSRF_TOKEN_NAME,
             'ANTI_CSRF_TOKEN_PAYLOAD': ANTI_CSRF_TOKEN_PAYLOAD,
@@ -1341,11 +1345,9 @@ class AbstractFrontend(BaseApp, metaclass=abc.ABCMeta):
             s.send_message(msg)
             s.quit()
         else:
-            dir = pathlib.Path(tempfile.gettempdir(), "cdedb-mail")
-            dir.mkdir(parents=True, exist_ok=True)
             with tempfile.NamedTemporaryFile(
                 mode='w',
-                dir=dir,
+                dir=self.debug_mail_dir,
                 prefix="",
                 suffix=".txt",
                 delete=False,

@@ -10870,6 +10870,9 @@ msgstr "spectare epistulam electronicam in perscrutatore"
 msgid "View E-Mail"
 msgstr "spectare epistulam electronicam in perscrutatore"
 
+msgid "Other Headers"
+msgstr ""
+
 #, fuzzy
 msgid "Show All E-Mails"
 msgstr "tabellae epistularum electronicarum"
@@ -16363,19 +16366,23 @@ msgstr ""
 msgid "Discard All"
 msgstr ""
 
-#, fuzzy
-msgid "Filter Reason:"
-msgstr "Annuntiationes"
-
 msgid "Whitelist_[[verb]]"
 msgstr ""
 
 msgid "Discard"
 msgstr ""
 
-#, fuzzy
-msgid "Message details"
-msgstr "Singula"
+msgid "Body"
+msgstr ""
+
+msgid "HTML-Source"
+msgstr ""
+
+msgid "This message will be converted before being sent to the list."
+msgstr ""
+
+msgid "Only the plaintext version above will be sent to the list."
+msgstr ""
 
 msgid "No held messages."
 msgstr ""
@@ -16606,6 +16613,23 @@ msgstr "consocii"
 #, fuzzy
 msgid "(trial member)"
 msgstr "consocii"
+
+#, fuzzy
+msgid "Date"
+msgstr "eventus"
+
+#, fuzzy
+msgid "Reason"
+msgstr "Annuntiationes"
+
+msgid "From"
+msgstr ""
+
+msgid "CC"
+msgstr ""
+
+msgid "BCC"
+msgstr ""
 
 #, fuzzy
 msgid "deleted"

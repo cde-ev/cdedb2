@@ -3,6 +3,7 @@ import decimal as _decimal
 import logging as _logging
 import pathlib as _pathlib
 import subprocess as _subprocess
+import tempfile as _tempfile
 import zoneinfo as _zoneinfo
 
 _currentdir = _pathlib.Path(__file__).resolve().parent.parent
@@ -108,6 +109,9 @@ CDEDB_TEST = False
 
 # place for uploaded data
 STORAGE_DIR = _pathlib.Path("/var/lib/cdedb/")
+
+# place for putting outgoing mails in dev/test mode.
+DEBUG_MAIL_DIR = _pathlib.Path(_tempfile.gettempdir()) / "cdedb-mail"
 
 # log level of our application
 LOG_LEVEL = _logging.DEBUG

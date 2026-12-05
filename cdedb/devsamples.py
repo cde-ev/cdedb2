@@ -59,13 +59,13 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: Kassenwart des CdE <kassenwart@example.cde>
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: Finanzbericht
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
-X-MailFrom: lokalleiter.cde.bonn@gmail.com
+X-MailFrom: Kassenwart des CdE <kassenwart@example.cde>
 X-Mailman-Rule-Hits: nonmember-moderation
 X-Mailman-Rule-Misses: dmarc-mitigation; no-senders; approved; emergency; loop; banned-address; member-moderation
 Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
@@ -128,22 +128,17 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: Die Illuminati <illuminati@example.cde>
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: Verschwurbelung
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
-X-MailFrom: lokalleiter.cde.bonn@gmail.com
+X-MailFrom: Die Illuminati <illuminati@example.cde>
 X-Mailman-Rule-Hits: nonmember-moderation
 X-Mailman-Rule-Misses: dmarc-mitigation; no-senders; approved; emergency; loop; banned-address; member-moderation
 Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
 X-Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
-
---00000000000095e6f305b6843107
-Content-Type: text/plain; charset="UTF-8"
-
-Test-Mail
 
 --00000000000095e6f305b6843107
 Content-Type: text/html; charset="UTF-8"
@@ -198,13 +193,13 @@ X-Google-Smtp-Source: ABdhPJyjYmKYwkmrNjBO0lVYclFiACiQIwht7Fr8W3PGSof4Slav7pBgn4
 X-Received: by 2002:a92:8404:: with SMTP id l4mr42107425ild.49.1608053767397;
  Tue, 15 Dec 2020 09:36:07 -0800 (PST)
 MIME-Version: 1.0
-From: Lokalgruppenleitung Bonn CdE <lokalleiter.cde.bonn@gmail.com>
+From: Prince 419 <nigerian_prince@example.cde>
 Date: Tue, 15 Dec 2020 18:35:56 +0100
 Message-ID: <CAJBhFmopLy3XW=fZ-=jBzEhwfKhUZ9cPEThauX+JV+kWt_E_SA@mail.gmail.com>
-Subject: Test
+Subject: unerwartetes Erbe
 To: mailman-migration@testmail.cde-ev.de
 Content-Type: multipart/alternative; boundary="00000000000095e6f305b6843107"
-X-MailFrom: lokalleiter.cde.bonn@gmail.com
+X-MailFrom: Prince 419 <nigerian_prince@example.cde>
 X-Mailman-Rule-Hits: nonmember-moderation
 X-Mailman-Rule-Misses: dmarc-mitigation; no-senders; approved; emergency; loop; banned-address; member-moderation
 Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
@@ -214,11 +209,6 @@ X-Message-ID-Hash: PRNZQCMT4PUEDIWYMIXGNRT4Y2I53NLK
 Content-Type: text/plain; charset="UTF-8"
 
 Test-Mail
-
---00000000000095e6f305b6843107
-Content-Type: text/html; charset="UTF-8"
-
-<div dir="ltr">Test-Mail</div>
 
 --00000000000095e6f305b6843107--
 """.strip(),

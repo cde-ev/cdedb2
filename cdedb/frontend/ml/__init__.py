@@ -10,6 +10,7 @@ import requests
 from werkzeug import Response
 
 import cdedb.database.constants as const
+import cdedb.models.core as models_core
 from cdedb.common import CdEDBObject, RequestState
 from cdedb.common.n_ import n_
 from cdedb.common.roles import Roles
@@ -28,8 +29,9 @@ class MlFrontend(MlMailmanMixin, MlBaseFrontend):
     ) -> Response:
         """Render form."""
         ml = rs.ambience["mailinglist"]
-        held = self.get_mailman().get_held_messages(ml)
-        return self.render(rs, "message_moderation", {'held': held})
+        held = self.get_mailman().get_held_messages(ml) or []
+        messages = [models_core.HeldMessage.from_mailman(msg) for msg in held]
+        return self.render(rs, "message_moderation", {'messages': messages})
 
     _moderate_action_logcodes: Mapping[str, const.MlLogCodes] = {
         "whitelist": const.MlLogCodes.moderate_accept,

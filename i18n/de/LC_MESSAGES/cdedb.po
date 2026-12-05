@@ -10067,6 +10067,9 @@ msgstr "E-Mails ansehen"
 msgid "View E-Mail"
 msgstr "E-Mail ansehen"
 
+msgid "Other Headers"
+msgstr "Sonstige Header"
+
 msgid "Show All E-Mails"
 msgstr "Alle E-Mails anzeigen"
 
@@ -15545,17 +15548,24 @@ msgstr "Alle Genehmigen"
 msgid "Discard All"
 msgstr "Alle Verwerfen"
 
-msgid "Filter Reason:"
-msgstr "Grund für das Zurückhalten:"
-
 msgid "Whitelist_[[verb]]"
 msgstr "Whitelisten"
 
 msgid "Discard"
 msgstr "Verwerfen"
 
-msgid "Message details"
-msgstr "Nachrichtendetails"
+msgid "Body"
+msgstr "Mail-Text"
+
+msgid "HTML-Source"
+msgstr "HTML-Quelltext"
+
+msgid "This message will be converted before being sent to the list."
+msgstr ""
+"Diese Nachricht wird vor dem Weiterleiten an die Liste zu Text konvertiert."
+
+msgid "Only the plaintext version above will be sent to the list."
+msgstr "Nur die Text-Variante wird an die Liste geschickt."
 
 msgid "No held messages."
 msgstr "Keine zurückgehaltenen Nachrichten."
@@ -15785,6 +15795,21 @@ msgstr "(kein Mitglied)"
 
 msgid "(trial member)"
 msgstr "(Probemitglied)"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Reason"
+msgstr "Grund"
+
+msgid "From"
+msgstr "Von"
+
+msgid "CC"
+msgstr "CC"
+
+msgid "BCC"
+msgstr "BCC"
 
 msgid "deleted"
 msgstr "gelöscht"

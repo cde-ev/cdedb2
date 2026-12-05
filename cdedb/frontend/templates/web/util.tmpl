@@ -1223,3 +1223,105 @@ mailto:
         </div>
     {% endif %}
 {% endmacro %}
+
+{% macro email_summary(msg, reason=None) %}
+    <div style="padding-left: 3px">
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                {% trans %}
+                    Date
+                {% endtrans %}
+            </div>
+            <div class="col-sm-3">
+                {{ msg.Date|datetime(lang=lang) }}
+            </div>
+            {% if reason %}
+                <div class="col-sm-1 fw-bold">
+                    {% trans %}
+                        Reason
+                    {% endtrans %}
+                </div>
+                <div class="col-sm-3">
+                    {{ reason }}
+                </div>
+            {% endif %}
+        </div>
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                {% trans %}
+                    Subject
+                {% endtrans %}
+            </div>
+            <div class="col-sm-11">
+                {{ msg.Subject }}
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                {% trans %}
+                    From
+                {% endtrans %}
+            </div>
+            <div class="col-sm-11">
+                {{ msg.From }}
+            </div>
+        </div>
+        {% if msg.To %}
+            <div class="row">
+                <div class="col-sm-1 fw-bold">
+                    {% trans %}
+                        To
+                    {% endtrans %}
+                </div>
+                <div class="col-sm-11">
+                    {{ msg.To }}
+                </div>
+            </div>
+        {% endif %}
+        {% if msg.CC %}
+            <div class="row">
+                <div class="col-xs-1 fw-bold">
+                    {% trans %}
+                        CC
+                    {% endtrans %}
+                </div>
+                <div class="col-xs-11">
+                    {{ msg.CC }}
+                </div>
+            </div>
+        {% endif %}
+        {% if msg.BCC %}
+            <div class="row">
+                <div class="col-sm-1 fw-bold">
+                    {% trans %}
+                        BCC
+                    {% endtrans %}
+                </div>
+                <div class="col-sm-11">
+                    {{ msg.BCC }}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endmacro %}
+
+{% macro show_email_headers(headers, table_class="") %}
+    <table class="table nosp {{ table_class }}">
+        {%- for header, value in headers.items() if value %}
+            <tr>
+                <th class="nowrap">
+                    {{ header }}
+                </th>
+                <td>
+                    {% if header == "Date" %}
+                        {{ value|datetime(lang=lang) }}
+                    {% else %}
+                        <pre>
+                            {{- value -}}
+                        </pre>
+                    {% endif %}
+                </td>
+            </tr>
+        {%- endfor -%}
+    </table>
+{% endmacro %}

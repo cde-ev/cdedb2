@@ -19,6 +19,38 @@
                             'envelope', gettext("Mailinglist")) }}
 {% endblock %}
 
+{% block styles %}
+    <style>
+        /*
+            Layout for multiple details tags.
+            The summaries are put on the first row of a grid, the content is put on the second row, spanning all columns.
+            There is an additional column of fractional width that absorbs width changes.
+
+            The details of one row share the 'name' attribute, so only one can be open at a time.
+
+            These styles wre suggested by Claude, but slightly adapted by hand.
+         */
+        .tabs {
+            display: grid;
+            grid-template-columns: repeat(3, max-content) 1fr;
+            column-gap: 3px;
+        }
+
+        .tabs details {
+            display: contents;
+        }
+
+        .tabs summary {
+            grid-row: 1;
+        }
+
+        .tabs details[open]::details-content {
+          grid-row: 2;
+          grid-column: 1 / -1;
+        }
+    </style>
+{% endblock %}
+
 {% block content %}
     {% if held is none %}
         <p>
@@ -35,12 +67,12 @@
              it is not only accepted, but its author can write emails without moderation in the future.
          {% endtrans %}
         </p>
-        {% if held %}
+        {% if messages %}
             <form action="{{ cdedblink('ml/message_moderation_multi') }}" method="POST" id="moderateallform">
                 <p>
                     {{ util.anti_csrf_token('ml/message_moderation_multi') }}
-                    {% for email in held %}
-                        {{ util.input_hidden("request_ids", email.request_id) }}
+                    {% for msg in messages %}
+                        {{ util.input_hidden("request_ids", msg.request_id) }}
                     {% endfor %}
                     {% for action, label, icon, coloring in (
                             ('accept', gettext('Accept All'), 'check', 'success'),
@@ -50,49 +82,91 @@
                     {% endfor %}
                 </p>
             </form>
-            <ul>
-                {% for email in held %}
-                    <li class="hide-hover-container clearfix-after">
-                        {{ email.sender }} / {{ email.subject }}
-                        <br />
-                        {% trans %}Filter Reason:{% endtrans %} {{ email.reason }}
-                        <br />
-                        <form action="{{ cdedblink('ml/message_moderation') }}"
-                                  method="POST"
-                                  id="msg{{ email.request_id }}"
-                                  class="hide-hover display-inline">
+            <div class="list-group list-group-hover list-group-condensed message-list">
+                {% for msg in messages %}
+                    <div class="list-group-item hide-hover-container">
+                        {{ util.email_summary(msg.message, msg.reason) }}
+                        <form action="{{ cdedblink('ml/message_moderation') }}" method="POST" id="msg{{ msg.request_id }}">
                             {{ util.anti_csrf_token('ml/message_moderation') }}
-                            {{ util.input_hidden(name="request_id", value=email.request_id) }}
-                            {{ util.input_hidden(name="sender", value=email.sender) }}
-                            <div class="button-par">
+                            {{ util.input_hidden(name="request_id", value=msg.request_id) }}
+                            {{ util.input_hidden(name="sender", value=msg.message.sender) }}
+                            <div class="button-par mosp hide-hover">
                                 {{ util.input_submit(label=gettext('Whitelist_[[verb]]'), icon='plus',
                                                      value='whitelist', name="action",
                                                      aclass=("btn btn-sm btn-success"),
-                                                     readonly=(email.sender in ambience["mailinglist"].whitelist)) }}
+                                                     readonly=(msg.message.From in ambience["mailinglist"].whitelist)) }}
                                 {{ util.input_submit(label=gettext('Accept'), icon='check', value='accept',
                                                      name="action", aclass=("btn btn-sm btn-success")) }}
                                 {{ util.input_submit(label=gettext('Reject'), icon='reply', value='reject',
                                                      name="action", aclass=("btn btn-sm btn-warning"),
-                                                     anid=('mlmod-button-reject-' + (email.request_id | string))) }}
+                                                     anid=('mlmod-button-reject-' + (msg.request_id | string))) }}
                                 {{ util.input_submit(label=gettext('Discard'), icon='trash-alt', value='discard',
                                                      name="action", aclass=("btn btn-sm btn-danger")) }}
+
                             </div>
                             <div>
                                 {{ util.input_textarea('reason', aclass='form-control  input-sm', rows=2,
-                                                       anid=('mlmod-noscript-reason-' + (email.request_id | string))) }}
+                                                       anid=('mlmod-noscript-reason-' + (msg.request_id | string))) }}
+                            </div>
+                            <div class="message-details mosp">
+                                <div class="tabs button-par">
+                                    {% if msg.message.body %}
+                                        <details name="tabs-{{ loop.index }}">
+                                            <summary class="btn btn-default mosp">
+                                                {% trans %}
+                                                    Body
+                                                {% endtrans %}
+                                            </summary>
+                                            <pre>
+                                                {{- msg.message.body -}}
+                                            </pre>
+                                        </details>
+                                    {% endif %}
+                                    {% if msg.message.body_html %}
+                                        <details name="tabs-{{ loop.index }}">
+                                            <summary class="btn btn-default mosp">
+                                                {% trans %}
+                                                    HTML-Source
+                                                {% endtrans %}
+                                            </summary>
+                                            <pre>
+                                                {{- msg.message.body_html -}}
+                                            </pre>
+                                            {% if not msg.message.body and ambience["mailinglist"].convert_html %}
+                                                <div class="text-info mosp">
+                                                    {{ util.make_icon("info-circle") }}
+                                                    {% trans %}
+                                                        This message will be converted before being sent to the list.
+                                                    {% endtrans %}
+                                                </div>
+                                            {% elif ambience["mailinglist"].convert_html %}
+                                                <div class="text-info mosp">
+                                                    {{ util.make_icon("info-circle") }}
+                                                    {% trans %}
+                                                        Only the plaintext version above will be sent to the list.
+                                                    {% endtrans %}
+                                                </div>
+                                            {% endif %}
+                                        </details>
+                                    {% endif %}
+                                    <details name="tabs-{{ loop.index }}">
+                                        <summary class="btn btn-default mosp">
+                                            {% trans %}
+                                                Other Headers
+                                            {% endtrans %}
+                                        </summary>
+                                        {{ util.show_email_headers(
+                                            msg.message.other_headers, "table-condensed table-borderless no-upper-border") }}
+                                    </details>
+                                </div>
                             </div>
                             <script nonce="{{ csp_nonce }}">
-                                $(document).ready(function() {mlmod_bind_modal({{email.request_id}})});
+                                $(document).ready(function() {mlmod_bind_modal({{msg.request_id}})});
                             </script>
                         </form>
-
-                        <details>
-                            <summary>{% trans %}Message details{% endtrans %}</summary>
-                            <pre>{{ email.msg }}</pre>
-                        </details>
-                    </li>
+                    </div>
                 {% endfor %}
-            </ul>
+            </div>
         {% else %}
             <p>{% trans %}No held messages.{% endtrans %}</p>
         {% endif %}
