@@ -997,8 +997,8 @@ class DebugEmail:
         return cls(
             Subject=str(headers["Subject"]),
             Date=headers["Date"].datetime or datetime.datetime.min,
-            From=str(headers["From"]),
-            sender=headers["From"].addresses[0].addr_spec,
+            From=str(From) if (From := headers.get("From")) else "",
+            sender=From.addresses[0].addr_spec if From else "",
             To=str(headers.get("To", "")),
             CC=str(headers.get("CC", "")),
             BCC=str(headers.get("BCC", "")),
