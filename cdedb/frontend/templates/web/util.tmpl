@@ -1249,6 +1249,16 @@ mailto:
         <div class="row">
             <div class="col-sm-1 fw-bold">
                 {% trans %}
+                    Subject
+                {% endtrans %}
+            </div>
+            <div class="col-sm-11">
+                {{ msg.Subject }}
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-1 fw-bold">
+                {% trans %}
                     From
                 {% endtrans %}
             </div>

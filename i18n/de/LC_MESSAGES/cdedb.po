@@ -15784,7 +15784,7 @@ msgid "Reason"
 msgstr "Grund"
 
 msgid "From"
-msgstr "An"
+msgstr "Von"
 
 msgid "CC"
 msgstr "CC"
