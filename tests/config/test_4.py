@@ -8,5 +8,6 @@ from tests.config.base import *  # noqa: F403
 _TMP_DIR = pathlib.Path("/tmp/cdedb-test-4")
 
 STORAGE_DIR = _TMP_DIR / "storage"
+DEBUG_MAIL_DIR = _TMP_DIR / "cdedb-mail"
 
 CDB_DATABASE_NAME = "cdb_test_4"

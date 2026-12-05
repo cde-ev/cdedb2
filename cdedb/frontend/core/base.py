@@ -140,11 +140,6 @@ class CoreBaseFrontend(AbstractFrontend):
     realm = "core"
     admin_roles = (Roles.core_admin,)
 
-    def __init__(self, *args: Any, **kwargs: Any) -> None:
-        super().__init__(*args, **kwargs)
-        self.debug_mail_dir = pathlib.Path(tempfile.gettempdir()) / "cdedb-mail"
-        self.debug_mail_dir.mkdir(parents=True, exist_ok=True)
-
     @access(Roles.anonymous)
     @REQUESTdata("#wants")
     def index(self, rs: RequestState, wants: str | None = None) -> Response:
