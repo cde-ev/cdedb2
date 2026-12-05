@@ -10,7 +10,6 @@ import enum
 import itertools
 import operator
 import pathlib
-import tempfile
 from collections.abc import Collection
 from typing import Any, TypedDict
 
