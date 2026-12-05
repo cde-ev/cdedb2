@@ -942,6 +942,7 @@ class DebugEmail:
     Subject: str
     Date: datetime.datetime
     From: str
+    sender: str
     To: str = ""
     CC: str = ""
     BCC: str = ""
@@ -997,6 +998,7 @@ class DebugEmail:
             Subject=str(headers["Subject"]),
             Date=headers["Date"].datetime or datetime.datetime.min,
             From=str(headers["From"]),
+            sender=headers["From"].addresses[0].addr_spec,
             To=str(headers.get("To", "")),
             CC=str(headers.get("CC", "")),
             BCC=str(headers.get("BCC", "")),
