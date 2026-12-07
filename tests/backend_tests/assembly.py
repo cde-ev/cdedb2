@@ -506,7 +506,7 @@ class TestAssemblyBackend(BackendTest):
                 },
             },
             'comment': None,
-            'description': 'Ulitmativ letzte Entscheidung',
+            'description': 'Ultimativ letzte Entscheidung',
             'extended': None,
             'id': ballot_id,
             'is_locked': False,
