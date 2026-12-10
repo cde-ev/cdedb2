@@ -9331,6 +9331,18 @@ Teilnahmebeitrag Grosse Testakademie 2222, Emilia Eventis, DB-5-1"""
             self.assertPresence("Petra Philanthrop")
 
             if self.user_in("petra"):
+                with self.switch_user("annika"):
+                    self.traverse("Veranstaltungen", "Veranstaltungshelfer:innen")
+                    self.assertTitle("Veranstaltungshelfer:innen [1]")
+                    f = self.response.forms["removeeventhelperform42"]
+                    self.submit(f)
+                    self.assertNonPresence("Petra Philanthrop")
+                    f = self.response.forms["addeventhelperform"]
+                    f["persona_id"] = USER_DICT["petra"]["DB-ID"]
+                    self.submit(f)
+                    self.assertPresence("Petra Philanthrop")
+
+            if self.user_in("petra"):
                 self.traverse("Alle Veranstaltungen")
                 self.assertPresence("CdE-Party 2050")
                 self.assertPresence("6 Anmeldungen, 1 Orga")
