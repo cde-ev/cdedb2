@@ -1711,7 +1711,7 @@ class CoreBaseFrontend(AbstractFrontend):
         pending_persona = self._get_redacted_persona(
             rs, persona_id, data, admin_access=True
         )
-        merge_dicts(rs.values, pending_persona.as_dict())
+        merge_dicts(rs.values, pending_persona.as_dict(), {"notes": data["notes"]})
 
         mandatory_fields = pending_persona.mandatory_form_fields(creation=False)
         # We have users with an unknown birthday (this shouldn't
@@ -1733,13 +1733,14 @@ class CoreBaseFrontend(AbstractFrontend):
         )
 
     @access(*Roles.all_user_admin_roles(), modi={"POST"})
-    @REQUESTdata("generation", "change_note")
+    @REQUESTdata("generation", "change_note", "notes")
     def admin_change_user(
         self,
         rs: RequestState,
         persona_id: vtypes.PersonaID,
         generation: int,
         change_note: str | None,
+        notes: str | None,
     ) -> Response:
         """Privileged edit of data set."""
         if not self.coreproxy.is_relative_admin(rs, persona_id):
@@ -1759,6 +1760,7 @@ class CoreBaseFrontend(AbstractFrontend):
         }
         data = request_dict_extractor(rs, fields)
         data['id'] = persona_id
+        data['notes'] = notes
         data = check(rs, vtypes.Persona, data)
         # take special care for annual donations in combination with lastschrift
         if (
