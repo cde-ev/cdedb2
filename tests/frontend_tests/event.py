@@ -2201,7 +2201,7 @@ Teilnahmebeitrag Grosse Testakademie 2222, Emilia Eventis, DB-5-1"""
         f" WHERE id = {USER_DICT['inga']['id']}"
     )
     @as_users("inga")
-    def test_registration_minor(self):
+    def test_registration_minor(self) -> None:
         # regression test for broken link to online minor form on registration status
         self.traverse("Veranstaltungen", "Große Testakademie 2222", "Meine Anmeldung")
         # TODO expand this test with more logic regarding registration of minors,
