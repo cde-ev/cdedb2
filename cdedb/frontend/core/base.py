@@ -1713,7 +1713,7 @@ class CoreBaseFrontend(AbstractFrontend):
         pending_persona = self._get_redacted_persona(
             rs, persona_id, data, admin_access=True
         )
-        merge_dicts(rs.values, pending_persona.as_dict())
+        merge_dicts(rs.values, pending_persona.as_dict(), {"notes": data["notes"]})
 
         mandatory_fields = pending_persona.mandatory_form_fields(creation=False)
         # We have users with an unknown birthday (this shouldn't
