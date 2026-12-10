@@ -2196,6 +2196,17 @@ Teilnahmebeitrag Grosse Testakademie 2222, Emilia Eventis, DB-5-1"""
         with self.assertRaises(PrivilegeError):
             self.get("/event/event/1/registration/1/fee/qr", status=403)
 
+    @prepsql(  # make Inga U18, but not U10 in 2222
+        f"UPDATE core.personas SET birthday = '2208-01-01'"
+        f" WHERE id = {USER_DICT['inga']['id']}"
+    )
+    @as_users("inga")
+    def test_registration_minor(self):
+        # regression test for broken link to online minor form on registration status
+        self.traverse("Veranstaltungen", "Große Testakademie 2222", "Meine Anmeldung")
+        # TODO expand this test with more logic regarding registration of minors,
+        #  e.g. check registration mail for hint on the minor form etc.
+
     @as_users("anton")
     def test_registration_status(self) -> None:
         self.traverse(
