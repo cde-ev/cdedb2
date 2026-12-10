@@ -56,10 +56,6 @@
             {{ util.href(cdedblink("event/amend_registration_form"), gettext("Change"), aclass="btn btn-sm btn-warning mosp",
                          icon='pen') }}
         {% endif %}
-        {% if age.is_minor() %}
-            {{ util.href(cdedblink("event/minor_form_questionnaire_form"), gettext("Minor Form"),
-                         aclass="btn btn-sm btn-warning mosp", icon='edit') }}
-        {% endif %}
         {% if is_privileged_for("event/configure_questionnaire") %}
             {{ util.href(
                     cdedblink("event/configure_questionnaire_form"), gettext("Configure Questionnaires"),
